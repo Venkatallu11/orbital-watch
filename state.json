@@ -2649,8 +2649,8 @@
       "line2": "2 33499  98.1251 258.2231 0009077 111.1311 249.0874 14.83484226960642"
     },
     "35935": {
-      "line1": "1 35935U 09051E   26323.68299304  .00000793  00000+0  17286-3 0  9992",
-      "line2": "2 35935  98.3967 232.5253 0008496 111.6858 248.5247 14.60640513911438"
+      "line1": "1 35935U 09051E   26331.49237542  .00000391  00000+0  90360-4 0  9995",
+      "line2": "2 35935  98.3973 240.4420 0008685  90.7650 269.4545 14.60648700912571"
     },
     "36122": {
       "line1": "1 36122U 09072B   26323.96574653 -.00000120  00000+0 -19781-3 0  9996",
@@ -14882,7 +14882,8 @@
     ],
     "35935": [
       1.920139836043295,
-      0.06030384139264363
+      0.06030384139264363,
+      0.8977366458325745
     ],
     "36799": [
       52.547966781787544,
@@ -88216,12 +88217,12 @@
     "33591": {
       "norad_id": 33591,
       "total_observations": 25,
-      "good_count": 0,
-      "bad_count": 10,
+      "good_count": 1,
+      "bad_count": 9,
       "unvetted_count": 15,
-      "success_rate": 0.0,
+      "success_rate": 0.1,
       "is_degraded": true,
-      "reason": "only 0/10 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
+      "reason": "only 1/10 recent vetted observations were good (10%) -- worth checking against the TLE-residual signal"
     },
     "37849": {
       "norad_id": 37849,
@@ -88287,11 +88288,11 @@
       "norad_id": 24278,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 6,
-      "unvetted_count": 19,
+      "bad_count": 9,
+      "unvetted_count": 16,
       "success_rate": 0.0,
       "is_degraded": true,
-      "reason": "only 0/6 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
+      "reason": "only 0/9 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
     },
     "25867": {
       "norad_id": 25867,
@@ -88327,11 +88328,11 @@
       "norad_id": 26931,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 0,
-      "unvetted_count": 25,
-      "success_rate": null,
+      "bad_count": 1,
+      "unvetted_count": 24,
+      "success_rate": 0.0,
       "is_degraded": false,
-      "reason": "not enough vetted observations yet to judge"
+      "reason": "0/1 recent vetted observations were good (0%)"
     },
     "28485": {
       "norad_id": 28485,
@@ -88386,12 +88387,12 @@
     "35932": {
       "norad_id": 35932,
       "total_observations": 25,
-      "good_count": 1,
+      "good_count": 0,
       "bad_count": 5,
-      "unvetted_count": 19,
-      "success_rate": 0.16666666666666666,
+      "unvetted_count": 20,
+      "success_rate": 0.0,
       "is_degraded": true,
-      "reason": "only 1/6 recent vetted observations were good (17%) -- worth checking against the TLE-residual signal"
+      "reason": "only 0/5 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
     },
     "35933": {
       "norad_id": 35933,
@@ -88627,11 +88628,11 @@
       "norad_id": 48274,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 10,
-      "unvetted_count": 15,
+      "bad_count": 11,
+      "unvetted_count": 14,
       "success_rate": 0.0,
       "is_degraded": true,
-      "reason": "only 0/10 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
+      "reason": "only 0/11 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
     },
     "49044": {
       "norad_id": 49044,
@@ -89329,10 +89330,10 @@
         "plasma wave measurements from interstellar space"
       ],
       "description": "Voyager 1's cameras were switched off in 1990 after its 'Pale Blue Dot' photo, and NASA has been shutting down its remaining science instruments one by one to conserve its dwindling power supply -- the cosmic ray subsystem was turned off in February 2026 and the low-energy charged particle instrument in April 2026. As of mid-2026, only the magnetometer and Plasma Wave Subsystem are still switched on.",
-      "epoch": "2026-Nov-29 17:19:00.0000",
-      "distance_from_earth_km": 25924619182.46777,
-      "distance_from_earth_au": 173.29537553683758,
-      "speed_km_s": 37.3407902645529
+      "epoch": "2026-Nov-29 23:40:00.0000",
+      "distance_from_earth_km": 25925092856.51891,
+      "distance_from_earth_au": 173.2985418523,
+      "speed_km_s": 37.2927619315062
     },
     {
       "key": "voyager_2",
@@ -89350,10 +89351,10 @@
         "plasma wave measurements from interstellar space"
       ],
       "description": "Like its twin, Voyager 2's cameras were switched off in 1990. Its plasma science instrument was switched off in October 2024, and its cosmic ray subsystem is scheduled for shutdown in 2026, as NASA conserves its dwindling power supply. Its magnetometer and Plasma Wave Subsystem are still returning real data from interstellar space.",
-      "epoch": "2026-Nov-29 17:19:00.0000",
-      "distance_from_earth_km": 21716442324.93324,
-      "distance_from_earth_au": 145.16545070673416,
-      "speed_km_s": 39.91685156449823
+      "epoch": "2026-Nov-29 23:40:00.0000",
+      "distance_from_earth_km": 21717152321.68625,
+      "distance_from_earth_au": 145.17019674188617,
+      "speed_km_s": 39.894205378918905
     },
     {
       "key": "pioneer_10",
@@ -89365,10 +89366,10 @@
       "instruments": [],
       "data_products": [],
       "description": "Contact with Pioneer 10 was lost in January 2003 -- none of its instruments have reported data since. The distance/speed shown here is NASA/JPL's tracking-based estimate of where it physically is, not something the spacecraft itself is transmitting.",
-      "epoch": "2026-Nov-29 17:19:00.0000",
-      "distance_from_earth_km": 21149748089.92859,
-      "distance_from_earth_au": 141.37733372115832,
-      "speed_km_s": 29.15586863908548
+      "epoch": "2026-Nov-29 23:40:00.0000",
+      "distance_from_earth_km": 21149868786.61477,
+      "distance_from_earth_au": 141.37814052867245,
+      "speed_km_s": 29.211903468274834
     },
     {
       "key": "pioneer_11",
@@ -89380,10 +89381,10 @@
       "instruments": [],
       "data_products": [],
       "description": "Last contact with Pioneer 11 was in 1995 -- none of its instruments have reported data since. The distance/speed shown here is NASA/JPL's tracking-based estimate of where it physically is, not something the spacecraft itself is transmitting.",
-      "epoch": "2026-Nov-29 17:19:00.0000",
-      "distance_from_earth_km": 17816127547.94397,
-      "distance_from_earth_au": 119.09345677567836,
-      "speed_km_s": 38.633437592948226
+      "epoch": "2026-Nov-29 23:40:00.0000",
+      "distance_from_earth_km": 17816780317.04718,
+      "distance_from_earth_au": 119.0978202676195,
+      "speed_km_s": 38.60729629614558
     }
   ],
   "volcano_alerts": [
@@ -89400,8 +89401,8 @@
       "observatory": "Hawaiian Volcano Observatory",
       "alert_level": "ADVISORY",
       "color_code": "YELLOW",
-      "sent_utc": "2026-11-28 18:01:07",
-      "notice_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-11-28T17:08:29+00:00"
+      "sent_utc": "2026-11-29 18:44:17",
+      "notice_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-11-29T17:00:44+00:00"
     },
     {
       "volcano_name": "Ahyi Seamount",
