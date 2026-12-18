@@ -949,8 +949,8 @@
       "line2": "2 37731  97.8922 304.2320 0052636 147.1800 272.7900 14.81795294832029"
     },
     "37781": {
-      "line1": "1 37781U 11043A   26352.30811641  .00000131  00000+0  20238-3 0  9999",
-      "line2": "2 37781  99.3477 350.0931 0002414  46.4582 313.6764 13.68627546771898"
+      "line1": "1 37781U 11043A   26352.52744647 -.00000044  00000+0 -10455-5 0  9991",
+      "line2": "2 37781  99.3474 350.3051 0002822  47.3146 312.8237 13.68520080771925"
     },
     "37791": {
       "line1": "1 37791U 11044D   26352.25405113  .00000306  00000+0  61399-4 0  9996",
@@ -1313,8 +1313,8 @@
       "line2": "2 41877  98.7355  64.0836 0001175 262.7504  97.3539 14.21621003520455"
     },
     "41882": {
-      "line1": "1 41882U 16077A   26352.31995784 -.00000333  00000+0  00000+0 0  9996",
-      "line2": "2 41882   2.7849  77.9926 0006948 202.8771  45.3930  1.00164745 36774"
+      "line1": "1 41882U 16077A   26352.66312377 -.00000333  00000+0  00000+0 0  9995",
+      "line2": "2 41882   2.7858  77.9901 0008242 217.8036 154.1655  1.00117623 36783"
     },
     "41884": {
       "line1": "1 41884U 16078A   26351.73224947  .00021520  00000+0  20324-3 0  9995",
@@ -9471,7 +9471,6 @@
       0.04885610935586757
     ],
     "37781": [
-      54.13414181730762,
       20.500811246176315,
       3.992231468469783,
       37.71917447409947,
@@ -9480,7 +9479,8 @@
       0.4842845070568865,
       41.6987605043673,
       9.707528083115152,
-      1.11062675267175
+      1.11062675267175,
+      49.32782663835542
     ],
     "37791": [
       0.38409304901461294,
@@ -10563,7 +10563,6 @@
       0.7880912669351592
     ],
     "41882": [
-      0.8989477518098807,
       2.631461669153321,
       0.8413714171875258,
       0.6897752557321192,
@@ -10572,7 +10571,8 @@
       90.41437254276285,
       101.94565439842657,
       139.5425615223268,
-      5.733204210643
+      5.733204210643,
+      67.61551167210753
     ],
     "41884": [
       0.8706057236463124,
@@ -32333,6 +32333,18 @@
         "delta_sma_km": 0.4739695808821125,
         "delta_incl_deg": -0.0006999999999943587,
         "delta_ecc": 4.0199999999999974e-05
+      },
+      {
+        "timestamp": "2026-12-18T18:31:13.753954+00:00",
+        "residual_km": 10.819075176260093,
+        "residual_km_per_day": 49.32782663835542,
+        "epoch_gap_days": 0.21933006,
+        "z_score": 1.6759260603773307,
+        "reason": "within this object's normal drift pattern | element change: semi-major axis +0.39 km",
+        "detection": "elements",
+        "delta_sma_km": 0.3864867630391018,
+        "delta_incl_deg": -0.0003000000000157569,
+        "delta_ecc": 4.079999999999996e-05
       }
     ],
     "38552": [
@@ -42955,6 +42967,18 @@
         "delta_sma_km": 10.750237960433878,
         "delta_incl_deg": 0.0009000000000003575,
         "delta_ecc": -2.969999999999991e-05
+      },
+      {
+        "timestamp": "2026-12-18T18:31:13.754763+00:00",
+        "residual_km": 23.203339945384638,
+        "residual_km_per_day": 67.61551167210753,
+        "epoch_gap_days": 0.34316593,
+        "z_score": 0.5733468736965883,
+        "reason": "within this object's normal drift pattern | element change: semi-major axis +13.24 km",
+        "detection": "elements",
+        "delta_sma_km": 13.238733665573818,
+        "delta_incl_deg": 0.0009000000000003575,
+        "delta_ecc": 0.0001294
       }
     ],
     "41884": [
@@ -108229,11 +108253,11 @@
       "norad_id": 33591,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 4,
-      "unvetted_count": 21,
+      "bad_count": 5,
+      "unvetted_count": 20,
       "success_rate": 0.0,
       "is_degraded": true,
-      "reason": "only 0/4 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
+      "reason": "only 0/5 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
     },
     "37849": {
       "norad_id": 37849,
@@ -108289,11 +108313,11 @@
       "norad_id": 7530,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 0,
-      "unvetted_count": 25,
-      "success_rate": null,
+      "bad_count": 2,
+      "unvetted_count": 23,
+      "success_rate": 0.0,
       "is_degraded": false,
-      "reason": "not enough vetted observations yet to judge"
+      "reason": "0/2 recent vetted observations were good (0%)"
     },
     "24278": {
       "norad_id": 24278,
@@ -108339,11 +108363,11 @@
       "norad_id": 26931,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 3,
-      "unvetted_count": 22,
+      "bad_count": 2,
+      "unvetted_count": 23,
       "success_rate": 0.0,
-      "is_degraded": true,
-      "reason": "only 0/3 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
+      "is_degraded": false,
+      "reason": "0/2 recent vetted observations were good (0%)"
     },
     "28485": {
       "norad_id": 28485,
@@ -108399,21 +108423,21 @@
       "norad_id": 35932,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 8,
-      "unvetted_count": 17,
+      "bad_count": 10,
+      "unvetted_count": 15,
       "success_rate": 0.0,
       "is_degraded": true,
-      "reason": "only 0/8 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
+      "reason": "only 0/10 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
     },
     "35933": {
       "norad_id": 35933,
       "total_observations": 25,
       "good_count": 6,
-      "bad_count": 5,
-      "unvetted_count": 14,
-      "success_rate": 0.5454545454545454,
+      "bad_count": 4,
+      "unvetted_count": 15,
+      "success_rate": 0.6,
       "is_degraded": false,
-      "reason": "6/11 recent vetted observations were good (55%)"
+      "reason": "6/10 recent vetted observations were good (60%)"
     },
     "36086": {
       "norad_id": 36086,
@@ -108639,11 +108663,11 @@
       "norad_id": 48274,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 7,
-      "unvetted_count": 18,
+      "bad_count": 8,
+      "unvetted_count": 17,
       "success_rate": 0.0,
       "is_degraded": true,
-      "reason": "only 0/7 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
+      "reason": "only 0/8 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
     },
     "49044": {
       "norad_id": 49044,
@@ -109341,10 +109365,10 @@
         "plasma wave measurements from interstellar space"
       ],
       "description": "Voyager 1's cameras were switched off in 1990 after its 'Pale Blue Dot' photo, and NASA has been shutting down its remaining science instruments one by one to conserve its dwindling power supply -- the cosmic ray subsystem was turned off in February 2026 and the low-energy charged particle instrument in April 2026. As of mid-2026, only the magnetometer and Plasma Wave Subsystem are still switched on.",
-      "epoch": "2026-Dec-18 13:31:00.0000",
-      "distance_from_earth_km": 25951878598.55754,
-      "distance_from_earth_au": 173.4775934785918,
-      "speed_km_s": 33.56255226913165
+      "epoch": "2026-Dec-18 18:32:00.0000",
+      "distance_from_earth_km": 25952107260.12415,
+      "distance_from_earth_au": 173.47912198675533,
+      "speed_km_s": 33.51738675216888
     },
     {
       "key": "voyager_2",
@@ -109362,10 +109386,10 @@
         "plasma wave measurements from interstellar space"
       ],
       "description": "Like its twin, Voyager 2's cameras were switched off in 1990. Its plasma science instrument was switched off in October 2024, and its cosmic ray subsystem is scheduled for shutdown in 2026, as NASA conserves its dwindling power supply. Its magnetometer and Plasma Wave Subsystem are still returning real data from interstellar space.",
-      "epoch": "2026-Dec-18 13:31:00.0000",
-      "distance_from_earth_km": 21762048491.99623,
-      "distance_from_earth_au": 145.47030910377947,
-      "speed_km_s": 37.90210410637695
+      "epoch": "2026-Dec-18 18:32:00.0000",
+      "distance_from_earth_km": 21762493512.80247,
+      "distance_from_earth_au": 145.47328388412998,
+      "speed_km_s": 37.87563955490486
     },
     {
       "key": "pioneer_10",
@@ -109377,10 +109401,10 @@
       "instruments": [],
       "data_products": [],
       "description": "Contact with Pioneer 10 was lost in January 2003 -- none of its instruments have reported data since. The distance/speed shown here is NASA/JPL's tracking-based estimate of where it physically is, not something the spacecraft itself is transmitting.",
-      "epoch": "2026-Dec-18 13:31:00.0000",
-      "distance_from_earth_km": 21166299971.46338,
-      "distance_from_earth_au": 141.4879762153151,
-      "speed_km_s": 32.9759104036236
+      "epoch": "2026-Dec-18 18:32:00.0000",
+      "distance_from_earth_km": 21166574897.72098,
+      "distance_from_earth_au": 141.48981398383623,
+      "speed_km_s": 33.01545057226963
     },
     {
       "key": "pioneer_11",
@@ -109392,10 +109416,10 @@
       "instruments": [],
       "data_products": [],
       "description": "Last contact with Pioneer 11 was in 1995 -- none of its instruments have reported data since. The distance/speed shown here is NASA/JPL's tracking-based estimate of where it physically is, not something the spacecraft itself is transmitting.",
-      "epoch": "2026-Dec-18 13:31:00.0000",
-      "distance_from_earth_km": 17856032752.02939,
-      "distance_from_earth_au": 119.36020658901926,
-      "speed_km_s": 36.33798419417854
+      "epoch": "2026-Dec-18 18:32:00.0000",
+      "distance_from_earth_km": 17856395842.91579,
+      "distance_from_earth_au": 119.36263370168271,
+      "speed_km_s": 36.308040338323
     }
   ],
   "volcano_alerts": [
