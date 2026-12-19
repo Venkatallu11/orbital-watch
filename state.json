@@ -1569,8 +1569,8 @@
       "line2": "2 48269  97.5625  76.8655 0000922 316.7931  43.3247 15.47905498309383"
     },
     "48865": {
-      "line1": "1 48865U 21056A   26352.88753859  .00002408  00000+0  78963-4 0  9996",
-      "line2": "2 48865  67.1429 261.1172 0008341 268.7118  91.3081 15.33838071307046"
+      "line1": "1 48865U 21056A   26353.08316288  .00001986  00000+0  66188-4 0  9996",
+      "line2": "2 48865  67.1420 260.5257 0008384 269.5015  90.5179 15.33820926307078"
     },
     "49008": {
       "line1": "1 49008U 21062A   26352.89709531 -.00000226  00000+0 -85828-4 0  9998",
@@ -11331,7 +11331,6 @@
       0.7725578121048633
     ],
     "48865": [
-      0.3431213194386982,
       0.6060574481339581,
       9.528915061265353,
       1.0214904589331637,
@@ -11340,7 +11339,8 @@
       0.5810717522326794,
       0.21905007043523608,
       0.483215702556814,
-      1.4549646259462592
+      1.4549646259462592,
+      8.278407284260018
     ],
     "49008": [
       1.3771556997280658,
@@ -109059,11 +109059,11 @@
       "norad_id": 33591,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 5,
-      "unvetted_count": 20,
+      "bad_count": 4,
+      "unvetted_count": 21,
       "success_rate": 0.0,
       "is_degraded": true,
-      "reason": "only 0/5 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
+      "reason": "only 0/4 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
     },
     "37849": {
       "norad_id": 37849,
@@ -109118,12 +109118,12 @@
     "7530": {
       "norad_id": 7530,
       "total_observations": 25,
-      "good_count": 0,
-      "bad_count": 2,
-      "unvetted_count": 23,
-      "success_rate": 0.0,
-      "is_degraded": false,
-      "reason": "0/2 recent vetted observations were good (0%)"
+      "good_count": 1,
+      "bad_count": 3,
+      "unvetted_count": 21,
+      "success_rate": 0.25,
+      "is_degraded": true,
+      "reason": "only 1/4 recent vetted observations were good (25%) -- worth checking against the TLE-residual signal"
     },
     "24278": {
       "norad_id": 24278,
@@ -109188,12 +109188,12 @@
     "29479": {
       "norad_id": 29479,
       "total_observations": 25,
-      "good_count": 11,
+      "good_count": 12,
       "bad_count": 2,
-      "unvetted_count": 12,
-      "success_rate": 0.8461538461538461,
+      "unvetted_count": 11,
+      "success_rate": 0.8571428571428571,
       "is_degraded": false,
-      "reason": "11/13 recent vetted observations were good (85%)"
+      "reason": "12/14 recent vetted observations were good (86%)"
     },
     "32275": {
       "norad_id": 32275,
@@ -109229,21 +109229,21 @@
       "norad_id": 35932,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 7,
-      "unvetted_count": 18,
+      "bad_count": 6,
+      "unvetted_count": 19,
       "success_rate": 0.0,
       "is_degraded": true,
-      "reason": "only 0/7 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
+      "reason": "only 0/6 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
     },
     "35933": {
       "norad_id": 35933,
       "total_observations": 25,
-      "good_count": 2,
-      "bad_count": 2,
-      "unvetted_count": 21,
+      "good_count": 1,
+      "bad_count": 1,
+      "unvetted_count": 23,
       "success_rate": 0.5,
       "is_degraded": false,
-      "reason": "2/4 recent vetted observations were good (50%)"
+      "reason": "1/2 recent vetted observations were good (50%)"
     },
     "36086": {
       "norad_id": 36086,
@@ -109468,12 +109468,12 @@
     "48274": {
       "norad_id": 48274,
       "total_observations": 25,
-      "good_count": 0,
-      "bad_count": 9,
-      "unvetted_count": 16,
-      "success_rate": 0.0,
+      "good_count": 1,
+      "bad_count": 10,
+      "unvetted_count": 14,
+      "success_rate": 0.09090909090909091,
       "is_degraded": true,
-      "reason": "only 0/9 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
+      "reason": "only 1/11 recent vetted observations were good (9%) -- worth checking against the TLE-residual signal"
     },
     "49044": {
       "norad_id": 49044,
@@ -109539,11 +109539,11 @@
       "norad_id": 35951,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 20,
-      "unvetted_count": 5,
+      "bad_count": 19,
+      "unvetted_count": 6,
       "success_rate": 0.0,
       "is_degraded": true,
-      "reason": "only 0/20 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
+      "reason": "only 0/19 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
     },
     "694": {
       "norad_id": 694,
@@ -110171,10 +110171,10 @@
         "plasma wave measurements from interstellar space"
       ],
       "description": "Voyager 1's cameras were switched off in 1990 after its 'Pale Blue Dot' photo, and NASA has been shutting down its remaining science instruments one by one to conserve its dwindling power supply -- the cosmic ray subsystem was turned off in February 2026 and the low-energy charged particle instrument in April 2026. As of mid-2026, only the magnetometer and Plasma Wave Subsystem are still switched on.",
-      "epoch": "2026-Dec-19 01:48:00.0000",
-      "distance_from_earth_km": 25952435643.89753,
-      "distance_from_earth_au": 173.48131709669804,
-      "speed_km_s": 33.4518965847561
+      "epoch": "2026-Dec-19 07:15:00.0000",
+      "distance_from_earth_km": 25952679733.71352,
+      "distance_from_earth_au": 173.48294873633867,
+      "speed_km_s": 33.40272903309887
     },
     {
       "key": "voyager_2",
@@ -110192,10 +110192,10 @@
         "plasma wave measurements from interstellar space"
       ],
       "description": "Like its twin, Voyager 2's cameras were switched off in 1990. Its plasma science instrument was switched off in October 2024, and its cosmic ray subsystem is scheduled for shutdown in 2026, as NASA conserves its dwindling power supply. Its magnetometer and Plasma Wave Subsystem are still returning real data from interstellar space.",
-      "epoch": "2026-Dec-19 01:48:00.0000",
-      "distance_from_earth_km": 21763135610.9398,
-      "distance_from_earth_au": 145.47757604507,
-      "speed_km_s": 37.83719091640426
+      "epoch": "2026-Dec-19 07:15:00.0000",
+      "distance_from_earth_km": 21763615227.2883,
+      "distance_from_earth_au": 145.48078208233682,
+      "speed_km_s": 37.80826776722003
     },
     {
       "key": "pioneer_10",
@@ -110207,10 +110207,10 @@
       "instruments": [],
       "data_products": [],
       "description": "Contact with Pioneer 10 was lost in January 2003 -- none of its instruments have reported data since. The distance/speed shown here is NASA/JPL's tracking-based estimate of where it physically is, not something the spacecraft itself is transmitting.",
-      "epoch": "2026-Dec-19 01:48:00.0000",
-      "distance_from_earth_km": 21166976660.85259,
-      "distance_from_earth_au": 141.49249960449197,
-      "speed_km_s": 33.07261004074914
+      "epoch": "2026-Dec-19 07:15:00.0000",
+      "distance_from_earth_km": 21167280722.83728,
+      "distance_from_earth_au": 141.4945321333192,
+      "speed_km_s": 33.11539188707973
     },
     {
       "key": "pioneer_11",
@@ -110222,10 +110222,10 @@
       "instruments": [],
       "data_products": [],
       "description": "Last contact with Pioneer 11 was in 1995 -- none of its instruments have reported data since. The distance/speed shown here is NASA/JPL's tracking-based estimate of where it physically is, not something the spacecraft itself is transmitting.",
-      "epoch": "2026-Dec-19 01:48:00.0000",
-      "distance_from_earth_km": 17856918539.99026,
-      "distance_from_earth_au": 119.36612771581557,
-      "speed_km_s": 36.26453942978059
+      "epoch": "2026-Dec-19 07:15:00.0000",
+      "distance_from_earth_km": 17857308042.82032,
+      "distance_from_earth_au": 119.36873138141746,
+      "speed_km_s": 36.231817523491394
     }
   ],
   "volcano_alerts": [
