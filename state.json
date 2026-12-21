@@ -245,8 +245,8 @@
       "line2": "2 04327  99.3013 282.4403 0005172 146.7989 295.7560 13.58753932818721"
     },
     "5118": {
-      "line1": "1 05118U 71028B   26354.78863162  .00664844 -95639-6  38398-3 0  9999",
-      "line2": "2 05118  81.2169  49.8536 0004619 289.4618  70.6167 16.18904023 33778"
+      "line1": "1 05118U 71028B   26355.09764586  .00701028 -95747-6  39156-3 0  9993",
+      "line2": "2 05118  81.2169  49.4375 0004577 288.7660  71.3127 16.19350002 33820"
     },
     "5560": {
       "line1": "1 05560U 71089A   26354.62719615  .00000164  00000+0  41774-4 0  9995",
@@ -7383,7 +7383,6 @@
       0.04170025786781261
     ],
     "5118": [
-      0.6019437676852261,
       0.934357001420698,
       2.9509078956638852,
       1.5509794631097127,
@@ -7392,7 +7391,8 @@
       7.183166833194713,
       2.4851933884022905,
       2.854469813069086,
-      0.46894865838899713
+      0.46894865838899713,
+      8.6933964223313
     ],
     "5560": [
       0.13660439129464647,
@@ -29206,6 +29206,18 @@
         "delta_sma_km": -0.903927422776178,
         "delta_incl_deg": 9.999999998828933e-05,
         "delta_ecc": -3.899999999999986e-06
+      },
+      {
+        "timestamp": "2026-12-21T08:06:38.612104+00:00",
+        "residual_km": 2.686383288465426,
+        "residual_km_per_day": 8.6933964223313,
+        "epoch_gap_days": 0.30901424,
+        "z_score": 3.4217055870402824,
+        "reason": "residual 8.693 km/day is 3.4 sigma above this object's recent baseline (2.196 km/day avg) | element change: semi-major axis -1.21 km",
+        "detection": "residual+elements",
+        "delta_sma_km": -1.2119651554694428,
+        "delta_incl_deg": 0.0,
+        "delta_ecc": -4.199999999999994e-06
       }
     ],
     "5730": [
@@ -111652,21 +111664,21 @@
       "norad_id": 7530,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 3,
-      "unvetted_count": 22,
+      "bad_count": 2,
+      "unvetted_count": 23,
       "success_rate": 0.0,
-      "is_degraded": true,
-      "reason": "only 0/3 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
+      "is_degraded": false,
+      "reason": "0/2 recent vetted observations were good (0%)"
     },
     "24278": {
       "norad_id": 24278,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 3,
-      "unvetted_count": 22,
-      "success_rate": 0.0,
-      "is_degraded": true,
-      "reason": "only 0/3 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
+      "bad_count": 0,
+      "unvetted_count": 25,
+      "success_rate": null,
+      "is_degraded": false,
+      "reason": "not enough vetted observations yet to judge"
     },
     "25867": {
       "norad_id": 25867,
@@ -111771,12 +111783,12 @@
     "35933": {
       "norad_id": 35933,
       "total_observations": 25,
-      "good_count": 5,
+      "good_count": 4,
       "bad_count": 2,
-      "unvetted_count": 18,
-      "success_rate": 0.7142857142857143,
+      "unvetted_count": 19,
+      "success_rate": 0.6666666666666666,
       "is_degraded": false,
-      "reason": "5/7 recent vetted observations were good (71%)"
+      "reason": "4/6 recent vetted observations were good (67%)"
     },
     "36086": {
       "norad_id": 36086,
@@ -112704,10 +112716,10 @@
         "plasma wave measurements from interstellar space"
       ],
       "description": "Voyager 1's cameras were switched off in 1990 after its 'Pale Blue Dot' photo, and NASA has been shutting down its remaining science instruments one by one to conserve its dwindling power supply -- the cosmic ray subsystem was turned off in February 2026 and the low-energy charged particle instrument in April 2026. As of mid-2026, only the magnetometer and Plasma Wave Subsystem are still switched on.",
-      "epoch": "2026-Dec-21 01:49:00.0000",
-      "distance_from_earth_km": 25954521560.20857,
-      "distance_from_earth_au": 173.49526058600892,
-      "speed_km_s": 33.01748598369342
+      "epoch": "2026-Dec-21 08:07:00.0000",
+      "distance_from_earth_km": 25954784456.28491,
+      "distance_from_earth_au": 173.49701793773534,
+      "speed_km_s": 32.96032050771066
     },
     {
       "key": "voyager_2",
@@ -112725,10 +112737,10 @@
         "plasma wave measurements from interstellar space"
       ],
       "description": "Like its twin, Voyager 2's cameras were switched off in 1990. Its plasma science instrument was switched off in October 2024, and its cosmic ray subsystem is scheduled for shutdown in 2026, as NASA conserves its dwindling power supply. Its magnetometer and Plasma Wave Subsystem are still returning real data from interstellar space.",
-      "epoch": "2026-Dec-21 01:49:00.0000",
-      "distance_from_earth_km": 21767303224.68267,
-      "distance_from_earth_au": 145.5054348222262,
-      "speed_km_s": 37.5800325095865
+      "epoch": "2026-Dec-21 08:07:00.0000",
+      "distance_from_earth_km": 21767840285.06025,
+      "distance_from_earth_au": 145.50902484911003,
+      "speed_km_s": 37.54593457124861
     },
     {
       "key": "pioneer_10",
@@ -112740,10 +112752,10 @@
       "instruments": [],
       "data_products": [],
       "description": "Contact with Pioneer 10 was lost in January 2003 -- none of its instruments have reported data since. The distance/speed shown here is NASA/JPL's tracking-based estimate of where it physically is, not something the spacecraft itself is transmitting.",
-      "epoch": "2026-Dec-21 01:49:00.0000",
-      "distance_from_earth_km": 21169736158.94064,
-      "distance_from_earth_au": 141.51094570987527,
-      "speed_km_s": 33.44709545554024
+      "epoch": "2026-Dec-21 08:07:00.0000",
+      "distance_from_earth_km": 21170111678.58757,
+      "distance_from_earth_au": 141.51345590367131,
+      "speed_km_s": 33.495847470011874
     },
     {
       "key": "pioneer_11",
@@ -112755,10 +112767,10 @@
       "instruments": [],
       "data_products": [],
       "description": "Last contact with Pioneer 11 was in 1995 -- none of its instruments have reported data since. The distance/speed shown here is NASA/JPL's tracking-based estimate of where it physically is, not something the spacecraft itself is transmitting.",
-      "epoch": "2026-Dec-21 01:49:00.0000",
-      "distance_from_earth_km": 17860275656.50298,
-      "distance_from_earth_au": 119.38856865362443,
-      "speed_km_s": 35.973644542501184
+      "epoch": "2026-Dec-21 08:07:00.0000",
+      "distance_from_earth_km": 17860703608.71939,
+      "distance_from_earth_au": 119.3914293374992,
+      "speed_km_s": 35.93507757542094
     }
   ],
   "volcano_alerts": [
