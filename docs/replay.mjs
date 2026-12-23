@@ -242,14 +242,23 @@ async function select() {
   $("next").disabled = index >= choices.length - 1;
   $("share").disabled = !s;
   if (!s) {
+    const id = $("satellite").value;
+    syncObjectLinks(id);
     put(
       "error",
-      "No eligible case for this selection. Reset to explore the fleet.",
+      "No eligible replay for this selection. Choose another satellite or reset the filters. ",
     );
+    if (id) {
+      const link = document.createElement("a");
+      link.href = $("browse").href;
+      link.textContent = "Open this object in Orbit Atlas ↗";
+      $("error").append(link);
+    }
     return;
   }
   history.replaceState(null, "", "?id=" + s.id + "&case=" + s.sha);
-  $("atlas").href = $("profile").href = "atlas.html?id=" + s.id;
+  syncObjectLinks(s.id);
+  $("profile").href = "atlas.html?id=" + s.id;
   try {
     if (!cache.has(s.id))
       cache.set(s.id, await json("replay/" + s.id + ".json"));
@@ -381,14 +390,12 @@ function timing(pool) {
   }
 }
 function filter(initial = false) {
-  const q = $("query").value.trim().toLowerCase(),
+  const q = $("satellite").value,
     out = $("outcome").value,
     kind = $("signature").value;
   choices = all.filter(
     (s) =>
-      (!q ||
-        String(s.id) === q ||
-        catalog.get(s.id)?.toLowerCase().includes(q)) &&
+      (!q || String(s.id) === q) &&
       s.kind.includes(kind) &&
       (!out ||
         {
@@ -513,14 +520,103 @@ try {
       new Set(scored.map((s) => s.id)).size +
       " scored objects",
   );
-  $("query").value = params.get("id") || "25544";
-  for (const id of ["query", "outcome", "signature", "floor"])
-    $(id).oninput = () => filter();
-  $("clear").onclick = () => {
+  const counts = new Map();
+  for (const s of all) counts.set(s.id, (counts.get(s.id) || 0) + 1);
+  const names = [...counts.keys()]
+    .map((id) => ({ id, name: catalog.get(id) || "NORAD " + id }))
+    .sort(
+      (a, b) =>
+        a.name.localeCompare(b.name, undefined, { numeric: true }) ||
+        a.id - b.id,
+    );
+  const picker = $("satellite"),
+    search = $("query"),
+    results = $("suggestions");
+  picker.replaceChildren(
+    new Option("All " + names.length + " objects with replays", ""),
+  );
+  for (const { id, name } of names)
+    picker.add(new Option(name + " · " + id, id));
+  const initial = params.get("id") || "25544";
+  if (/^\d+$/.test(initial) && !counts.has(+initial)) {
+    picker.add(
+      new Option(
+        (catalog.get(+initial) || "NORAD " + initial) + " · No replay",
+        initial,
+      ),
+    );
+  }
+  picker.value = /^\d+$/.test(initial) ? initial : "";
+  picker.disabled = search.disabled = false;
+  function resetFilters() {
     $("floor").value = "0";
-    $("query").value = $("outcome").value = $("signature").value = "";
+    $("outcome").value = $("signature").value = "";
+  }
+  function highlight() {
+    for (const btn of $("quick").children)
+      btn.setAttribute("aria-pressed", String(btn.value === picker.value));
+  }
+  function choose(id) {
+    search.value = "";
+    results.hidden = true;
+    picker.value = id;
+    resetFilters();
+    highlight();
     filter();
+  }
+  picker.onchange = () => choose(picker.value);
+  function shortcut(name, id) {
+    const button = document.createElement("button");
+    button.textContent = name;
+    button.value = id;
+    button.onclick = () => choose(id);
+    return button;
+  }
+  quickPicks(
+    names.map((s) => ({ norad_id: s.id })),
+    choose,
+  );
+  highlight();
+  search.oninput = () => {
+    const q = search.value.trim().toLowerCase();
+    results.replaceChildren();
+    results.hidden = !q;
+    if (!q) return;
+    const matches = names.filter(
+      (s) => s.name.toLowerCase().includes(q) || String(s.id).startsWith(q),
+    );
+    for (const { name, id } of matches.slice(0, 8))
+      results.append(shortcut(name + " · " + id, id));
+    if (!matches.length)
+      results.append("No replay found. Try another name or open the Atlas.");
+    else if (matches.length > 8)
+      results.append(
+        "Showing 8 of " + matches.length + ". Type more to narrow the list.",
+      );
+    const other = [...catalog].find(
+      ([id, name]) =>
+        !counts.has(id) && (String(id) === q || name.toLowerCase() === q),
+    );
+    if (other) {
+      const link = document.createElement("a");
+      link.href = "atlas.html?id=" + other[0];
+      link.textContent = "Open " + other[1] + " in 3D Atlas ↗";
+      results.append(link);
+    }
   };
+  search.onkeydown = (e) => {
+    if (e.key === "Enter" && !results.hidden) {
+      e.preventDefault();
+      results.querySelector("button,a")?.click();
+    }
+    if (e.key === "Escape") {
+      search.value = "";
+      results.hidden = true;
+    }
+  };
+  for (const id of ["outcome", "signature", "floor"])
+    $(id).oninput = () => filter();
+  $("clear").onclick = () => choose("");
   filter(true);
 } catch (e) {
   put("source", "Archive unavailable");

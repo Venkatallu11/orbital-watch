@@ -1523,7 +1523,10 @@ function renderHistory(sat) {
 }
 
 function selectSatellite(noradId) {
-  document.getElementById("atlas-link").href = siteData.fleet?.some(s => s.norad_id === noradId) ? "atlas.html?id=" + noradId : "atlas.html";
+  syncObjectLinks(noradId);
+  document.getElementById("missing-object").hidden = true;
+  document.querySelector(".panels").hidden = false;
+  document.getElementById("godeye-toggle").disabled = false;
   const sat = siteData.satellites.find((s) => s.norad_id === noradId);
   if (!sat) return;
   startTracking(sat);
@@ -1611,13 +1614,26 @@ function loadData() {
       // view: select that satellite and restore its simulated time/speed
       // BEFORE tracking starts, so the globe opens on the shared moment
       // rather than snapping to the present first.
-      const lens = readUrlHash();
+      quickPicks(siteData.satellites, id => {
+        if (godEye.active) exitGodEye();
+        select.value = String(id);
+        selectSatellite(id);
+      });
+      const requested = Number(new URLSearchParams(location.search).get("id")) || 25544;
+      const lens = readUrlHash() || {norad_id:requested,mode:"live"};
       let selectedId = null;
       if (lens && siteData.satellites.some((s) => s.norad_id === lens.norad_id)) {
         applyLensState(lens);
         selectedId = lens.norad_id;
-      } else if (select.options.length > 0) {
-        selectedId = Number(select.options[0].value);
+      } else {
+        select.selectedIndex = -1;
+        syncObjectLinks(lens.norad_id);
+        document.querySelector(".panels").hidden = true;
+        document.getElementById("godeye-toggle").disabled = true;
+        const note = document.getElementById("missing-object");
+        note.hidden = false;
+        note.textContent = "Cockpit data is unavailable for this object. Choose a supported satellite above or return to 3D Atlas.";
+
       }
 
       if (selectedId !== null) {
@@ -1704,7 +1720,7 @@ function enterGodEye() {
   if (godEye.active || !siteData) return;
   godEye.active = true;
   document.getElementById("godeye-toggle").classList.add("active");
-  document.getElementById("godeye-toggle").innerHTML = "🌍 Exit God's eye";
+  document.getElementById("godeye-toggle").innerHTML = "Exit fleet globe";
 
   // Stop the per-satellite tracking loop and time machine.
   if (simClock.rafId) cancelAnimationFrame(simClock.rafId);
@@ -1728,7 +1744,7 @@ function enterGodEye() {
   // Tell the visitor how many objects are actually on screen -- this scales
   // from the curated ~50 to the full group-fetched fleet (hundreds).
   document.getElementById("godeye-toggle").innerHTML =
-    `🌍 Exit God's eye (${godEye.entries.length})`;
+    `Exit fleet globe (${godEye.entries.length})`;
 
   populateGodEyeFilter();
   document.getElementById("godeye-controls").hidden = false;
@@ -1771,7 +1787,7 @@ function exitGodEye() {
   godEye.intervalId = null;
   const toggle = document.getElementById("godeye-toggle");
   toggle.classList.remove("active");
-  toggle.innerHTML = "🌍 God's eye view";
+  toggle.innerHTML = "Fleet globe";
   document.getElementById("godeye-controls").hidden = true;
   globeInstance.onPointClick(null);
 

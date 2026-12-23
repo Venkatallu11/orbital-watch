@@ -9,11 +9,20 @@
   <body>
   <link rel="stylesheet" href="sky.css">
   <script type="module" src="sky.mjs"></script>
-  <header>
-    <a href="index.html">◀ &nbsp; ORBITAL WATCH</a
-    ><span>ORBIT ATLAS &nbsp; / &nbsp; 01</span
-    ><button id="share">Copy object link</button>
-  </header>
+  <link rel="stylesheet" href="navigation.css">
+ <script src="navigation.js"></script>
+ <header class="ow">
+  <div class="ow-head"><strong>ORBITAL WATCH</strong><button id="share">Copy object link</button></div>
+  <nav aria-label="Orbital Watch tools"><a data-screen="atlas" href="atlas.html" aria-current="page">3D Atlas</a><a data-screen="replay" href="replay.html">Replay</a><a data-screen="instruments" href="instruments.html">Cockpit</a><details><summary>Labs</summary><div><a href="blackhole.html">Black holes</a><a href="galaxy.html">Galaxies</a><a href="universe.html">Cosmic web</a></div></details>
+  </nav>
+ </header>
+  <section id="picker" aria-label="Choose a satellite">
+    <label>Choose a satellite<select id="object" disabled><option>Loading satellites…</option></select></label>
+    <label>Search by name or NORAD ID<input id="search" type="search" placeholder="Try Hubble, Landsat or GPS" autocomplete="off"></label>
+    <div id="quick"></div>
+    <div class="collection"><label>Collection<select id="group"><option value="3d">With 3D orbit</option></select></label>
+    <span id="count" role="status"></span></div>
+  </section>
   <div id="sky-bar">
     <div id="sky-info"><small id="sky-status">OBSERVATORY · 25 s</small>
     <a id="sky-title" target="_blank" rel="noopener">Loading telescope images…</a>
@@ -27,23 +36,7 @@
     <span id="sky-note" role="status"></span>
   </div>
   <main>
-    <section class="filters">
-      <label
-        >Find an object<input
-          id="search"
-          type="search"
-          placeholder="Name, NORAD or launch ID"
-      /></label>
-      <label
-        >Collection<select id="group">
-          <option value="">All categories</option>
-        </select></label
-      >
-      <label
-        ><span id="count">Loading catalog…</span
-        ><select id="object"></select
-      ></label>
-    </section>
+
     <p id="coverage">Loading supplementary SATCAT launch records…</p>
     <p id="error" role="alert"></p>
     <div id="ready" hidden>

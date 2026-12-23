@@ -123,7 +123,8 @@ function select() {
   item = byId.get(Number($("object").value));
   $("ready").hidden = !item;
   if (!item) {
-    put("error", "No matches. Clear the search or change the collection.");
+    put("error", "No matches. Clear the search or change Collection to All objects.");
+    syncObjectLinks(null);
     return;
   }
   history.replaceState(null, "", "?id=" + item.norad_id);
@@ -176,7 +177,8 @@ function select() {
   );
   const orbit = !!item.line1;
   showFlags(item,data);
-  $("replay-link").href = $("lab-link").href = "replay.html?id=" + item.norad_id;
+  syncObjectLinks(item.norad_id);
+  $("lab-link").href = "replay.html?id=" + item.norad_id;
   $("stage").hidden = $("values").hidden = $("evidence").hidden = !orbit;
   $("planner").hidden = !orbit || decayed;
   $("stage").parentElement.classList.toggle("single", !orbit);
@@ -262,6 +264,7 @@ function filter(id) {
       " matches" +
       (list.length > 2000 ? " · first 2,000 + selection" : ""),
   );
+  $("object").disabled = !shown.length;
   $("object").replaceChildren(
     ...shown.map(
       (s) =>
@@ -276,7 +279,11 @@ function filter(id) {
 }
 $("group").onchange = () => filter(item?.norad_id);
 $("search").oninput = () => filter(item?.norad_id);
-$("object").onchange = select;
+$("object").onchange = () => {
+  const id = Number($("object").value);
+  $("search").value = "";
+  filter(id);
+};
 $("focus").onclick = view.face;
 $("reset").onclick = view.reset;
 $("now").onclick = () => jump(Date.now());
@@ -497,6 +504,12 @@ try {
   }
   for (const s of data.fleet) byId.set(s.norad_id, s);
   index();
+  if(!byId.has(initial))$("group").value=""
+  quickPicks(data.fleet,id=>{
+    $("search").value=""
+    $("group").value="3d"
+    filter(id)
+  })
   if (byId.has(initial)) filter(initial);
   try {
     const response = await fetch("catalog.json");
@@ -531,9 +544,13 @@ try {
     );
   }
   const wanted = item?.norad_id || initial;
-  filter(wanted);
-  if (!byId.has(wanted))
-    put("error", "Requested ID unavailable. Showing the first match instead.");
+  if(byId.has(wanted))filter(wanted);
+  if (!byId.has(wanted)) {
+    $("object").selectedIndex = -1;
+    select();
+    syncObjectLinks(wanted);
+    put("error", "No Atlas record for this ID. Choose a satellite above or open Cockpit for deep space probes.");
+  }
 } catch (e) {
   put("error", e.message);
 }

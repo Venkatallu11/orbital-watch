@@ -9,11 +9,24 @@
     <link rel="stylesheet" href="replay.css" />
   </head>
   <body>
-    <header>
-      <a id="atlas" href="atlas.html">◀ &nbsp; ORBIT ATLAS</a
-      ><span>ORBITAL WATCH &nbsp; / &nbsp; RESEARCH</span
-      ><button id="share">Copy case link</button>
-    </header>
+    <link rel="stylesheet" href="navigation.css">
+ <script src="navigation.js"></script>
+ <header class="ow">
+  <div class="ow-head"><strong>ORBITAL WATCH</strong><button id="share">Copy case link</button></div>
+  <nav aria-label="Orbital Watch tools"><a data-screen="atlas" href="atlas.html">3D Atlas</a><a data-screen="replay" href="replay.html" aria-current="page">Replay</a><a data-screen="instruments" href="instruments.html">Cockpit</a><details><summary>Labs</summary><div><a href="blackhole.html">Black holes</a><a href="galaxy.html">Galaxies</a><a href="universe.html">Cosmic web</a></div></details>
+  </nav>
+ </header>
+    <section id="picker" aria-label="Choose a satellite">
+      <label>Choose a satellite
+        <select id="satellite" disabled><option>Loading satellites…</option></select>
+      </label>
+      <label>Search by name or NORAD ID
+        <input id="query" type="search" autocomplete="off" placeholder="Try Hubble, Landsat or GPS" disabled>
+      </label>
+      <div id="suggestions" hidden></div>
+      <div id="quick"></div>
+      <a id="browse" data-screen="atlas" href="atlas.html">Open in 3D Atlas ↗</a>
+    </section>
     <div id="sky-bar">
       <div id="sky-info">
         <small id="sky-status">OBSERVATORY · 25 s</small>
@@ -48,12 +61,6 @@
       <div id="totals" class="metrics"></div>
       <p id="source" role="status">Reading the orbit archive…</p>
       <section class="filters">
-        <label
-          >Satellite or NORAD ID<input
-            id="query"
-            type="search"
-            placeholder="Search the fleet"
-        /></label>
         <label
           >Follow-up result<select id="outcome">
             <option value="">All cases</option>

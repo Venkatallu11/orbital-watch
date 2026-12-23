@@ -1,0 +1,261 @@
+#picker {
+  width: min(1140px, 95%);
+  margin: 12px auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 18px;
+  align-items: center;
+  padding: 16px 20px;
+  border-color: #3b716f;
+}
+#picker label {
+  font-weight: 600;
+  color: #ccedea;
+}
+#picker input,
+#picker select {
+  font-size: 16px;
+  height: 46px;
+  font-weight: 400;
+}
+#satellite {
+  border-color: #6ce7d0;
+  cursor: pointer;
+}
+#quick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  grid-column: 1/-1;
+}
+#quick button {
+  padding: 7px 13px;
+  border-radius: 24px;
+  font-size: 14px;
+}
+#quick button[aria-pressed="true"] {
+  background: #70ead4;
+  color: #071627;
+}
+#browse {
+  font-size: 14px;
+  grid-column: 1/-1;
+}
+#suggestions {
+  grid-column: 1/-1;
+  display: grid;
+  gap: 5px;
+  color: #adc9d4;
+  font-size: 14px;
+}
+#suggestions button {
+  text-align: left;
+}
+@media (max-width: 640px) {
+  #picker {
+    grid-template-columns: 1fr;
+    padding: 13px;
+  }
+  #quick button {
+    padding: 8px 11px;
+  }
+}
+.ow,
+#picker {
+  width: min(1140px, 95%);
+  box-sizing: border-box;
+  margin: 12px auto;
+  font: 14px/1.5 system-ui;
+  color: #e4f4ff;
+}
+header.ow {
+  padding: 0;
+  display: block;
+  position: relative;
+  z-index: 10;
+}
+.ow-head,
+.ow nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.ow-head {
+  min-height: 40px;
+  letter-spacing: 0.12em;
+  text-shadow: 0 1px 6px #000;
+}
+.ow nav {
+  background: #071522ee;
+  border: 1px solid #2a435c;
+  border-radius: 14px;
+  padding: 4px;
+  margin-top: 8px;
+  gap: 2px;
+}
+.ow nav > a,
+.ow summary,
+.ow details a {
+  flex: 1;
+  text-align: center;
+  color: #ccdfed;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 10px 2px;
+  border-radius: 10px;
+  white-space: nowrap;
+}
+.ow nav details {
+  flex: 1;
+  position: relative;
+}
+.ow nav details div {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  display: grid;
+  min-width: 175px;
+  padding: 6px;
+  background: #0b192b;
+  box-shadow: 0 10px 24px #0008;
+  border: 1px solid #324b61;
+  border-radius: 12px;
+}
+.ow nav a:hover,
+.ow summary:hover {
+  background: #213e57;
+}
+.ow nav a[aria-current] {
+  color: #052126;
+  background: #75e8d5;
+}
+#picker {
+  background: #081627ee;
+  border-radius: 15px;
+  border: 1px solid #3b716f;
+  min-width: 0;
+}
+#picker * {
+  box-sizing: border-box;
+  min-width: 0;
+}
+#picker select,
+#picker input,
+#picker button,
+.ow button {
+  border: 1px solid #34546c;
+  border-radius: 9px;
+  background: #14283e;
+  color: white;
+  font: inherit;
+  padding: 9px;
+  cursor: pointer;
+}
+#picker select,
+#picker input {
+  width: 100%;
+  display: block;
+  max-width: 100%;
+  font-size: 16px;
+  margin-top: 5px;
+  cursor: pointer;
+}
+#picker input {
+  cursor: text;
+}
+#picker button:hover,
+.ow button:hover {
+  background: #244459;
+}
+#picker #quick button {
+  border-radius: 22px;
+  padding: 8px 13px;
+}
+#picker #quick button[aria-pressed="true"] {
+  background: #70ead4;
+  color: #071627;
+}
+#picker .collection {
+  grid-column: 1/-1;
+  display: flex;
+  align-items: end;
+  gap: 12px;
+}
+#picker .collection select {
+  height: 38px;
+  padding: 5px;
+  font-size: 14px;
+}
+#count {
+  font-size: 13px;
+  color: #adcadc;
+  padding-bottom: 6px;
+}
+#picker #missing-object {
+  grid-column: 1/-1;
+  color: #ffcf8c;
+}
+#picker #generated-at {
+  margin: 0;
+  grid-column: 1/-1;
+}
+#picker #godeye-toggle {
+  align-self: end;
+}
+#picker #suggestions[hidden] {
+  display: none;
+}
+@media (max-width: 640px) {
+  .ow nav {
+    font-size: 13px;
+  }
+  #picker #quick button {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+  #picker .collection label {
+    flex: 1;
+  }
+  #picker #count {
+    max-width: 40%;
+  }
+}
+.ow nav a[aria-current] {
+  text-shadow: none;
+}
+@media (max-width: 640px) {
+  #picker #quick {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+  #picker #quick button {
+    padding: 7px 4px;
+  }
+  #picker .collection {
+    align-items: center;
+  }
+  #picker .collection label {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 12px;
+  }
+  #picker .collection select {
+    margin: 0;
+    font-size: 12px;
+  }
+  #picker #count {
+    padding: 0;
+    font-size: 12px;
+  }
+  #sky-bar {
+    margin: 8px auto;
+    padding: 10px;
+  }
+  #coverage {
+    font-size: 12px;
+  }
+}
