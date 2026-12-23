@@ -2,6 +2,34 @@
 
 **[Live tracker](https://venkatallu11.github.io/orbital-watch/)** · [Orbit Atlas source](docs/atlas.html)
 
+## [Orbit Replay](https://venkatallu11.github.io/orbital-watch/replay.html)
+
+Replay reconstructs consecutive two-line element sets A, B and C from the
+Git history of state.json. It associates a flag with B only when one new
+event appeared and the recorded separation can be reproduced to 1 cm.
+The A to B gap must be positive and at most 24 hours. At the next eligible
+epoch C (the immediate next distinct record, also within 24 hours), both
+SGP4 forecasts are scored against C's own position. A positive gain
+means B is closer. A case without a suitable C remains unscored.
+
+Use the timing table to exclude near-simultaneous revisions. The control
+group uses at most 30 prior unflagged B records for the same object, with
+both gaps within a factor of two and the triplet ending before A. The
+displayed baseline is the median gain across at least five such records.
+Neither catalog fit is independent telemetry. A closer forecast cannot
+confirm a burn. Cases can overlap, and percentages are event-weighted.
+
+For a local study, use a full clone, generate website data as described
+below and run these commands from the repo root. The audit compares the
+Python WGS72 results against the exact browser SGP4 implementation.
+
+```sh
+orbital-watch-site-history --watchlist watchlist.json --repo . --replay-dir docs/replay --out docs/history.json
+npm install --prefix /tmp/replay-audit satellite.js@6.0.1
+node scripts/audit_replay.cjs /tmp/replay-audit/node_modules/satellite.js/dist/satellite.min.js
+node --test tests/*.test.mjs
+```
+
 ## Telescope gallery and orbital change log
 
 Both the tracker and [Atlas](https://venkatallu11.github.io/orbital-watch/atlas.html)

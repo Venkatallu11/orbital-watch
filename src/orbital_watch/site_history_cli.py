@@ -17,6 +17,7 @@ import json
 import sys
 from dataclasses import asdict
 
+from orbital_watch.replay import ReplayArchive
 from orbital_watch.history import build_all_satellites_history
 
 
@@ -26,12 +27,16 @@ def main(argv=None) -> int:
     parser.add_argument("--repo", default=".", help="Path to the git repo (default: current directory)")
     parser.add_argument("--max-points", type=int, default=200, help="Cap on history points kept per satellite")
     parser.add_argument("--out", required=True, help="Path to write history.json, e.g. docs/history.json")
+    parser.add_argument("--replay-dir", help="Write per-object historical TLEs for the replay lab")
     args = parser.parse_args(argv)
 
     with open(args.watchlist) as f:
         watchlist = json.load(f)
 
-    history_by_id = build_all_satellites_history(args.repo, watchlist, max_points=args.max_points)
+    replay = ReplayArchive() if args.replay_dir else None
+    history_by_id = build_all_satellites_history(args.repo, watchlist, max_points=args.max_points, replay=replay)
+    if replay is not None:
+        replay.write(args.replay_dir)
 
     serializable = {
         str(norad_id): [

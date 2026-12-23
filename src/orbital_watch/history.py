@@ -92,7 +92,7 @@ def build_satellite_history(repo_path: str, norad_id: int, state_file: str = "st
 
 
 def build_all_satellites_history(
-    repo_path: str, norad_ids: list[int], state_file: str = "state.json", max_points: int = 200
+    repo_path: str, norad_ids: list[int], state_file: str = "state.json", max_points: int = 200, *, replay=None
 ) -> dict[int, list[HistoryPoint]]:
     """Same walk as build_satellite_history, but extracts every requested
     object's history in ONE pass over the commits instead of calling
@@ -112,6 +112,8 @@ def build_all_satellites_history(
         except (subprocess.CalledProcessError, json.JSONDecodeError):
             continue
 
+        if replay is not None:
+            replay.observe(commit_hash, state)
         baseline_history = state.get("baseline_history", {})
         maneuver_events = state.get("maneuver_events", {})
 

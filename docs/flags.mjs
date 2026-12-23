@@ -70,7 +70,10 @@ export async function showFlags(item, data) {
       function more() {
         for (const e of rows.slice(offset, offset + 50)) {
           const tr = list.insertRow();
-          tr.insertCell().textContent = time(e.timestamp);
+          const replay = document.createElement("a");
+          replay.href = "replay.html?id=" + e.norad_id + "&flag=" + encodeURIComponent(e.timestamp);
+          replay.textContent = time(e.timestamp) + " ↗";
+          tr.insertCell().append(replay);
           const link = document.createElement("a");
           link.href = "atlas.html?id=" + e.norad_id;
           link.textContent = e.name + " · " + e.norad_id;

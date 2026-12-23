@@ -176,6 +176,7 @@ function select() {
   );
   const orbit = !!item.line1;
   showFlags(item,data);
+  $("replay-link").href = $("lab-link").href = "replay.html?id=" + item.norad_id;
   $("stage").hidden = $("values").hidden = $("evidence").hidden = !orbit;
   $("planner").hidden = !orbit || decayed;
   $("stage").parentElement.classList.toggle("single", !orbit);

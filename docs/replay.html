@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Orbit Replay · Orbital Watch</title>
+    <link rel="stylesheet" href="atlas.css" />
+    <link rel="stylesheet" href="sky.css" />
+    <link rel="stylesheet" href="replay.css" />
+  </head>
+  <body>
+    <header>
+      <a id="atlas" href="atlas.html">◀ &nbsp; ORBIT ATLAS</a
+      ><span>ORBITAL WATCH &nbsp; / &nbsp; RESEARCH</span
+      ><button id="share">Copy case link</button>
+    </header>
+    <div id="sky-bar">
+      <div id="sky-info">
+        <small id="sky-status">OBSERVATORY · 25 s</small>
+        <a id="sky-title" target="_blank" rel="noopener"
+          >Loading telescope images…</a
+        >
+        <span id="sky-credit"></span>
+      </div>
+      <div id="sky-controls">
+        <button id="sky-view" aria-pressed="false">View image</button>
+        <button id="sky-pause">Pause</button
+        ><button id="sky-next">Next →</button>
+        <button id="sky-upload">Add photos</button>
+        <input
+          hidden
+          type="file"
+          id="sky-files"
+          accept="image/jpeg,image/png,image/webp"
+          multiple
+        />
+      </div>
+      <span id="sky-note" role="status"></span>
+    </div>
+    <script type="module" src="sky.mjs"></script>
+    <main>
+      <small>HISTORICAL EXPERIMENT &nbsp; / &nbsp; SGP4</small>
+      <h1>Did the orbit update help?</h1>
+      <p>
+        Compare two predictions at the same time. Check them against a third
+        catalog record, then see how ordinary updates performed for this object.
+      </p>
+      <div id="totals" class="metrics"></div>
+      <p id="source" role="status">Reading the orbit archive…</p>
+      <section class="filters">
+        <label
+          >Satellite or NORAD ID<input
+            id="query"
+            type="search"
+            placeholder="Search the fleet"
+        /></label>
+        <label
+          >Follow-up result<select id="outcome">
+            <option value="">All cases</option>
+            <option value="win">Updated model closer</option>
+            <option value="loss">No improvement</option>
+            <option value="peers">With matched comparisons</option>
+            <option value="pending">No eligible follow-up</option>
+          </select></label
+        >
+        <label
+          >Change signature<select id="signature">
+            <option value="">Any change</option>
+            <option>Larger orbit</option>
+            <option>Smaller orbit</option>
+            <option>Tilt change</option>
+            <option>Shape change</option>
+            <option>Below element thresholds</option>
+          </select></label
+        >
+        <label
+          >Minimum gap in both steps<select id="floor">
+            <option value="0">Any positive gap</option>
+            <option value="1">1 hour</option>
+            <option value="3">3 hours</option>
+            <option value="6">6 hours</option>
+          </select></label
+        >
+        <label id="choices"
+          ><span id="matches">Records</span
+          ><select id="case"></select
+        ></label>
+        <div class="tools">
+          <button id="prev">← Newer</button><button id="next">Older →</button
+          ><button id="clear">Reset</button>
+        </div>
+      </section>
+      <p id="selection"></p>
+      <details class="sensitivity">
+        <summary>Test sensitivity to update timing · export selection</summary>
+        <p>
+          Each row reapplies the satellite, result and signature filters at a
+          different minimum gap. The comparison baseline stays fixed. Very short
+          gaps can reflect catalog revisions. Repeated records from one object
+          can dominate the overall percentage.
+        </p>
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Min gap</th>
+                <th>Cases</th>
+                <th>Objects</th>
+                <th>Closer</th>
+                <th>Median gain</th>
+                <th>Above usual gain</th>
+              </tr>
+            </thead>
+            <tbody id="robust"></tbody>
+          </table>
+        </div>
+        <p>
+          Gain is the older error minus the updated error. The last column
+          counts gains above each object's matched median where available.
+        </p>
+        <button id="bulk">Export filtered cases</button>
+      </details>
+      <p id="error" role="alert"></p>
+      <div id="study" hidden>
+        <div class="tools">
+          <div>
+            <small id="id"></small>
+            <h2 id="name"></h2>
+          </div>
+          <button id="download">Export case JSON</button>
+        </div>
+        <div class="hero">
+          <section class="stage">
+            <div class="tools">
+              <b>Updated orbit · 3D</b><button id="face">Face object</button
+              ><button id="fit">Fit</button>
+            </div>
+            <canvas
+              id="earth"
+              tabindex="0"
+              aria-label="Drag or use arrow keys to turn the globe"
+            ></canvas>
+            <div class="tools">
+              <button id="play">Play</button
+              ><input
+                id="scrub"
+                type="range"
+                min="0"
+                max="240"
+                value="0"
+                aria-label="Simulation time"
+              /><button id="end">End</button>
+            </div>
+            <p id="clock"></p>
+            <small>One reference orbit at B · Drag to rotate</small>
+          </section>
+          <section>
+            <small>FORECAST CHECK &nbsp; / &nbsp; DISTANCE TO RECORD C</small>
+            <h2 id="verdict"></h2>
+            <p id="explain"></p>
+            <div id="bars"></div>
+            <p class="warn" id="short"></p>
+            <p id="baseline"></p>
+            <div id="deltas" class="metrics"></div>
+            <p id="signature-note"></p>
+          </section>
+        </div>
+        <section>
+          <div class="tools">
+            <h2>Where do the predictions diverge?</h2>
+            <b id="distance"></b>
+          </div>
+          <p id="range"></p>
+          <div id="rtn" class="metrics"></div>
+          <svg
+            id="plot"
+            viewBox="0 0 900 240"
+            role="img"
+            aria-label="Signed radial, along-track and normal separation in kilometers over the replay. Select a time on the chart."
+          ></svg>
+          <div class="tools">
+            <small id="left"></small><small id="right"></small>
+          </div>
+          <p>
+            Updated position minus older prediction in the older orbit’s moving
+            frame. Radial points away from Earth, transverse points along
+            orbital motion perpendicular to radial, and normal points along
+            orbital angular momentum. The vertical line follows the globe time.
+          </p>
+        </section>
+        <section>
+          <div class="tools">
+            <h2>Evidence trail</h2>
+            <a id="profile">Open satellite profile ↗</a>
+          </div>
+          <div id="records"></div>
+          <p id="audit"></p>
+          <details>
+            <summary>Methods, thresholds and limits</summary>
+            <p>
+              Orbital Watch finds the first saved commit containing a new flag
+              and checks that its consecutive element sets reproduce the logged
+              separation to within 0.00001 km. Both epochs must advance, with a
+              gap of at most 24 hours per step. The third record is the next
+              distinct element set in commit order. Records with propagation
+              errors or invalid gaps are excluded from the relevant comparison.
+            </p>
+            <p>
+              Both SGP4 forecasts start from their own two-line elements (TLEs).
+              At C’s epoch we measure each position’s Euclidean distance to C in
+              TEME coordinates. Improvement equals the older distance minus the
+              updated distance. The comparison group uses up to 30 earlier
+              unflagged middle updates of this object, ending before A, with
+              both time gaps between half and twice this case’s gaps. At least
+              five are required. Cases can share data and are not independent.
+            </p>
+            <p>
+              Orbit size uses mean motion and Kepler’s third law. Signature
+              thresholds are 0.3 km in semi-major axis, 0.005° in inclination
+              and 0.0002 in eccentricity. Changes may reflect drag or catalog
+              corrections. Catalog fits can share observations. A newer fit
+              naturally has less time to drift. These are exploratory
+              comparisons, with no independent ground truth, uncertainty
+              estimate or burn confirmation.
+            </p>
+          </details>
+        </section>
+      </div>
+    </main>
+    <script
+      src="https://unpkg.com/satellite.js@6.0.1/dist/satellite.min.js"
+      integrity="sha384-ks/q8WwP74/nmNCaw/3Kj9Iv2xK5DsfHUJx18wEND2nHyRN7wjPfXjJF1Ejyj1lH"
+      crossorigin="anonymous"
+    ></script>
+    <script type="module" src="replay.mjs"></script>
+  </body>
+</html>

@@ -1,0 +1,126 @@
+main {
+  max-width: 1140px;
+}
+main > p,
+main > h1,
+main > small,
+#study > .tools {
+  text-shadow: 0 1px 5px black;
+  background: #050e1bd9;
+  margin: 0;
+  padding: 10px 16px;
+  display: block;
+}
+#study > .tools {
+  display: flex;
+  padding: 16px;
+}
+#study > section,
+.hero {
+  margin-top: 12px;
+}
+#choices {
+  grid-column: span 2;
+}
+.filters .tools {
+  align-self: end;
+}
+#scrub {
+  flex: 1;
+  width: 50px;
+  accent-color: #6fe6ce;
+}
+#bars div {
+  height: 9px;
+  background: #20344a;
+  border-radius: 5px;
+  margin: 6px 0 14px;
+}
+#bars i {
+  display: block;
+  height: 100%;
+  border-radius: 5px;
+}
+#rtn,
+.metrics {
+  grid-template-columns: repeat(3, 1fr);
+}
+.metrics div {
+  background: #102235f7;
+  font-size: 13px;
+}
+.metrics strong {
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(15px, 1.65vw, 23px);
+}
+#plot {
+  cursor: crosshair;
+  margin-top: 12px;
+}
+#records details {
+  padding: 12px 0;
+  border-bottom: 1px solid #304158;
+}
+#records pre {
+  font-size: 13px;
+  color: #b4d2e9;
+}
+#clock,
+#audit {
+  color: #9cded4;
+}
+#verdict {
+  margin-top: 12px;
+}
+#selection,
+#error:empty {
+  padding: 6px 16px;
+}
+#sky-bar {
+  padding: 10px 16px;
+}
+#sky-title {
+  font-size: 17px;
+}
+@media (max-width: 640px) {
+  #choices {
+    grid-column: auto;
+  }
+  #rtn div,
+  .metrics div {
+    padding: 7px;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+  }
+  header {
+    gap: 5px;
+    font-size: 11px;
+  }
+  #sky-info {
+    flex-basis: 100%;
+  }
+  #earth {
+    height: 310px;
+  }
+  #rtn strong,
+  .metrics strong {
+    font-size: 14px;
+  }
+  .filters .tools {
+    align-self: auto;
+  }
+}
+.sensitivity {
+  background: #071321ed;
+  padding: 14px 18px;
+  border-radius: 12px;
+}
+.sensitivity summary {
+  font-weight: 600;
+}
+#short:empty {
+  display: none;
+}
+.filters .tools {
+  justify-content: flex-start;
+}
