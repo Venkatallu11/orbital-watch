@@ -131,6 +131,10 @@ jobs:
             --achievements-file achievements.json \
             --out docs/data.json
 
+      - name: Build optional Orbit Atlas metadata index
+        continue-on-error: true
+        run: python -m orbital_watch.atlas_catalog
+
       - name: Generate website history (docs/history.json)
         run: |
           orbital-watch-site-history \

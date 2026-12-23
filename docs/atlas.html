@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Orbit Atlas · Orbital Watch</title>
+  <link rel="stylesheet" href="atlas.css" />
+  <header>
+    <a href="index.html">◀ &nbsp; ORBITAL WATCH</a
+    ><span>ORBIT ATLAS &nbsp; / &nbsp; 01</span
+    ><button id="share">Copy object link</button>
+  </header>
+  <main>
+    <section class="filters">
+      <label
+        >Find an object<input
+          id="search"
+          type="search"
+          placeholder="Name, NORAD or launch ID"
+      /></label>
+      <label
+        >Collection<select id="group">
+          <option value="">All categories</option>
+        </select></label
+      >
+      <label
+        ><span id="count">Loading catalog…</span
+        ><select id="object"></select
+      ></label>
+    </section>
+    <p id="coverage">Loading supplementary SATCAT launch records…</p>
+    <p id="error" role="alert"></p>
+    <div id="ready" hidden>
+      <div class="hero">
+        <section class="stage" id="stage">
+          <div class="tools">
+            <b>3D &nbsp; / &nbsp; Earth</b
+            ><button id="focus">Face object</button
+            ><button id="reset">Fit orbit</button>
+          </div>
+          <canvas
+            aria-label="3D orbit. Drag to rotate or use arrow keys. Use plus or minus to zoom."
+            tabindex="0"
+            id="scene"
+          ></canvas>
+          <div class="tools">
+            <button id="play">Play ×60</button
+            ><input
+              aria-label="Orbit time"
+              type="range"
+              min="0"
+              max="1000"
+              value="0"
+              id="time"
+            /><button id="now">Now</button>
+          </div>
+          <p id="clock"></p>
+          <small
+            >Drag to rotate · Scroll to zoom · One period in inertial space ·
+            Marker enlarged</small
+          >
+        </section>
+        <section>
+          <small id="identity"></small>
+          <h1 id="name"></h1>
+          <p id="role"></p>
+          <p id="bio"></p>
+          <div class="metrics" id="values"></div>
+          <p id="story"></p>
+          <details id="evidence">
+            <summary>Evidence &amp; orbit elements</summary>
+            <p id="extra"></p>
+            <pre id="tle"></pre>
+            <a id="catalog" target="_blank" rel="noopener"
+              >Look up catalog record ↗</a
+            >
+          </details>
+          <p>
+            <a href="https://celestrak.org/satcat/satcat-format.php"
+              >SATCAT fields and code definitions ↗</a
+            >
+          </p>
+          <p id="epoch"></p>
+        </section>
+      </div>
+      <section id="planner">
+        <small
+          >SIMULATION &nbsp; / &nbsp; 24 HOURS FROM THE SELECTED TIME</small
+        >
+        <h2>Do you need a second ground station?</h2>
+        <p>
+          Compare line of sight and recorder overflow. The default sites are
+          illustrative points near Philadelphia and Sydney. All rates are
+          hypothetical.
+        </p>
+        <form id="settings">
+          <fieldset>
+            <legend>Site A · degrees</legend>
+            <label
+              >Latitude<input
+                name="latA"
+                type="number"
+                min="-90"
+                max="90"
+                step="any"
+                value="39.95"
+                required /></label
+            ><label
+              >Longitude<input
+                name="lonA"
+                type="number"
+                min="-180"
+                max="180"
+                step="any"
+                value="-75.16"
+                required
+            /></label>
+          </fieldset>
+          <fieldset>
+            <legend>Site B · degrees</legend>
+            <label
+              >Latitude<input
+                name="latB"
+                type="number"
+                min="-90"
+                max="90"
+                step="any"
+                value="-33.87"
+                required /></label
+            ><label
+              >Longitude<input
+                name="lonB"
+                type="number"
+                min="-180"
+                max="180"
+                step="any"
+                value="151.21"
+                required
+            /></label>
+          </fieldset>
+          <fieldset>
+            <legend>Access</legend>
+            <label
+              >Min. elevation °<input
+                name="mask"
+                type="number"
+                min="0"
+                max="89"
+                value="10"
+                required /></label
+            ><label
+              >Link Mbps<input
+                name="rate"
+                type="number"
+                min="0"
+                max="100000"
+                step="any"
+                value="50"
+                required
+            /></label>
+          </fieldset>
+          <fieldset>
+            <legend>Recorder</legend>
+            <label
+              >Input Mbps<input
+                name="source"
+                type="number"
+                min="0"
+                max="100000"
+                step="any"
+                value="1"
+                required /></label
+            ><label
+              >Size GB<input
+                name="capacity"
+                type="number"
+                min=".001"
+                max="100000"
+                step="any"
+                value="4"
+                required
+            /></label>
+          </fieldset>
+          <button>Compare sites</button>
+        </form>
+        <p id="notice" role="status"></p>
+        <div id="results" hidden>
+          <div class="tools">
+            <b id="span"></b><button id="save">Export JSON</button>
+          </div>
+          <p id="insight"></p>
+          <div class="scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Scenario</th>
+                  <th>In view</th>
+                  <th>Longest gap</th>
+                  <th>Peak GB</th>
+                  <th>Lost GB</th>
+                  <th>First overflow UTC</th>
+                </tr>
+              </thead>
+              <tbody id="summary"></tbody>
+            </table>
+          </div>
+          <h3>Recorder fill · 0–100%</h3>
+          <svg
+            id="chart"
+            viewBox="0 0 960 132"
+            role="img"
+            aria-label="Recorder fill over 24 hours for site A and both sites"
+          ></svg>
+          <div class="tools">
+            <b>0 h</b><span style="color: #ffbf75">━ A only</span
+            ><span style="color: #62e9d0">━ A + B</span><b>24 h</b>
+          </div>
+          <h3>Passes · select a peak to inspect in 3D</h3>
+          <div class="scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Site</th>
+                  <th>Start UTC</th>
+                  <th>End UTC</th>
+                  <th>Duration</th>
+                  <th>Peak UTC</th>
+                  <th>Elevation</th>
+                  <th>Azimuth</th>
+                  <th>Range</th>
+                </tr>
+              </thead>
+              <tbody id="passes"></tbody>
+            </table>
+          </div>
+        </div>
+        <p>
+          East longitude positive. SGP4 estimates at sea level, 10 s sampling.
+          Brief passes can be missed. * Window clipped at simulation boundary.
+          Empty recorder at start, continuous input, one ideal downlink during
+          visibility. No terrain, link budget, scheduling, weather or spacecraft
+          availability. For exploration only.
+        </p>
+      </section>
+    </div>
+  </main>
+  <script
+    src="https://unpkg.com/satellite.js@4.1.4/dist/satellite.min.js"
+    integrity="sha384-iXS/X3cyp9vK+HE7+wcEFAdSTXLG+BWR5UnM6H2qvwYGcFvTodbPuUQ78FM3EC1e"
+    crossorigin="anonymous"
+  ></script>
+  <script type="module" src="atlas.mjs"></script>
+</html>

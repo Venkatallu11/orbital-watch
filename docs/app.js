@@ -1650,6 +1650,7 @@ function startBackdropRotation() {
 }
 
 function selectSatellite(noradId) {
+  document.getElementById("atlas-link").href = siteData.fleet?.some(s => s.norad_id === noradId) ? "atlas.html?id=" + noradId : "atlas.html";
   const sat = siteData.satellites.find((s) => s.norad_id === noradId);
   if (!sat) return;
   startTracking(sat);

@@ -1,19 +1,51 @@
-# orbital-watch
+# Orbital Watch
 
-**Live site: https://venkatallu11.github.io/orbital-watch/** — pick a
-satellite, see it move in real time, and see its current status/imagery.
-Updates automatically every hour (see "Website" below).
+**[Live tracker](https://venkatallu11.github.io/orbital-watch/)** · [Orbit Atlas source](docs/atlas.html)
 
-A free, open alternative to the "did this satellite maneuver, and should I
-be worried?" question that currently gets answered either by a
-$2,500/month/satellite commercial SSA subscription (LeoLabs), an
-enterprise-only contract (Slingshot Aerospace), or one person doing it by
-hand since 1989 (Jonathan McDowell's newsletter).
+## Orbit Atlas and ground station study
 
-It automates that manual workflow: watch a list of NORAD IDs, notice
-maneuvers, notice collision risk, notice observation anomalies, and write
-it all up in plain English — continuously, on a schedule, instead of you
-checking three different websites and running your own math.
+Open **Explore full catalog in 3D** from the tracker. Search by name, NORAD
+number or international designator. The full [SATCAT](https://celestrak.org/satcat/satcat-format.php)
+index includes historical entries. Only records with elements in the fleet
+snapshot support 3D. Category descriptions are context, not evidence of a
+particular instrument. [Catalog status](https://celestrak.org/satcat/status.php)
+does not establish a working radio. The optional index can fail independently
+of the tracker. Check coverage and epoch labels before using a result.
+
+**Demo for a university CubeSat team.** Use ISS 25544 as an example orbit.
+Drag Earth, scrub one revolution, then compare two hypothetical sites.
+Review the longest gap, recorder fill and lost data for A, B and both.
+Select a peak to replay the geometry. Try increasing the elevation mask or
+reducing recorder capacity. Export the report before changing the inputs.
+A useful pilot would compare predicted windows with a team's station logs,
+quantify missed opportunities and measure planning time saved. No operator
+validation or agency endorsement is implied.
+
+The 24-hour study uses satellite.js 4.1.4, sea-level sites, geometric look
+angles, a 10-second scan and crossing refinement to 250 ms. Short grazing
+passes can be missed. Numerical resolution is not prediction accuracy.
+The ±3-day limit is a product guardrail. A single ideal radio uses the
+union of access intervals. Input is continuous, initially empty storage
+saturates at capacity and excess data is discarded. No terrain, weather,
+link margin, competition, spacecraft attitude or real schedule is modeled.
+Do not use for commanding, collision avoidance or operational scheduling.
+
+### Run locally from the repository root
+
+```sh
+python -m pip install -e '.[dev]'
+orbital-watch-site-data --watchlist watchlist.json --state state.json --object-names names.json --categories-file categories.json --instruments-file instruments.json --achievements-file achievements.json --out docs/data.json
+python -m orbital_watch.atlas_catalog  # optional, or append a local SATCAT CSV path
+python -m http.server 8000 --directory docs
+```
+
+Open http://localhost:8000/atlas.html?id=25544 with network access for the
+propagator and optional Earth texture. Run `python -m pytest -q` and
+`node --test tests/contact.test.mjs`. With a downloaded report, run
+`python scripts/check_contacts.py report.json` for a same-elements Skyfield
+comparison. Empty crossing sets provide no timing evidence.
+
+## Existing monitoring pipeline
 
 ## What it does
 
