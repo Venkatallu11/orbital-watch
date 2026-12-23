@@ -19,3 +19,4 @@ docs/history.json
 
 # local virtualenv (created for running tests)
 .venv/
+docs/catalog.json
