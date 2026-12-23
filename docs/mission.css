@@ -1,0 +1,86 @@
+#mission {
+  margin-bottom: 14px;
+}
+#drawers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+#drawers details {
+  min-width: 0;
+  border: 1px solid #315068;
+  border-radius: 12px;
+  background: #0a182b;
+  padding: 13px;
+}
+#drawers details[open] {
+  grid-column: 1/-1;
+}
+#drawers summary {
+  font-weight: 600;
+}
+#drawers details > div {
+  font-size: 14px;
+  overflow-wrap: anywhere;
+  max-height: 440px;
+  overflow: auto;
+}
+#drawers img {
+  max-width: 100%;
+  max-height: 320px;
+  display: block;
+  margin: 10px auto;
+}
+#drawers .status-row {
+  padding: 10px 0;
+  border-bottom: 1px solid #263a4b;
+}
+#drawers .label,
+#neighbors {
+  color: #a8bfd4;
+  font-size: 13px;
+}
+#drawers input {
+  max-width: 190px;
+  display: inline-block;
+}
+#neighbors a {
+  display: block;
+  padding: 4px;
+}
+#light {
+  font-size: 13px;
+}
+#fleet[aria-pressed="true"] {
+  background: #70ead4;
+  color: #06222e;
+}
+#speed {
+  width: auto;
+  margin: 0;
+}
+#stage .tools {
+  gap: 6px;
+}
+@media (max-width: 600px) {
+  #drawers {
+    grid-template-columns: 1fr;
+  }
+  #stage button,
+  #speed {
+    padding: 8px;
+    font-size: 13px;
+  }
+}
+#ride[aria-pressed="true"] {
+  background: #70ead4;
+  color: #06222e;
+}
+#look {
+  display: inline;
+  width: auto;
+  padding: 5px;
+}
+#stage .tools {
+  flex-wrap: wrap;
+}

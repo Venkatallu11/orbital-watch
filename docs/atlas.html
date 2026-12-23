@@ -7,271 +7,429 @@
   <title>Orbit Atlas · Orbital Watch</title>
   <link rel="stylesheet" href="atlas.css" />
   <body>
-  <link rel="stylesheet" href="sky.css">
-  <script type="module" src="sky.mjs"></script>
-  <link rel="stylesheet" href="navigation.css">
- <script src="navigation.js"></script>
- <header class="ow">
-  <div class="ow-head"><strong>ORBITAL WATCH</strong><button id="share">Copy object link</button></div>
-  <nav aria-label="Orbital Watch tools"><a data-screen="atlas" href="atlas.html" aria-current="page">3D Atlas</a><a data-screen="replay" href="replay.html">Replay</a><a data-screen="instruments" href="instruments.html">Cockpit</a><details><summary>Labs</summary><div><a href="blackhole.html">Black holes</a><a href="galaxy.html">Galaxies</a><a href="universe.html">Cosmic web</a></div></details>
-  </nav>
- </header>
-  <section id="picker" aria-label="Choose a satellite">
-    <label>Choose a satellite<select id="object" disabled><option>Loading satellites…</option></select></label>
-    <label>Search by name or NORAD ID<input id="search" type="search" placeholder="Try Hubble, Landsat or GPS" autocomplete="off"></label>
-    <div id="quick"></div>
-    <div class="collection"><label>Collection<select id="group"><option value="3d">With 3D orbit</option></select></label>
-    <span id="count" role="status"></span></div>
-  </section>
-  <div id="sky-bar">
-    <div id="sky-info"><small id="sky-status">OBSERVATORY · 25 s</small>
-    <a id="sky-title" target="_blank" rel="noopener">Loading telescope images…</a>
-    <span id="sky-credit"></span></div>
-    <div id="sky-controls">
-      <button id="sky-view" aria-pressed="false">View image</button>
-      <button id="sky-pause">Pause</button><button id="sky-next">Next →</button>
-      <button id="sky-upload">Add photos</button>
-      <input hidden type="file" id="sky-files" accept="image/jpeg,image/png,image/webp" multiple>
+    <link rel="stylesheet" href="sky.css" />
+    <script type="module" src="sky.mjs"></script>
+    <link rel="stylesheet" href="navigation.css" />
+    <script src="navigation.js"></script>
+    <header class="ow">
+      <div class="ow-head">
+        <strong>ORBITAL WATCH</strong
+        ><button id="share">Copy object link</button>
+      </div>
+      <nav aria-label="Orbital Watch tools">
+        <a data-screen="atlas" href="atlas.html" aria-current="page">3D Atlas</a
+        ><a data-screen="replay" href="replay.html">Replay</a
+        ><a data-screen="labs" href="labs.html">Labs</a>
+      </nav>
+    </header>
+    <section id="picker" aria-label="Choose a satellite">
+      <label
+        >Choose a satellite<select id="object" disabled>
+          <option>Loading satellites…</option>
+        </select></label
+      >
+      <label
+        >Search by name or NORAD ID<input
+          id="search"
+          type="search"
+          placeholder="Try Hubble, Landsat or GPS"
+          autocomplete="off"
+      /></label>
+      <div id="quick"></div>
+      <div class="collection">
+        <label
+          >Collection<select id="group">
+            <option value="3d">With 3D orbit</option>
+          </select></label
+        >
+        <span id="count" role="status"></span>
+      </div>
+    </section>
+    <div id="sky-bar">
+      <div id="sky-info">
+        <small id="sky-status">OBSERVATORY · 25 s</small>
+        <a id="sky-title" target="_blank" rel="noopener"
+          >Loading telescope images…</a
+        >
+        <span id="sky-credit"></span>
+      </div>
+      <div id="sky-controls">
+        <button id="sky-view" aria-pressed="false">View image</button>
+        <button id="sky-pause">Pause</button
+        ><button id="sky-next">Next →</button>
+        <button id="sky-upload">Add photos</button>
+        <input
+          hidden
+          type="file"
+          id="sky-files"
+          accept="image/jpeg,image/png,image/webp"
+          multiple
+        />
+      </div>
+      <span id="sky-note" role="status"></span>
     </div>
-    <span id="sky-note" role="status"></span>
-  </div>
-  <main>
-
-    <p id="coverage">Loading supplementary SATCAT launch records…</p>
-    <p id="error" role="alert"></p>
-    <div id="ready" hidden>
-      <div class="hero">
-        <section class="stage" id="stage">
-          <div class="tools">
-            <b>3D &nbsp; / &nbsp; Earth</b
-            ><button id="focus">Face object</button
-            ><button id="reset">Fit orbit</button>
+    <link rel="stylesheet" href="mission.css" />
+    <main>
+      <p id="coverage">Loading supplementary SATCAT launch records…</p>
+      <p id="error" role="alert"></p>
+      <div id="ready" hidden>
+        <div class="hero">
+          <section class="stage" id="stage">
+            <div class="tools">
+              <button id="fleet" aria-pressed="false">Fleet overlay</button
+              ><button id="ride" aria-pressed="false">Ride along</button
+              ><b id="light"></b><button id="focus">Face object</button
+              ><button id="reset">Fit orbit</button>
+            </div>
+            <canvas
+              aria-label="3D orbit. Drag to rotate or use arrow keys. Use plus or minus to zoom."
+              tabindex="0"
+              id="scene"
+            ></canvas>
+            <div class="tools">
+              <button id="play">Play</button
+              ><input
+                aria-label="Orbit time"
+                type="range"
+                min="0"
+                max="1000"
+                value="0"
+                id="time"
+              /><button id="now">Now</button>
+            </div>
+            <div class="tools">
+              <button id="back-hour">−1 h</button
+              ><select id="speed" aria-label="Playback speed">
+                <option value="-60">−60×</option>
+                <option value="1">1×</option>
+                <option value="60" selected>60×</option>
+                <option value="600">600×</option>
+                <option value="3600">3,600×</option></select
+              ><button id="next-hour">+1 h</button>
+            </div>
+            <p id="clock"></p>
+            <div id="neighbors" hidden></div>
+            <div class="tools">
+              <label
+                >Display filter
+                <select id="look">
+                  <option value="none">Natural</option>
+                  <option value="grayscale(1)">Noir</option>
+                  <option value="sepia(1) hue-rotate(75deg) brightness(1.5)">
+                    Night green
+                  </option>
+                  <option value="hue-rotate(165deg) saturate(2)">
+                    False color
+                  </option>
+                </select></label
+              >
+            </div>
+            <small id="hint"
+              >Drag to rotate · Scroll to zoom · One period in inertial space ·
+              Marker enlarged</small
+            >
+          </section>
+          <section>
+            <small id="identity"></small>
+            <h1 id="name"></h1>
+            <p id="role"></p>
+            <p id="bio"></p>
+            <div class="metrics" id="values"></div>
+            <p id="story"></p>
+            <details id="evidence">
+              <summary>Evidence &amp; orbit elements</summary>
+              <p id="extra"></p>
+              <pre id="tle"></pre>
+              <a id="catalog" target="_blank" rel="noopener"
+                >Look up catalog record ↗</a
+              >
+            </details>
+            <p>
+              <a href="https://celestrak.org/satcat/satcat-format.php"
+                >SATCAT fields and code definitions ↗</a
+              >
+            </p>
+            <p id="epoch"></p>
+          </section>
+        </div>
+        <section id="mission">
+          <small>OBSERVATION TOOLS</small>
+          <h2>Mission desk</h2>
+          <p id="desk-note"></p>
+          <div id="drawers">
+            <details id="passes-panel">
+              <summary>Visible passes near you</summary>
+              <div id="passes-content"></div>
+            </details>
+            <details id="imagery-panel">
+              <summary>Images & sensors</summary>
+              <div id="imagery-content"></div>
+            </details>
+            <details id="instruments-panel">
+              <summary>Payload & data products</summary>
+              <div id="instruments-content"></div>
+            </details>
+            <details id="crew-panel">
+              <summary>Crew</summary>
+              <div id="crew-content"></div>
+            </details>
+            <details id="radio-panel">
+              <summary>Radio frequencies</summary>
+              <div id="radio-content"></div>
+            </details>
+            <details id="fire-panel">
+              <summary>Thermal detections</summary>
+              <div id="fire-content"></div>
+            </details>
+            <details id="precipitation-panel">
+              <summary>Ground weather</summary>
+              <div id="precipitation-content"></div>
+            </details>
+            <details id="ocean-panel">
+              <summary>Ocean conditions</summary>
+              <div id="ocean-content"></div>
+            </details>
+            <details id="conjunction-watch-panel">
+              <summary>Fleet close approaches</summary>
+              <div id="conjunction-watch-content"></div>
+            </details>
+            <details id="launches-panel">
+              <summary>Launch schedule</summary>
+              <div id="launches-content"></div>
+            </details>
           </div>
-          <canvas
-            aria-label="3D orbit. Drag to rotate or use arrow keys. Use plus or minus to zoom."
-            tabindex="0"
-            id="scene"
-          ></canvas>
-          <div class="tools">
-            <button id="play">Play ×60</button
-            ><input
-              aria-label="Orbit time"
-              type="range"
-              min="0"
-              max="1000"
-              value="0"
-              id="time"
-            /><button id="now">Now</button>
-          </div>
-          <p id="clock"></p>
-          <small
-            >Drag to rotate · Scroll to zoom · One period in inertial space ·
-            Marker enlarged</small
-          >
         </section>
-        <section>
-          <small id="identity"></small>
-          <h1 id="name"></h1>
-          <p id="role"></p>
-          <p id="bio"></p>
-          <div class="metrics" id="values"></div>
-          <p id="story"></p>
-          <details id="evidence">
-            <summary>Evidence &amp; orbit elements</summary>
-            <p id="extra"></p>
-            <pre id="tle"></pre>
-            <a id="catalog" target="_blank" rel="noopener"
-              >Look up catalog record ↗</a
+        <section id="changes" style="margin-bottom: 14px">
+          <small>ORBITAL CHANGE LOG · UTC</small>
+          <div class="tools">
+            <h2>Possible maneuvers</h2>
+            <a id="lab-link" href="replay.html"
+              >Compare historical predictions ↗</a
+            ><button id="export-flags" disabled>Export filtered JSON</button>
+          </div>
+          <div class="filters">
+            <label
+              >Scope<select id="scope">
+                <option value="object">Selected object</option>
+                <option value="all">Whole fleet</option>
+              </select></label
             >
+            <label
+              >Detection period<select id="window-days">
+                <option value="0">Full history</option>
+                <option value="1">Last 24 hours</option>
+                <option value="7">Last 7 days</option>
+                <option value="30">Last 30 days</option>
+              </select></label
+            >
+            <label
+              >Evidence<select id="signal">
+                <option value="">All methods</option>
+                <option value="residual+elements">Both methods</option>
+                <option value="residual">Prediction mismatch only</option>
+                <option value="elements">Orbit elements only</option>
+                <option value="legacy">Earlier records</option>
+              </select></label
+            >
+          </div>
+          <p id="flag-stats" role="status">Loading change history…</p>
+          <div class="scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Detected UTC</th>
+                  <th>Object</th>
+                  <th>Evidence</th>
+                  <th>Mismatch km</th>
+                  <th>km/day</th>
+                  <th>Δ semi-major axis km</th>
+                  <th>Δ inclination °</th>
+                </tr>
+              </thead>
+              <tbody id="flag-list"></tbody>
+            </table>
+          </div>
+          <button id="more-flags" hidden>Show 50 more</button>
+          <p id="flag-info"></p>
+          <details>
+            <summary>How to read these flags</summary>
+            <p>
+              Mismatch is the separation between two orbit predictions at the
+              newer element epoch. The daily rate divides it by the gap between
+              updates. Element flags track changes in orbit size, shape or tilt.
+              Both methods use the same orbital data. Drag, short update
+              intervals and catalog revisions can also trigger flags. Detection
+              time is when the software recorded a change. Actual burn time and
+              intent are unknown. A dash means the value was unavailable.
+            </p>
           </details>
+        </section>
+        <section id="planner">
+          <small
+            >SIMULATION &nbsp; / &nbsp; 24 HOURS FROM THE SELECTED TIME</small
+          >
+          <h2>Do you need a second ground station?</h2>
           <p>
-            <a href="https://celestrak.org/satcat/satcat-format.php"
-              >SATCAT fields and code definitions ↗</a
-            >
+            Compare line of sight and recorder overflow. The default sites are
+            illustrative points near Philadelphia and Sydney. All rates are
+            hypothetical.
           </p>
-          <p id="epoch"></p>
+          <form id="settings">
+            <fieldset>
+              <legend>Site A · degrees</legend>
+              <label
+                >Latitude<input
+                  name="latA"
+                  type="number"
+                  min="-90"
+                  max="90"
+                  step="any"
+                  value="39.95"
+                  required /></label
+              ><label
+                >Longitude<input
+                  name="lonA"
+                  type="number"
+                  min="-180"
+                  max="180"
+                  step="any"
+                  value="-75.16"
+                  required
+              /></label>
+            </fieldset>
+            <fieldset>
+              <legend>Site B · degrees</legend>
+              <label
+                >Latitude<input
+                  name="latB"
+                  type="number"
+                  min="-90"
+                  max="90"
+                  step="any"
+                  value="-33.87"
+                  required /></label
+              ><label
+                >Longitude<input
+                  name="lonB"
+                  type="number"
+                  min="-180"
+                  max="180"
+                  step="any"
+                  value="151.21"
+                  required
+              /></label>
+            </fieldset>
+            <fieldset>
+              <legend>Access</legend>
+              <label
+                >Min. elevation °<input
+                  name="mask"
+                  type="number"
+                  min="0"
+                  max="89"
+                  value="10"
+                  required /></label
+              ><label
+                >Link Mbps<input
+                  name="rate"
+                  type="number"
+                  min="0"
+                  max="100000"
+                  step="any"
+                  value="50"
+                  required
+              /></label>
+            </fieldset>
+            <fieldset>
+              <legend>Recorder</legend>
+              <label
+                >Input Mbps<input
+                  name="source"
+                  type="number"
+                  min="0"
+                  max="100000"
+                  step="any"
+                  value="1"
+                  required /></label
+              ><label
+                >Size GB<input
+                  name="capacity"
+                  type="number"
+                  min=".001"
+                  max="100000"
+                  step="any"
+                  value="4"
+                  required
+              /></label>
+            </fieldset>
+            <button>Compare sites</button>
+          </form>
+          <p id="notice" role="status"></p>
+          <div id="results" hidden>
+            <div class="tools">
+              <b id="span"></b><button id="save">Export JSON</button>
+            </div>
+            <p id="insight"></p>
+            <div class="scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Scenario</th>
+                    <th>In view</th>
+                    <th>Longest gap</th>
+                    <th>Peak GB</th>
+                    <th>Lost GB</th>
+                    <th>First overflow UTC</th>
+                  </tr>
+                </thead>
+                <tbody id="summary"></tbody>
+              </table>
+            </div>
+            <h3>Recorder fill · 0–100%</h3>
+            <svg
+              id="chart"
+              viewBox="0 0 960 132"
+              role="img"
+              aria-label="Recorder fill over 24 hours for site A and both sites"
+            ></svg>
+            <div class="tools">
+              <b>0 h</b><span style="color: #ffbf75">━ A only</span
+              ><span style="color: #62e9d0">━ A + B</span><b>24 h</b>
+            </div>
+            <h3>Passes · select a peak to inspect in 3D</h3>
+            <div class="scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Site</th>
+                    <th>Start UTC</th>
+                    <th>End UTC</th>
+                    <th>Duration</th>
+                    <th>Peak UTC</th>
+                    <th>Elevation</th>
+                    <th>Azimuth</th>
+                    <th>Range</th>
+                  </tr>
+                </thead>
+                <tbody id="passes"></tbody>
+              </table>
+            </div>
+          </div>
+          <p>
+            East longitude positive. SGP4 estimates at sea level, 10 s sampling.
+            Brief passes can be missed. * Window clipped at simulation boundary.
+            Empty recorder at start, continuous input, one ideal downlink during
+            visibility. No terrain, link budget, scheduling, weather or
+            spacecraft availability. For exploration only.
+          </p>
         </section>
       </div>
-      <section id="changes" style="margin-bottom:14px">
-        <small>ORBITAL CHANGE LOG · UTC</small>
-        <div class="tools"><h2>Possible maneuvers</h2><a id="lab-link" href="replay.html">Compare historical predictions ↗</a><button id="export-flags" disabled>Export filtered JSON</button></div>
-        <div class="filters">
-          <label>Scope<select id="scope"><option value="object">Selected object</option><option value="all">Whole fleet</option></select></label>
-          <label>Detection period<select id="window-days"><option value="0">Full history</option><option value="1">Last 24 hours</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select></label>
-          <label>Evidence<select id="signal"><option value="">All methods</option><option value="residual+elements">Both methods</option><option value="residual">Prediction mismatch only</option><option value="elements">Orbit elements only</option><option value="legacy">Earlier records</option></select></label>
-        </div>
-        <p id="flag-stats" role="status">Loading change history…</p>
-        <div class="scroll"><table><thead><tr><th>Detected UTC</th><th>Object</th><th>Evidence</th><th>Mismatch km</th><th>km/day</th><th>Δ semi-major axis km</th><th>Δ inclination °</th></tr></thead><tbody id="flag-list"></tbody></table></div>
-        <button id="more-flags" hidden>Show 50 more</button>
-        <p id="flag-info"></p>
-        <details><summary>How to read these flags</summary>
-        <p>Mismatch is the separation between two orbit predictions at the newer element epoch. The daily rate divides it by the gap between updates. Element flags track changes in orbit size, shape or tilt. Both methods use the same orbital data. Drag, short update intervals and catalog revisions can also trigger flags. Detection time is when the software recorded a change. Actual burn time and intent are unknown. A dash means the value was unavailable.</p></details>
-      </section>
-      <section id="planner">
-        <small
-          >SIMULATION &nbsp; / &nbsp; 24 HOURS FROM THE SELECTED TIME</small
-        >
-        <h2>Do you need a second ground station?</h2>
-        <p>
-          Compare line of sight and recorder overflow. The default sites are
-          illustrative points near Philadelphia and Sydney. All rates are
-          hypothetical.
-        </p>
-        <form id="settings">
-          <fieldset>
-            <legend>Site A · degrees</legend>
-            <label
-              >Latitude<input
-                name="latA"
-                type="number"
-                min="-90"
-                max="90"
-                step="any"
-                value="39.95"
-                required /></label
-            ><label
-              >Longitude<input
-                name="lonA"
-                type="number"
-                min="-180"
-                max="180"
-                step="any"
-                value="-75.16"
-                required
-            /></label>
-          </fieldset>
-          <fieldset>
-            <legend>Site B · degrees</legend>
-            <label
-              >Latitude<input
-                name="latB"
-                type="number"
-                min="-90"
-                max="90"
-                step="any"
-                value="-33.87"
-                required /></label
-            ><label
-              >Longitude<input
-                name="lonB"
-                type="number"
-                min="-180"
-                max="180"
-                step="any"
-                value="151.21"
-                required
-            /></label>
-          </fieldset>
-          <fieldset>
-            <legend>Access</legend>
-            <label
-              >Min. elevation °<input
-                name="mask"
-                type="number"
-                min="0"
-                max="89"
-                value="10"
-                required /></label
-            ><label
-              >Link Mbps<input
-                name="rate"
-                type="number"
-                min="0"
-                max="100000"
-                step="any"
-                value="50"
-                required
-            /></label>
-          </fieldset>
-          <fieldset>
-            <legend>Recorder</legend>
-            <label
-              >Input Mbps<input
-                name="source"
-                type="number"
-                min="0"
-                max="100000"
-                step="any"
-                value="1"
-                required /></label
-            ><label
-              >Size GB<input
-                name="capacity"
-                type="number"
-                min=".001"
-                max="100000"
-                step="any"
-                value="4"
-                required
-            /></label>
-          </fieldset>
-          <button>Compare sites</button>
-        </form>
-        <p id="notice" role="status"></p>
-        <div id="results" hidden>
-          <div class="tools">
-            <b id="span"></b><button id="save">Export JSON</button>
-          </div>
-          <p id="insight"></p>
-          <div class="scroll">
-            <table>
-              <thead>
-                <tr>
-                  <th>Scenario</th>
-                  <th>In view</th>
-                  <th>Longest gap</th>
-                  <th>Peak GB</th>
-                  <th>Lost GB</th>
-                  <th>First overflow UTC</th>
-                </tr>
-              </thead>
-              <tbody id="summary"></tbody>
-            </table>
-          </div>
-          <h3>Recorder fill · 0–100%</h3>
-          <svg
-            id="chart"
-            viewBox="0 0 960 132"
-            role="img"
-            aria-label="Recorder fill over 24 hours for site A and both sites"
-          ></svg>
-          <div class="tools">
-            <b>0 h</b><span style="color: #ffbf75">━ A only</span
-            ><span style="color: #62e9d0">━ A + B</span><b>24 h</b>
-          </div>
-          <h3>Passes · select a peak to inspect in 3D</h3>
-          <div class="scroll">
-            <table>
-              <thead>
-                <tr>
-                  <th>Site</th>
-                  <th>Start UTC</th>
-                  <th>End UTC</th>
-                  <th>Duration</th>
-                  <th>Peak UTC</th>
-                  <th>Elevation</th>
-                  <th>Azimuth</th>
-                  <th>Range</th>
-                </tr>
-              </thead>
-              <tbody id="passes"></tbody>
-            </table>
-          </div>
-        </div>
-        <p>
-          East longitude positive. SGP4 estimates at sea level, 10 s sampling.
-          Brief passes can be missed. * Window clipped at simulation boundary.
-          Empty recorder at start, continuous input, one ideal downlink during
-          visibility. No terrain, link budget, scheduling, weather or spacecraft
-          availability. For exploration only.
-        </p>
-      </section>
-    </div>
-  </main>
-  <script
-    src="https://unpkg.com/satellite.js@4.1.4/dist/satellite.min.js"
-    integrity="sha384-iXS/X3cyp9vK+HE7+wcEFAdSTXLG+BWR5UnM6H2qvwYGcFvTodbPuUQ78FM3EC1e"
-    crossorigin="anonymous"
-  ></script>
-  <script type="module" src="atlas.mjs"></script>
+    </main>
+    <script
+      src="https://unpkg.com/satellite.js@4.1.4/dist/satellite.min.js"
+      integrity="sha384-iXS/X3cyp9vK+HE7+wcEFAdSTXLG+BWR5UnM6H2qvwYGcFvTodbPuUQ78FM3EC1e"
+      crossorigin="anonymous"
+    ></script>
+    <script type="module" src="atlas.mjs"></script>
+  </body>
 </html>

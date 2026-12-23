@@ -3,9 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Orbital Watch</title>
 <script>
-  // Preserve time and playback state in previously shared cockpit links.
-  const lens = new URLSearchParams(location.hash.slice(1)).has("sat");
-  location.replace((lens ? "instruments.html" : "atlas.html") + location.search + location.hash);
+  location.replace("atlas.html" + location.search + location.hash);
 </script>
 <noscript><meta http-equiv="refresh" content="0; url=atlas.html"></noscript>
 </head><body><a href="atlas.html">Open Orbital Watch</a></body></html>

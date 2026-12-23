@@ -1,0 +1,242 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  color-scheme: dark;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 40% 15%, #12223b, transparent 60%), #040914;
+  color: #edf5ff;
+  font:
+    15px/1.5 system-ui,
+    sans-serif;
+}
+main {
+  width: min(1140px, 95%);
+  margin: 16px auto 60px;
+}
+button,
+summary {
+  font: inherit;
+  cursor: pointer;
+}
+button {
+  color: #ebf5ff;
+  border: 1px solid #52708b73;
+  background: #0e1c30d9;
+  border-radius: 10px;
+  padding: 9px 14px;
+  font-size: 14px;
+}
+button:hover,
+button:focus-visible {
+  border-color: #9ce3ee;
+}
+button[aria-pressed="true"],
+#presets button:hover {
+  background: #153735;
+  color: #afffee;
+  border-color: #69dfc0;
+}
+.experiments,
+#readings {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.experiments button {
+  padding: 12px 18px;
+  text-align: left;
+  font-size: clamp(16px, 1.7vw, 20px);
+  font-weight: 550;
+}
+small {
+  display: block;
+  font: 600 11px/1.6 monospace;
+  letter-spacing: 0.12em;
+  color: #8ddcca;
+}
+#theatre {
+  margin: 14px 0 7px;
+  position: relative;
+  isolation: isolate;
+  height: clamp(490px, 66vh, 800px);
+  border-radius: 19px;
+  border: 1px solid #2b3e56;
+  overflow: hidden;
+  background: #02040a;
+}
+#theatre.cinema {
+  position: fixed;
+  inset: 0;
+  height: 100dvh;
+  z-index: 1000;
+  margin: 0;
+  border: none;
+  border-radius: 0;
+}
+body:has(.cinema) {
+  overflow: hidden;
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  touch-action: none;
+}
+canvas:active {
+  cursor: grabbing;
+}
+.top,
+.bottom,
+.under,
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.top,
+.bottom {
+  pointer-events: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  padding: 22px 24px;
+  text-shadow: 0 2px 9px black;
+}
+.top {
+  top: 0;
+  align-items: start;
+  background: linear-gradient(#02050cd4, transparent);
+}
+.bottom {
+  bottom: 0;
+  background: linear-gradient(transparent, #03070ff2);
+  flex-wrap: wrap;
+}
+.top button,
+.bottom button {
+  pointer-events: auto;
+}
+h1,
+h2 {
+  margin: 3px 0 8px;
+  font-weight: 550;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
+h1 {
+  font-size: clamp(24px, 3vw, 38px);
+}
+#readings {
+  flex: 1;
+  max-width: 560px;
+  min-width: 310px;
+}
+#readings strong {
+  display: block;
+  font: 500 clamp(14px, 1.45vw, 19px)/1.5 system-ui;
+  font-variant-numeric: tabular-nums;
+}
+#readings small {
+  color: #a2bcd4;
+}
+.under,
+p {
+  color: #a9c0d7;
+}
+.under {
+  font-size: 13px;
+  padding: 0 5px;
+  flex-wrap: wrap;
+}
+.actions {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+#console,
+details {
+  border: 1px solid #213951;
+  background: #0b1728;
+  border-radius: 16px;
+  margin: 16px 0;
+  padding: 22px;
+}
+#console {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5%;
+}
+#controls label {
+  display: block;
+  margin: 12px 0;
+}
+output {
+  float: right;
+  color: #9bf1dc;
+  font-variant-numeric: tabular-nums;
+}
+input {
+  width: 100%;
+  margin: 9px 0 0;
+  accent-color: #74e5ce;
+}
+input[type="checkbox"] {
+  width: auto;
+  margin: 3px 9px 0 0;
+}
+a,
+summary {
+  color: #8fe8d6;
+}
+@media (max-width: 730px) {
+  #console {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 16px;
+  }
+  .experiments {
+    gap: 5px;
+  }
+  .experiments button {
+    padding: 9px 6px;
+    text-align: center;
+    font-size: 14px;
+  }
+  small,
+  .experiments small {
+    font-size: 9px;
+    letter-spacing: 0.035em;
+  }
+  #theatre {
+    height: clamp(420px, 62svh, 610px);
+  }
+  .top,
+  .bottom {
+    padding: 14px;
+    gap: 12px;
+  }
+  .bottom {
+    padding-bottom: max(14px, env(safe-area-inset-bottom));
+  }
+  #readings {
+    min-width: 100%;
+    gap: 3px;
+  }
+  .actions {
+    gap: 5px;
+  }
+  button {
+    font-size: 13px;
+    padding: 9px;
+  }
+  #expand {
+    padding: 8px;
+    white-space: nowrap;
+  }
+  .under {
+    font-size: 12px;
+  }
+}

@@ -1,3 +1,4 @@
+import { horizon } from "./horizon.mjs";
 // Orthographic TEME view. Paint the spherical Earth with GMST rotation.
 export function orbitView(canvas) {
   const ctx = canvas.getContext("2d"),
@@ -58,6 +59,10 @@ export function orbitView(canvas) {
     }
     g.putImageData(pixels, 0, 0);
   }
+  const buffer = document.createElement("canvas");
+  let riding = false,
+    velocity,
+    companions = [];
   function draw() {
     if (!point) return;
     const w = canvas.clientWidth,
@@ -75,6 +80,8 @@ export function orbitView(canvas) {
         1.2,
         1.2,
       );
+    if (riding && velocity)
+      return horizon(ctx, w, h, point, velocity, angle, texture, buffer);
     const k = (Math.min(w, h) * 0.437 * zoom) / scale,
       r = 6371 * k;
     const project = ({ x, y, z }) => {
@@ -94,6 +101,12 @@ export function orbitView(canvas) {
         ctx.shadowColor = "#3286be";
         ctx.drawImage(globe, -r, -r, 2 * r, 2 * r);
         ctx.shadowBlur = 0;
+      }
+      for (const other of companions) {
+        const [cx, cy, cz] = project(other);
+        if (cz >= 0 !== front) continue;
+        ctx.fillStyle = other.flag ? "#ffa877" : "#9cdff1c9";
+        ctx.fillRect(cx - 1, cy - 1, other.flag ? 3 : 2, other.flag ? 3 : 2);
       }
       ctx.beginPath();
       for (let i = 1; i < points.length; i++) {
@@ -148,6 +161,7 @@ export function orbitView(canvas) {
   };
   canvas.onlostpointercapture = () => (drag = null);
   canvas.onwheel = (e) => {
+    if (riding) return;
     e.preventDefault();
     rotate(0, 0, Math.exp(-e.deltaY * 0.001));
   };
@@ -168,6 +182,13 @@ export function orbitView(canvas) {
   new ResizeObserver(draw).observe(canvas);
   return {
     face,
+    ride(active) {
+      riding = active;
+      draw();
+    },
+    fleet(points) {
+      companions = points;
+    },
     reset() {
       zoom = 1;
       draw();
@@ -176,7 +197,8 @@ export function orbitView(canvas) {
       point = null;
       canvas.width = canvas.width;
     },
-    update(p, gmst, arc) {
+    update(p, gmst, arc, v) {
+      velocity = v;
       point = p;
       angle = gmst;
       if (arc) {

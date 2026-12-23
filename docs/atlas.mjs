@@ -1,4 +1,50 @@
-import {showFlags} from "./flags.mjs";
+import { mission, isSunlit } from "./mission.mjs";
+const lens = new URLSearchParams(location.hash.slice(1));
+let overlay = false,
+  models,
+  lastFrame = null;
+function fleetLayer(p, t, reset) {
+  if (!overlay) return;
+  if (!reset && lastFrame !== null && Math.abs(lastFrame - t) < 15000) return;
+  lastFrame = t;
+  models ??= data.fleet.map((s) => ({
+    s,
+    r: lib.twoline2satrec(s.line1, s.line2),
+  }));
+  const visible = [];
+  for (const { s, r } of models) {
+    if (
+      s === item ||
+      byId.get(s.norad_id)?.meta?.DECAY_DATE ||
+      Math.abs(t / day + 2440587.5 - r.jdsatepoch) > 3
+    )
+      continue;
+    const v = lib.propagate(r, new Date(t))?.position;
+    if (!v || r.error || !Number.isFinite(v.x)) continue;
+    const age = t - Date.parse(s.last_maneuver);
+    visible.push({
+      ...v,
+      s,
+      flag: age >= 0 && age < 7 * day,
+      d: Math.hypot(v.x - p.x, v.y - p.y, v.z - p.z),
+    });
+  }
+  visible.sort((a, b) => a.d - b.d);
+  view.fleet(visible);
+  const box = $("neighbors");
+  box.textContent =
+    visible.length +
+    " nearby-epoch orbits · orange = flagged within 7 days. Closest estimates at " +
+    iso(t) +
+    " UTC, not collision forecasts.";
+  for (const o of visible.slice(0, 3)) {
+    const a = document.createElement("a");
+    a.textContent = o.s.name + " · " + o.d.toFixed(1) + " km ↗";
+    a.href = "atlas.html?id=" + o.s.norad_id;
+    box.append(a);
+  }
+}
+import { showFlags } from "./flags.mjs";
 import { analyze, findWindows, observer } from "./contact-model.mjs";
 import { orbitView } from "./orbit-view.mjs";
 const $ = (id) => document.getElementById(id);
@@ -32,6 +78,7 @@ let records = [],
 function category(s) {
   if (s.meta?.OBJECT_TYPE === "R/B") return "rocket_body";
   if (s.meta?.OBJECT_TYPE === "DEB") return "debris";
+  if (s.deep_space_status) return "deep_space_probes";
   if (!s.line1) return "metadata_only";
   if (/\bR\/B\b/i.test(s.name)) return "rocket_body";
   if (/\bDEB\b/i.test(s.name)) return "debris";
@@ -53,7 +100,7 @@ function profile(s, detail) {
 function stop() {
   clearInterval(timer);
   timer = null;
-  put("play", "Play ×60");
+  put("play", "Play");
 }
 function position(t) {
   const pv = lib.propagate(rec, new Date(t));
@@ -93,6 +140,8 @@ function display(t, reset = false) {
   );
   $("clock").classList.toggle("warn", Math.abs(current - epoch) > 3 * day);
   $("time").value = ((current - base) / period) * 1000;
+  put("light", isSunlit(p, new Date(current)) ? "☀ Sunlit" : "◐ Earth shadow");
+  fleetLayer(p, current, reset);
   view.update(
     p,
     angle,
@@ -102,6 +151,7 @@ function display(t, reset = false) {
           (_, i) => position(base + (period * i) / 240).position,
         )
       : null,
+    v,
   );
 }
 function jump(t) {
@@ -123,7 +173,10 @@ function select() {
   item = byId.get(Number($("object").value));
   $("ready").hidden = !item;
   if (!item) {
-    put("error", "No matches. Clear the search or change Collection to All objects.");
+    put(
+      "error",
+      "No matches. Clear the search or change Collection to All objects.",
+    );
     syncObjectLinks(null);
     return;
   }
@@ -176,12 +229,42 @@ function select() {
       : "Launch record unavailable.",
   );
   const orbit = !!item.line1;
-  showFlags(item,data);
+  mission(
+    data,
+    item,
+    detail,
+    orbit &&
+      !decayed &&
+      Math.abs(
+        Date.now() -
+          (lib.twoline2satrec(item.line1, item.line2).jdsatepoch - 2440587.5) *
+            day,
+      ) <
+        2 * day,
+  );
+  showFlags(item, data);
   syncObjectLinks(item.norad_id);
   $("lab-link").href = "replay.html?id=" + item.norad_id;
   $("stage").hidden = $("values").hidden = $("evidence").hidden = !orbit;
   $("planner").hidden = !orbit || decayed;
   $("stage").parentElement.classList.toggle("single", !orbit);
+  if (item.deep_space_status) {
+    const d = item.deep_space_status;
+    put("identity", "DEEP SPACE · " + item.name);
+    put("role", "Launched " + d.launched);
+    put(
+      "bio",
+      "Distance from Earth · " + d.distance_from_earth_au.toFixed(2) + " AU",
+    );
+    put(
+      "story",
+      "One-way light time at this distance · " +
+        (d.distance_from_earth_km / 299792.458 / 3600).toFixed(2) +
+        " hours",
+    );
+    put("epoch", "Distance epoch · " + d.epoch);
+    return;
+  }
   if (!orbit) {
     put(
       "story",
@@ -243,7 +326,17 @@ function select() {
         : " · Estimated position"),
   );
   $("epoch").classList.toggle("warn", stale);
-  jump(stale ? epoch : Date.now());
+  const saved = Number(lens.get("t"));
+  jump(
+    +lens.get("sat") === item.norad_id &&
+      saved &&
+      !decayed &&
+      Math.abs(saved - epoch) < day * 60
+      ? saved
+      : stale
+        ? epoch
+        : Date.now(),
+  );
 }
 function filter(id) {
   const q = $("search").value.toLowerCase().trim();
@@ -284,8 +377,46 @@ $("object").onchange = () => {
   $("search").value = "";
   filter(id);
 };
-$("focus").onclick = view.face;
-$("reset").onclick = view.reset;
+const hint = $("hint").textContent;
+function ride(active) {
+  $("ride").setAttribute("aria-pressed", active);
+  put("ride", active ? "Exit ride" : "Ride along");
+  put(
+    "hint",
+    active
+      ? "Simulated forward view · Static night map · Press Play to travel along the orbit"
+      : hint,
+  );
+  view.ride(active);
+}
+$("ride").onclick = () =>
+  ride($("ride").getAttribute("aria-pressed") !== "true");
+$("look").onchange = () => ($("scene").style.filter = $("look").value);
+$("focus").onclick = () => {
+  ride(false);
+  view.face();
+};
+$("reset").onclick = () => {
+  ride(false);
+  view.reset();
+};
+$("fleet").onclick = () => {
+  ride(false);
+  overlay = !overlay;
+  $("fleet").setAttribute("aria-pressed", overlay);
+  $("neighbors").hidden = !overlay;
+  view.fleet([]);
+  lastFrame = null;
+  display(current);
+};
+$("speed").onchange = () => {
+  if (timer) {
+    stop();
+    $("play").click();
+  }
+};
+$("back-hour").onclick = () => jump(current - 3600000);
+$("next-hour").onclick = () => jump(current + 3600000);
 $("now").onclick = () => jump(Date.now());
 function seek(t) {
   stop();
@@ -298,13 +429,19 @@ function seek(t) {
 $("time").oninput = (e) => seek(base + (period * e.target.value) / 1000);
 $("play").onclick = () => {
   if (timer) return stop();
-  const offset = current - base >= period - 1 ? 0 : current - base,
+  const rate = +$("speed").value;
+  if (rate < 0 && current <= base) {
+    base -= period;
+    display(current, true);
+  }
+  const offset = rate > 0 && current - base >= period - 1 ? 0 : current - base,
     started = performance.now();
   put("play", "Pause");
+
   timer = setInterval(() => {
     const elapsed = Math.min(
       period,
-      offset + (performance.now() - started) * 60,
+      Math.max(0, offset + (performance.now() - started) * rate),
     );
     try {
       display(base + elapsed);
@@ -312,7 +449,7 @@ $("play").onclick = () => {
       put("error", e.message);
       stop();
     }
-    if (elapsed >= period) stop();
+    if ((rate > 0 && elapsed >= period) || (rate < 0 && elapsed <= 0)) stop();
   }, 80);
 };
 $("share").onclick = async () => {
@@ -480,7 +617,9 @@ try {
   data = await response.json();
   data.fleet.sort((a, b) => a.name.localeCompare(b.name));
   const initial =
-    Number(new URLSearchParams(location.search).get("id")) || 25544;
+    Number(lens.get("sat")) ||
+    Number(new URLSearchParams(location.search).get("id")) ||
+    25544;
   function index() {
     records = [...byId.values()];
     const previous = $("group").value;
@@ -503,13 +642,15 @@ try {
         .toLowerCase();
   }
   for (const s of data.fleet) byId.set(s.norad_id, s);
+  for (const s of data.satellites)
+    if (s.deep_space_status) byId.set(s.norad_id, s);
   index();
-  if(!byId.has(initial))$("group").value=""
-  quickPicks(data.fleet,id=>{
-    $("search").value=""
-    $("group").value="3d"
-    filter(id)
-  })
+  if (!byId.get(initial)?.line1) $("group").value = "";
+  quickPicks(data.fleet, (id) => {
+    $("search").value = "";
+    $("group").value = "3d";
+    filter(id);
+  });
   if (byId.has(initial)) filter(initial);
   try {
     const response = await fetch("catalog.json");
@@ -544,12 +685,15 @@ try {
     );
   }
   const wanted = item?.norad_id || initial;
-  if(byId.has(wanted))filter(wanted);
+  if (byId.has(wanted)) filter(wanted);
   if (!byId.has(wanted)) {
     $("object").selectedIndex = -1;
     select();
     syncObjectLinks(wanted);
-    put("error", "No Atlas record for this ID. Choose a satellite above or open Cockpit for deep space probes.");
+    put(
+      "error",
+      "No Atlas record for this ID. Choose a satellite above or select Deep space probes under Collection.",
+    );
   }
 } catch (e) {
   put("error", e.message);

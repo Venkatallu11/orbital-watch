@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Labs · Orbital Watch</title>
+    <link rel="stylesheet" href="navigation.css" />
+    <link rel="stylesheet" href="labs.css" />
+    <script src="navigation.js"></script>
+  </head>
+  <body>
+    <header class="ow">
+      <div class="ow-head">
+        <strong>ORBITAL WATCH</strong
+        ><button id="share">Copy scene link</button>
+      </div>
+      <nav aria-label="Orbital Watch tools">
+        <a data-screen="atlas" href="atlas.html">3D Atlas</a
+        ><a data-screen="replay" href="replay.html">Replay</a
+        ><a data-screen="labs" href="labs.html" aria-current="page">Labs</a>
+      </nav>
+    </header>
+    <main>
+      <div class="experiments" aria-label="Experiments">
+        <button data-lab="blackhole">
+          <small>01 &nbsp; / &nbsp; LIGHT</small>Black hole
+        </button>
+        <button data-lab="galaxy">
+          <small>02 &nbsp; / &nbsp; GRAVITY</small>Galaxies
+        </button>
+        <button data-lab="universe">
+          <small>03 &nbsp; / &nbsp; STRUCTURE</small>Cosmic web
+        </button>
+      </div>
+      <section id="theatre">
+        <canvas
+          id="space"
+          tabindex="0"
+          aria-label="Interactive simulation. Drag to orbit, scroll or pinch to zoom. Arrow keys rotate."
+        ></canvas>
+        <div class="top">
+          <div>
+            <small id="model"></small>
+            <h1 id="title"></h1>
+          </div>
+          <button id="expand" title="Toggle cinema view">
+            ⛶ &nbsp; Cinema
+          </button>
+        </div>
+        <div class="bottom">
+          <div id="readings"></div>
+          <div class="actions">
+            <button id="play">Pause</button><button id="reset">Reset</button
+            ><button id="less" aria-label="Zoom out">−</button
+            ><button id="more" aria-label="Zoom in">+</button
+            ><button id="save">Save PNG</button>
+          </div>
+        </div>
+      </section>
+      <div class="under">
+        <span>Drag to orbit · Pinch or scroll to zoom</span
+        ><span id="status" role="status">Simulation · illustrative colors</span>
+      </div>
+      <section id="console">
+        <div>
+          <small>FIELD NOTES</small>
+          <h2 id="question"></h2>
+          <p id="guide"></p>
+          <div class="actions" id="presets"></div>
+        </div>
+        <div>
+          <small>EXPERIMENT CONTROLS</small>
+          <div id="controls"></div>
+        </div>
+      </section>
+      <details>
+        <summary>Model, assumptions &amp; references</summary>
+        <p id="method"></p>
+        <a id="ref" rel="noopener" target="_blank"></a>
+      </details>
+    </main>
+    <script type="module" src="labs.mjs"></script>
+  </body>
+</html>

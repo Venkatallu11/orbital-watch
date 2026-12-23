@@ -495,7 +495,11 @@ try {
     ["replay/cases.json", "data.json", "replay/index.json"].map(json),
   );
   all = cases;
-  catalog = new Map(data.fleet.map((s) => [s.norad_id, s.name]));
+  catalog = new Map(
+    [...data.fleet, ...data.satellites.filter((s) => s.deep_space_status)].map(
+      (s) => [s.norad_id, s.name],
+    ),
+  );
   const scored = all.filter((s) => s.hours),
     wins = scored.filter((s) => s.updated < s.old);
   metrics("totals", [
@@ -538,7 +542,7 @@ try {
   for (const { id, name } of names)
     picker.add(new Option(name + " · " + id, id));
   const initial = params.get("id") || "25544";
-  if (/^\d+$/.test(initial) && !counts.has(+initial)) {
+  if (/^-?\d+$/.test(initial) && !counts.has(+initial)) {
     picker.add(
       new Option(
         (catalog.get(+initial) || "NORAD " + initial) + " · No replay",
@@ -546,7 +550,7 @@ try {
       ),
     );
   }
-  picker.value = /^\d+$/.test(initial) ? initial : "";
+  picker.value = /^-?\d+$/.test(initial) ? initial : "";
   picker.disabled = search.disabled = false;
   function resetFilters() {
     $("floor").value = "0";
