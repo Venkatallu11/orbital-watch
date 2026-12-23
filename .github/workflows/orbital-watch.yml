@@ -43,6 +43,12 @@ name: orbital-watch scheduled run
 # to test it manually in the meantime.
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - "src/orbital_watch/atlas_catalog.py"
+      - ".github/workflows/orbital-watch.yml"
   schedule:
     - cron: "0 * * * *"  # hourly
   workflow_dispatch: {}  # allows manual triggering from the Actions tab
@@ -81,6 +87,7 @@ jobs:
           fi
 
       - name: Run orbital-watch
+        if: github.event_name != 'push'
         env:
           SPACETRACK_USER: ${{ secrets.SPACETRACK_USER }}
           SPACETRACK_PASS: ${{ secrets.SPACETRACK_PASS }}
@@ -98,6 +105,7 @@ jobs:
             --digest-out digest.md
 
       - name: Commit updated state and digest
+        if: github.event_name != 'push'
         run: |
           git config user.name "orbital-watch-bot"
           git config user.email "actions@users.noreply.github.com"
