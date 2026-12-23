@@ -37,6 +37,14 @@ def main(argv=None) -> int:
     history_by_id = build_all_satellites_history(args.repo, watchlist, max_points=args.max_points, replay=replay)
     if replay is not None:
         replay.write(args.replay_dir)
+        if replay.tracks.get("25544"):
+            # Optional external data must never block scheduled replay publication.
+            try:
+                from pathlib import Path
+                from orbital_watch.iss_check import build
+                build(args.repo, replay.tracks["25544"], Path(args.replay_dir) / "iss.json")
+            except Exception as exc:
+                print(f"ISS comparison unavailable: {exc}", file=sys.stderr)
 
     serializable = {
         str(norad_id): [

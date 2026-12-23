@@ -1,3 +1,4 @@
+import {showBenchmark} from "./benchmark.mjs";
 import { orbitView } from "./orbit-view.mjs";
 import { run } from "./replay-model.mjs";
 const $ = (id) => document.getElementById(id),
@@ -495,6 +496,7 @@ try {
     ["replay/cases.json", "data.json", "replay/index.json"].map(json),
   );
   all = cases;
+  showBenchmark(cases,params.has("benchmark"));
   catalog = new Map(
     [...data.fleet, ...data.satellites.filter((s) => s.deep_space_status)].map(
       (s) => [s.norad_id, s.name],

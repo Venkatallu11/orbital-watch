@@ -30,6 +30,37 @@ node scripts/audit_replay.cjs /tmp/replay-audit/node_modules/satellite.js/dist/s
 node --test tests/*.test.mjs
 ```
 
+## Forecast benchmarks
+
+[Open the comparison and printable report](https://venkatallu11.github.io/orbital-watch/replay.html?benchmark=1)
+
+**ISS comparison.** During replay generation, the site downloads the
+[NASA/JSC ISS trajectory](https://www.nasa.gov/general/spaceflight-nasa-gov-has-been-retired/).
+It selects the last archived ISS TLE committed by the OEM creation time
+with an epoch in the preceding 24 hours. That orbit remains fixed throughout.
+Skyfield transforms SGP4 positions to geocentric ICRS axes and the J2000
+frame bias rotates them to EME2000. The script samples actual OEM timestamps
+at least an hour apart over the next 72 hours. Each difference is SGP4 minus
+NASA, resolved in the NASA radial, transverse and orbit-normal basis.
+The JSON includes the original TLE, Git commit, NASA state samples, source
+file SHA-256, model positions and timestamps. The NASA URL rotates. When a
+fresh comparison is unavailable the site labels a dated snapshot as archived.
+
+**Fleet study.** Sort scored flags by archive index within each object. Retain
+the first and then only cases at least three record indices after the previous
+retained case. Count ties as no improvement. Average the per-object fractions
+of closer predictions with equal weights. Resample whole objects with replacement
+2,000 times and display percentile endpoints (ordered draws 50 and 1,950).
+This is descriptive of the monitored population. Shared catalog errors,
+selection on flags and temporal dependence can limit generalization.
+
+**Use limits.** Both exercises compare predictions. Neither measures absolute
+position accuracy, confirms propulsion events, or validates operational safety.
+The offline tests include the installed SGP4 package's Julian-date verification
+suite and reproduce the archived comparison within a metre. Independent tracking
+observations and operator-confirmed maneuver records would be required for
+stronger accuracy and detection claims.
+
 ## Telescope gallery and orbital change log
 
 Both the tracker and [Atlas](https://venkatallu11.github.io/orbital-watch/atlas.html)

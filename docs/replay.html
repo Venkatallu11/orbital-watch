@@ -60,6 +60,30 @@
       </p>
       <div id="totals" class="metrics"></div>
       <p id="source" role="status">Reading the orbit archive…</p>
+      <details class="sensitivity" id="benchmark">
+        <summary>Forecast benchmarks · ISS vs NASA and fleet results</summary>
+        <div class="tools"><strong>Orbital Watch · Forecast comparison</strong><button id="printBench" disabled>Print / Save PDF</button></div>
+        <div class="bench-head"><small>01 / ISS · FIXED ORBIT MODEL</small>
+        <h2>How far apart are the forecasts?</h2>
+        <p id="issue" role="status">Loading NASA comparison…</p></div>
+        <div id="comparison" hidden>
+          <div class="tools"><label>Separation
+            <select id="axis"><option value="-1">Total distance</option><option value="0">Radial</option><option value="1">Along track</option><option value="2">Cross track</option></select></label>
+            <b id="iss-distance"></b></div>
+          <svg id="trend" viewBox="0 0 640 202" role="img" aria-label="Forecast separation in kilometers by hours since NASA issuance"></svg>
+          <input type="range" id="sample" aria-label="Select comparison time" min="0" value="24">
+          <div class="tools"><span id="instant"></span><button id="worst">Largest gap</button></div>
+          <p id="interpret"></p>
+          <div class="tools"><a id="evidenceFile" download="iss-forecast.json">Download vectors and inputs</a><a id="record">Archived orbit ↗</a><a href="https://www.nasa.gov/general/spaceflight-nasa-gov-has-been-retired/">NASA source notes ↗</a></div>
+        </div>
+        <hr>
+        <small>02 / FLEET · ALL REPLAY OBJECTS</small>
+        <h2>Do updates help across satellites?</h2>
+        <p>Each satellite gets equal weight. For each object we keep the first scored flagged update, then skip any triplet that shares a record with a retained triplet. This study ignores the case filters below.</p>
+        <p id="rangeDates"></p><div id="balanced" class="metrics"></div>
+        <p id="bounds"></p>
+        <div class="tools"><button id="studyFile" disabled>Download fleet benchmark</button><a href="https://github.com/Venkatallu11/orbital-watch#forecast-benchmarks">Methods ↗</a></div>
+      </details>
       <section class="filters">
         <label
           >Follow-up result<select id="outcome">

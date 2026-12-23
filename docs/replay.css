@@ -124,3 +124,28 @@ main > small,
 .filters .tools {
   justify-content: flex-start;
 }
+#benchmark {margin:10px 0;border:1px solid #35626e;background:linear-gradient(120deg,#102737f7,#07101cf7)}
+#benchmark h2{margin:.2em 0;font-size:clamp(20px,3vw,29px)}
+#benchmark .bench-head{margin-top:22px}
+#benchmark hr{border:0;border-top:1px solid #345065;margin:24px 0}
+#benchmark a {font-size:14px}
+#trend{width:100%;max-height:320px;display:block;touch-action:pan-y;cursor:crosshair}
+#sample{width:100%;accent-color:#72efdb;padding:0;margin:0 0 12px}
+#benchmark .tools{justify-content:space-between}
+#benchmark select{display:inline;width:auto;margin-left:10px}
+#benchmark #iss-distance{font:600 21px monospace;color:#ffcb8c}
+@media(max-width:580px){#balanced{grid-template-columns:1fr}#balanced div{display:flex;align-items:center;justify-content:space-between;font-size:14px}#trend{margin:12px 0}}
+@media print {
+  body.print-study > :not(main), body.print-study main > :not(#benchmark),
+  .print-study #benchmark :is(summary,button,a,input),body.print-study::before,
+  body.print-study::after {display:none!important}
+  body.print-study,.print-study main,.print-study #benchmark {margin:0;width:100%;padding:0;border:0}
+  .print-study * {background:white!important;color:#102235!important;text-shadow:none!important;font-size:10pt}
+  .print-study #benchmark h2 {font-size:14pt}
+  .print-study #trend {height:170px}
+  .print-study #trend text {fill:#102235}
+  .print-study #trend polyline,.print-study #trend circle {stroke:#176793}
+  .print-study #balanced {grid-template-columns:repeat(3,1fr)}
+  .print-study #benchmark p {margin:6px 0}
+  .print-study #benchmark hr {margin:12px 0}
+}
