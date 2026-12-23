@@ -137,11 +137,16 @@ jobs:
             --categories-file categories.json \
             --instruments-file instruments.json \
             --achievements-file achievements.json \
-            --out docs/data.json
+            --events-out docs/events.json --out docs/data.json
 
       - name: Build optional Orbit Atlas metadata index
         continue-on-error: true
         run: python -m orbital_watch.atlas_catalog
+
+      - name: Refresh verified telescope observations
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python -m orbital_watch.sky_feed
 
       - name: Generate website history (docs/history.json)
         run: |

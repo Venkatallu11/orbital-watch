@@ -37,53 +37,6 @@ body {
   position: relative;
 }
 
-/* Rotating backdrop of real satellite-captured photos (EPIC/GOES/Hubble-JWST
-   -- see app.js's startBackdropRotation). Fixed behind everything. The
-   overlay is a light dimming only near the very bottom of the page (where
-   the footer text sits) -- the photo itself should stay clearly visible,
-   not hidden behind a near-opaque sheet. Panels keep their own solid
-   background so text stays readable regardless. */
-#backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  overflow: hidden;
-  background: var(--bg);
-}
-
-#backdrop-image {
-  position: absolute;
-  inset: 0;
-  background-size: cover;
-  background-position: center;
-  transition: opacity 1.5s ease-in-out, background-image 0.5s;
-  opacity: 0.85;
-}
-
-#backdrop-overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(13, 17, 23, 0.25) 0%, rgba(13, 17, 23, 0.35) 60%, rgba(13, 17, 23, 0.65) 100%);
-}
-
-#backdrop-caption {
-  position: fixed;
-  bottom: 0.5rem;
-  right: 0.75rem;
-  z-index: 1;
-  font-size: 0.75rem;
-  color: var(--text-dim);
-  background: rgba(13, 17, 23, 0.6);
-  padding: 0.2rem 0.6rem;
-  border-radius: 6px;
-  max-width: 90vw;
-  display: none; /* shown only once a backdrop photo actually loads -- see app.js setBackdrop() */
-}
-
-#backdrop-caption.visible {
-  display: block;
-}
-
 header {
   padding: 1.5rem 1.5rem 0.5rem;
 }

@@ -7,12 +7,8 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div id="backdrop" aria-hidden="true">
-    <div id="backdrop-image"></div>
-    <div id="backdrop-overlay"></div>
-  </div>
-  <div id="backdrop-caption"></div>
-
+  <link rel="stylesheet" href="sky.css">
+  <script type="module" src="sky.mjs"></script>
   <header>
     <h1>orbital-watch</h1>
     <p class="tagline">Free, open satellite maneuver/conjunction/observation-health watchdog. Pick a satellite below.</p>
@@ -24,6 +20,18 @@
       <a href="universe.html">&#127756; Cosmic-web universe simulation</a>
     </p>
   </header>
+  <div id="sky-bar">
+    <div id="sky-info"><small id="sky-status">OBSERVATORY · 25 s</small>
+    <a id="sky-title" target="_blank" rel="noopener">Loading telescope images…</a>
+    <span id="sky-credit"></span></div>
+    <div id="sky-controls">
+      <button id="sky-view" aria-pressed="false">View image</button>
+      <button id="sky-pause">Pause</button><button id="sky-next">Next →</button>
+      <button id="sky-upload">Add photos</button>
+      <input hidden type="file" id="sky-files" accept="image/jpeg,image/png,image/webp" multiple>
+    </div>
+    <span id="sky-note" role="status"></span>
+  </div>
 
   <main>
     <section class="controls">

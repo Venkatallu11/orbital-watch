@@ -1,3 +1,4 @@
+import {showFlags} from "./flags.mjs";
 import { analyze, findWindows, observer } from "./contact-model.mjs";
 import { orbitView } from "./orbit-view.mjs";
 const $ = (id) => document.getElementById(id);
@@ -174,6 +175,7 @@ function select() {
       : "Launch record unavailable.",
   );
   const orbit = !!item.line1;
+  showFlags(item,data);
   $("stage").hidden = $("values").hidden = $("evidence").hidden = !orbit;
   $("planner").hidden = !orbit || decayed;
   $("stage").parentElement.classList.toggle("single", !orbit);

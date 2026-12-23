@@ -6,11 +6,26 @@
   />
   <title>Orbit Atlas · Orbital Watch</title>
   <link rel="stylesheet" href="atlas.css" />
+  <body>
+  <link rel="stylesheet" href="sky.css">
+  <script type="module" src="sky.mjs"></script>
   <header>
     <a href="index.html">◀ &nbsp; ORBITAL WATCH</a
     ><span>ORBIT ATLAS &nbsp; / &nbsp; 01</span
     ><button id="share">Copy object link</button>
   </header>
+  <div id="sky-bar">
+    <div id="sky-info"><small id="sky-status">OBSERVATORY · 25 s</small>
+    <a id="sky-title" target="_blank" rel="noopener">Loading telescope images…</a>
+    <span id="sky-credit"></span></div>
+    <div id="sky-controls">
+      <button id="sky-view" aria-pressed="false">View image</button>
+      <button id="sky-pause">Pause</button><button id="sky-next">Next →</button>
+      <button id="sky-upload">Add photos</button>
+      <input hidden type="file" id="sky-files" accept="image/jpeg,image/png,image/webp" multiple>
+    </div>
+    <span id="sky-note" role="status"></span>
+  </div>
   <main>
     <section class="filters">
       <label
@@ -84,6 +99,21 @@
           <p id="epoch"></p>
         </section>
       </div>
+      <section id="changes" style="margin-bottom:14px">
+        <small>ORBITAL CHANGE LOG · UTC</small>
+        <div class="tools"><h2>Possible maneuvers</h2><button id="export-flags" disabled>Export filtered JSON</button></div>
+        <div class="filters">
+          <label>Scope<select id="scope"><option value="object">Selected object</option><option value="all">Whole fleet</option></select></label>
+          <label>Detection period<select id="window-days"><option value="0">Full history</option><option value="1">Last 24 hours</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select></label>
+          <label>Evidence<select id="signal"><option value="">All methods</option><option value="residual+elements">Both methods</option><option value="residual">Prediction mismatch only</option><option value="elements">Orbit elements only</option><option value="legacy">Earlier records</option></select></label>
+        </div>
+        <p id="flag-stats" role="status">Loading change history…</p>
+        <div class="scroll"><table><thead><tr><th>Detected UTC</th><th>Object</th><th>Evidence</th><th>Mismatch km</th><th>km/day</th><th>Δ semi-major axis km</th><th>Δ inclination °</th></tr></thead><tbody id="flag-list"></tbody></table></div>
+        <button id="more-flags" hidden>Show 50 more</button>
+        <p id="flag-info"></p>
+        <details><summary>How to read these flags</summary>
+        <p>Mismatch is the separation between two orbit predictions at the newer element epoch. The daily rate divides it by the gap between updates. Element flags track changes in orbit size, shape or tilt. Both methods use the same orbital data. Drag, short update intervals and catalog revisions can also trigger flags. Detection time is when the software recorded a change. Actual burn time and intent are unknown. A dash means the value was unavailable.</p></details>
+      </section>
       <section id="planner">
         <small
           >SIMULATION &nbsp; / &nbsp; 24 HOURS FROM THE SELECTED TIME</small

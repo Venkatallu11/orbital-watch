@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://cdn.esawebb.org/archives/images/screen/potm2612a.jpg",
+    "title": "Bringing hidden stars to light",
+    "page": "https://esawebb.org/images/potm2612a/",
+    "date": "2026-12-18T09:00:00+00:00",
+    "credit": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota"
+  },
+  {
+    "url": "https://cdn.esahubble.org/archives/images/screen/potm2612a.jpg",
+    "title": "The darker side of star formation",
+    "page": "https://esahubble.org/images/potm2612a/",
+    "date": "2026-12-15T09:00:00+00:00",
+    "credit": "ESA/Hubble & NASA, R. Sahai"
+  },
+  {
+    "url": "https://cdn.esahubble.org/archives/images/screen/potm2611a.jpg",
+    "title": "New view of NGC 4394 raises the bar",
+    "page": "https://esahubble.org/images/potm2611a/",
+    "date": "2026-11-24T09:00:00+00:00",
+    "credit": "ESA/Hubble & NASA, E. Peng, D. Thilker and the MAUVE-HST Team"
+  },
+  {
+    "url": "https://cdn.esawebb.org/archives/images/screen/weic2624a.jpg",
+    "title": "Cassiopeia A (MIRI image)",
+    "page": "https://esawebb.org/images/weic2624a/",
+    "date": "2026-11-23T15:00:00+00:00",
+    "credit": "NASA, ESA, CSA, T. Temim (Columbia University), R. Arendt (UMBC), D. Milisavljevic (Purdue University). Image Processing: J. DePasquale (STScI)."
+  },
+  {
+    "url": "https://cdn.esahubble.org/archives/images/screen/potm2610a.jpg",
+    "title": "Lessons from a stellar instructor",
+    "page": "https://esahubble.org/images/potm2610a/",
+    "date": "2026-11-05T09:00:00+00:00",
+    "credit": "ESA/Hubble & NASA, M. Libralato, G. Piotto, A. Sarajedini"
+  },
+  {
+    "url": "https://cdn.esahubble.org/archives/images/screen/heic2614e.jpg",
+    "title": "Cat’s Head Nebula (Webb NIRCam image)",
+    "page": "https://esahubble.org/images/heic2614e/",
+    "date": "2026-10-29T14:00:00+00:00",
+    "credit": "NASA, ESA, CSA, STScI. Image Processing: J. Depasquale (STScI)"
+  }
+]

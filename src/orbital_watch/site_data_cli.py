@@ -31,6 +31,7 @@ def main(argv=None) -> int:
     parser.add_argument("--achievements-file", help="Optional JSON file: {\"norad_id\": {headline/detail}} -- only satellites with a genuine, verified milestone")
     parser.add_argument("--satcat-file", help="Optional local SATCAT CSV for object_type; skipped if omitted")
     parser.add_argument("--out", required=True, help="Path to write data.json, e.g. docs/data.json")
+    parser.add_argument("--events-out", help="Optional path for the complete maneuver flag archive")
     args = parser.parse_args(argv)
 
     with open(args.watchlist) as f:
@@ -127,6 +128,11 @@ def main(argv=None) -> int:
         volcano_alerts=volcano_alerts,
         fire_counts_by_source=fire_counts_by_source,
     )
+
+    if args.events_out:
+        with open(args.events_out, "w") as f:
+            json.dump({"snapshot": data["generated_at"], "events": maneuver_events}, f,
+                      separators=(",", ":"), allow_nan=False)
 
     with open(args.out, "w") as f:
         json.dump(data, f, indent=2)

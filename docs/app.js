@@ -1060,7 +1060,7 @@ function renderStatus(sat) {
   if (sat.latest_maneuver) {
     rows.push(
       `<div class="status-row"><span class="label">Latest maneuver</span><br>` +
-        `<span class="badge badge-danger">MANEUVER</span> ${sat.latest_maneuver.reason} ` +
+        `<span class="badge badge-danger">POSSIBLE MANEUVER</span> ${sat.latest_maneuver.reason} ` +
         `<br><span class="label">${sat.latest_maneuver.timestamp}</span></div>`
     );
   } else {
@@ -1511,7 +1511,7 @@ function renderHistory(sat) {
           ? `${p.latest_residual_km_per_day.toFixed(2)} km/day residual`
           : "no residual yet";
         const maneuverBit = p.new_maneuver_events.length > 0
-          ? p.new_maneuver_events.map((e) => `<br><span class="badge badge-danger">MANEUVER</span> ${e.reason}`).join("")
+          ? p.new_maneuver_events.map((e) => `<br><span class="badge badge-danger">POSSIBLE MANEUVER</span> ${e.reason}`).join("")
           : "";
         return `<div class="status-row"><span class="label">${new Date(p.commit_time).toLocaleString()}</span><br>${residual}${maneuverBit}</div>`;
       });
@@ -1520,133 +1520,6 @@ function renderHistory(sat) {
     timeline.hidden = false;
     toggle.textContent = "Hide full history";
   };
-}
-
-// --- Rotating backdrop of real satellite-captured photos ---
-// Sources (all real, none fabricated/stock):
-//  - GOES-16/18 GeoColor: NOAA's CDN always serves the CURRENT full-disk
-//    image at a fixed URL (confirmed real, refreshed ~every 10 min); each
-//    rotation cache-busts the URL so the browser re-fetches whatever is
-//    current instead of a stale cached copy.
-//  - NASA EPIC (DSCOVR): real full-Earth photos, refreshed every 60-100 min;
-//    fetched once per page load via EPIC's own JSON API, same graceful
-//    .catch()-and-skip pattern already used for the APOD fetch below.
-//  - NASA images-api.nasa.gov: real released Hubble/JWST photos.
-// Rotating which of these real photos is DISPLAYED every 60s is honest;
-// claiming each individual photo itself refreshes every 60s would not be
-// (most of these sources don't update that fast -- see README).
-const GOES_BACKDROPS = [
-  { url: "https://cdn.star.nesdis.noaa.gov/GOES16/ABI/FD/GEOCOLOR/1808x1808.jpg", caption: "GOES-16 (GOES-East) GeoColor, NOAA/NESDIS -- real near-real-time imagery, refreshed ~every 10 min" },
-  { url: "https://cdn.star.nesdis.noaa.gov/GOES18/ABI/FD/GEOCOLOR/1808x1808.jpg", caption: "GOES-18 (GOES-West) GeoColor, NOAA/NESDIS -- real near-real-time imagery, refreshed ~every 10 min" },
-];
-
-let backdropPool = [];
-let backdropIndex = 0;
-let backdropTimer;
-
-function setBackdrop(entry, attemptsLeft) {
-  if (!entry) return;
-  // attemptsLeft bounds the onerror retry chain to one pass over the pool --
-  // without this, a session where every source is unreachable (this site
-  // blocked by a firewall/ad-blocker, or every CDN briefly down at once)
-  // would retry forever in a tight loop instead of just leaving the plain
-  // dark background.
-  if (attemptsLeft === undefined) attemptsLeft = backdropPool.length;
-  const img = new Image();
-  img.onload = () => {
-    document.getElementById("backdrop-image").style.backgroundImage = `url("${entry.url}")`;
-    const captionEl = document.getElementById("backdrop-caption");
-    captionEl.textContent = entry.caption;
-    captionEl.classList.add("visible");
-  };
-  img.onerror = () => {
-    if (attemptsLeft > 1 && backdropPool.length > 1) {
-      backdropIndex = (backdropIndex + 1) % backdropPool.length;
-      setBackdrop(backdropPool[backdropIndex], attemptsLeft - 1);
-    }
-  };
-  img.src = entry.url;
-}
-
-function fetchEpicPhotos() {
-  return fetch("https://epic.gsfc.nasa.gov/api/natural")
-    .then((r) => r.json())
-    .then((images) =>
-      // EPIC returns every real photo from the latest available day (often
-      // 10-20+) -- take more than before so the Earth-photo half of the
-      // pool has real variety too, not just the first few.
-      images.slice(0, 8).map((img) => {
-        const [year, month, day] = img.date.split(" ")[0].split("-");
-        return {
-          url: `https://epic.gsfc.nasa.gov/archive/natural/${year}/${month}/${day}/png/${img.image}.png`,
-          caption: `NASA EPIC (DSCOVR), ${img.date} -- real full-Earth photo from 1 million miles away`,
-        };
-      })
-    )
-    .catch(() => []); // EPIC unreachable/rate-limited -- just fewer real photos in the pool, not a crash
-}
-
-// A real, varied pool of cosmos search terms -- not just two fixed queries.
-// images-api.nasa.gov's search is a static archive search: the same query
-// string always returns the same deterministic top results, which is why a
-// fixed "hubble nebula" + "james webb space telescope" pair looked like the
-// same 6-7 photos every single visit. Picking a random subset of queries,
-// AND a random results page for each (real, documented pagination -- see
-// https://images.nasa.gov/docs/images.nasa.gov_api_docs.pdf), means two
-// page loads genuinely see different real photos instead of the same
-// deterministic search results every time.
-const DEEP_SPACE_QUERIES = [
-  "hubble nebula", "james webb space telescope", "spiral galaxy hubble",
-  "supernova remnant", "star cluster hubble", "planetary nebula",
-  "black hole simulation nasa", "hubble deep field", "star formation nebula",
-  "saturn rings cassini", "jupiter juno", "solar eclipse nasa",
-  "aurora from space station", "milky way nasa", "exoplanet illustration nasa",
-  "galaxy cluster hubble", "orion nebula", "andromeda galaxy",
-];
-
-function fetchDeepSpacePhotos() {
-  // 6 random queries per load (out of 18 real ones), each on a random page
-  // of that query's real results.
-  const queries = [...DEEP_SPACE_QUERIES].sort(() => Math.random() - 0.5).slice(0, 6);
-  return Promise.all(
-    queries.map((q) => {
-      const page = 1 + Math.floor(Math.random() * 3);
-      return fetch(`https://images-api.nasa.gov/search?q=${encodeURIComponent(q)}&media_type=image&page=${page}`)
-        .then((r) => r.json())
-        .then((result) => {
-          const items = (result.collection && result.collection.items) || [];
-          return items
-            .slice(0, 4)
-            .map((item) => ({
-              url: item.links && item.links[0] && item.links[0].href,
-              caption: `${(item.data && item.data[0] && item.data[0].title) || "NASA image"} (images.nasa.gov)`,
-            }))
-            .filter((entry) => entry.url);
-        })
-        .catch(() => []);
-    })
-  ).then((results) => results.flat());
-}
-
-function startBackdropRotation() {
-  const cacheBust = (entry) => ({ ...entry, url: `${entry.url}?t=${Date.now()}` });
-
-  Promise.all([fetchEpicPhotos(), fetchDeepSpacePhotos()]).then(([epic, deepSpace]) => {
-    backdropPool = [...GOES_BACKDROPS, ...epic, ...deepSpace];
-    if (backdropPool.length === 0) return; // all sources failed -- plain dark background, not broken
-    // Start on a random photo, not always index 0 -- previously every page
-    // load began on the same GOES-16 image no matter when you visited, and
-    // only rotated from there, so "the picture that's already showing"
-    // never reflected which minute you actually opened the site.
-    backdropIndex = Math.floor(Math.random() * backdropPool.length);
-    setBackdrop(backdropPool[backdropIndex]);
-    if (backdropTimer) clearInterval(backdropTimer);
-    backdropTimer = setInterval(() => {
-      backdropIndex = (backdropIndex + 1) % backdropPool.length;
-      const entry = backdropPool[backdropIndex];
-      setBackdrop(GOES_BACKDROPS.includes(entry) ? cacheBust(entry) : entry);
-    }, 60000);
-  });
 }
 
 function selectSatellite(noradId) {
@@ -2035,7 +1908,7 @@ function renderManeuverFeed() {
       ? `<br><span class="label">Δa ${e.delta_sma_km >= 0 ? "+" : ""}${e.delta_sma_km.toFixed(2)} km · Δi ${e.delta_incl_deg >= 0 ? "+" : ""}${e.delta_incl_deg.toFixed(4)}°</span>`
       : "";
     return `<div class="status-row feed-item" data-norad="${sat.norad_id}">` +
-      `<span class="badge badge-danger">MANEUVER</span> <strong>${sat.name}</strong>${sig}` +
+      `<span class="badge badge-danger">POSSIBLE MANEUVER</span> <strong>${sat.name}</strong>${sig}` +
       `<br><span class="label">${when}</span>${detail}</div>`;
   });
   el.innerHTML = rows.join("") +
@@ -2063,7 +1936,7 @@ function renderManeuverTimeline(sat) {
         `Δi ${e.delta_incl_deg >= 0 ? "+" : ""}${e.delta_incl_deg.toFixed(4)}° · ` +
         `Δe ${e.delta_ecc >= 0 ? "+" : ""}${e.delta_ecc.toFixed(5)}</span>`
       : "";
-    return `<div class="status-row"><span class="badge badge-danger">MANEUVER</span>${sig}` +
+    return `<div class="status-row"><span class="badge badge-danger">POSSIBLE MANEUVER</span>${sig}` +
       `<br><span class="label">${new Date(e.timestamp).toLocaleString()}</span>${detail}</div>`;
   });
   return `<div class="status-row"><span class="label">Maneuver history (${hist.length} recorded)</span></div>` + rows.join("");
@@ -2091,4 +1964,3 @@ wireTimeMachineControls();
 wireGodEyeToggle();
 wireViewControls();
 loadData();
-startBackdropRotation();

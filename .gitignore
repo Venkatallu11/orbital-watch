@@ -20,3 +20,5 @@ docs/history.json
 # local virtualenv (created for running tests)
 .venv/
 docs/catalog.json
+docs/sky.json
+docs/events.json

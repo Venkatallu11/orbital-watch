@@ -1,0 +1,134 @@
+body {
+  isolation: isolate;
+  min-height: 100vh;
+}
+.sky-layer {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  opacity: 0;
+  transition: opacity 1.15s ease;
+  pointer-events: none;
+}
+.sky-layer.active {
+  opacity: 1;
+}
+body:before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(#03091699, #050b164a 28%, #0308148f);
+  pointer-events: none;
+}
+#sky-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 18px;
+  box-sizing: border-box;
+  width: min(1260px, 95%);
+  margin: 12px auto 18px;
+  padding: 16px 20px;
+  border: 1px solid #ffffff35;
+  border-radius: 15px;
+  background: linear-gradient(100deg, #040b18bf, #06132250);
+  color: #ecf5ff;
+  text-shadow: 0 1px 4px black;
+  font: 14px/1.5 system-ui;
+}
+#sky-info {
+  flex: 1 1 340px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+#sky-title {
+  display: block;
+  color: white;
+  font-size: clamp(18px, 2vw, 25px);
+  font-weight: 600;
+  text-decoration: none;
+}
+#sky-title[href]:hover {
+  text-decoration: underline;
+}
+#sky-credit,
+#sky-note {
+  font-size: 12px;
+}
+#sky-status {
+  color: #86f8e2;
+  font: 600 11px monospace;
+  letter-spacing: 0.08em;
+}
+#sky-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+#sky-controls button {
+  font: 500 13px system-ui;
+  background: #061528d9;
+  border: 1px solid #ffffff52;
+  color: #fff;
+  padding: 9px 11px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+#sky-controls button:hover {
+  background: #15514f;
+}
+#sky-note:empty {
+  display: none;
+}
+#sky-note {
+  flex-basis: 100%;
+}
+body.sky-full {
+  overflow: hidden;
+}
+.sky-full .sky-layer {
+  object-fit: contain;
+  background: #010409;
+  z-index: 500;
+}
+.sky-full #sky-bar {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #020916d9;
+  z-index: 501;
+  max-height: 38vh;
+  overflow: auto;
+}
+body section.stage {
+  background: radial-gradient(ellipse, #07173585, #040916aa);
+}
+body section:not(.stage) {
+  background-color: #081627e6;
+}
+body header,
+#coverage {
+  text-shadow:
+    0 1px 5px #000,
+    0 0 8px #000;
+}
+@media (max-width: 560px) {
+  #sky-bar {
+    padding: 11px;
+  }
+  #sky-controls button {
+    font-size: 12px;
+    padding: 9px 7px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sky-layer {
+    transition: none;
+  }
+}

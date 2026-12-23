@@ -2,6 +2,24 @@
 
 **[Live tracker](https://venkatallu11.github.io/orbital-watch/)** · [Orbit Atlas source](docs/atlas.html)
 
+## Telescope gallery and orbital change log
+
+Both the tracker and [Atlas](https://venkatallu11.github.io/orbital-watch/atlas.html)
+rotate credited [Webb](https://esawebb.org/images/feed/) and
+[Hubble](https://esahubble.org/images/feed/) observations every 25 seconds
+while visible. Select a title to read the archive description. Many observations
+combine exposures and assign visible colors to infrared wavelengths.
+The scheduled Pages build checks recent feeds and keeps JPEGs classified
+as observations with an archive credit. Open tabs check for new releases
+every ten minutes and prioritize unseen images. Network delays can extend
+a slide. A curated set of archive links covers missed feed updates.
+Add photos uses browser object URLs only, with no upload to the project.
+
+In the Atlas, select a spacecraft and scroll to Possible maneuvers. Filter by
+time or method, expand evidence for the recorded reason, or export the
+matching records. The JSON is derived from the existing event log. A flag
+records a detected discrepancy, not a verified thruster firing.
+
 ## Orbit Atlas and ground station study
 
 Open **Explore full catalog in 3D** from the tracker. Search by name, NORAD
@@ -34,8 +52,9 @@ Do not use for commanding, collision avoidance or operational scheduling.
 
 ```sh
 python -m pip install -e '.[dev]'
-orbital-watch-site-data --watchlist watchlist.json --state state.json --object-names names.json --categories-file categories.json --instruments-file instruments.json --achievements-file achievements.json --out docs/data.json
+orbital-watch-site-data --watchlist watchlist.json --state state.json --object-names names.json --categories-file categories.json --instruments-file instruments.json --achievements-file achievements.json --events-out docs/events.json --out docs/data.json
 python -m orbital_watch.atlas_catalog  # optional, or append a local SATCAT CSV path
+python -m orbital_watch.sky_feed  # optional latest releases
 python -m http.server 8000 --directory docs
 ```
 
