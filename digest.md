@@ -1,742 +1,762 @@
 # Orbital Watch Digest
 
 ## Maneuvers detected (TLE residual analysis)
-- **SERT 2**: residual 0.152 km/day is 3.1 sigma above this object's recent baseline (0.066 km/day avg) (0.01 km residual, 0.15 km/day over 0.00 day(s) between TLEs, 3.1 sigma)
-- **SL-3 R/B**: within this object's normal drift pattern | element change: semi-major axis -4.66 km (1.92 km residual, 4.45 km/day over 0.43 day(s) between TLEs, -0.8 sigma)
-- **SL-14 R/B**: residual 0.269 km/day is 3.0 sigma above this object's recent baseline (0.127 km/day avg) (0.20 km residual, 0.27 km/day over 0.74 day(s) between TLEs, 3.0 sigma)
-- **SL-3 R/B**: residual 0.861 km/day is 3.0 sigma above this object's recent baseline (0.262 km/day avg) (0.11 km residual, 0.86 km/day over 0.13 day(s) between TLEs, 3.0 sigma)
-- **SL-3 R/B**: residual 1.533 km/day is 4.3 sigma above this object's recent baseline (0.358 km/day avg) (0.79 km residual, 1.53 km/day over 0.52 day(s) between TLEs, 4.3 sigma)
-- **SL-14 R/B**: residual 0.169 km/day is 4.1 sigma above this object's recent baseline (0.088 km/day avg) (0.09 km residual, 0.17 km/day over 0.54 day(s) between TLEs, 4.1 sigma)
-- **SL-14 R/B**: residual 0.157 km/day is 3.1 sigma above this object's recent baseline (0.084 km/day avg) (0.01 km residual, 0.16 km/day over 0.00 day(s) between TLEs, 3.1 sigma)
-- **SL-14 R/B**: residual 0.338 km/day is 3.2 sigma above this object's recent baseline (0.116 km/day avg) (0.18 km residual, 0.34 km/day over 0.54 day(s) between TLEs, 3.2 sigma)
-- **COSMOS 1933**: residual 0.839 km/day is 3.2 sigma above this object's recent baseline (0.286 km/day avg) (0.44 km residual, 0.84 km/day over 0.53 day(s) between TLEs, 3.2 sigma)
-- **HST**: residual 0.941 km/day is 6.5 sigma above this object's recent baseline (0.231 km/day avg) (0.12 km residual, 0.94 km/day over 0.13 day(s) between TLEs, 6.5 sigma)
-- **COSMOS 2278**: residual 0.185 km/day is 5.5 sigma above this object's recent baseline (0.127 km/day avg) (0.01 km residual, 0.18 km/day over 0.00 day(s) between TLEs, 5.5 sigma)
-- **SL-16 R/B**: residual 0.269 km/day is 4.3 sigma above this object's recent baseline (0.093 km/day avg) (0.07 km residual, 0.27 km/day over 0.24 day(s) between TLEs, 4.3 sigma)
-- **ARIANE 40+ R/B**: residual 0.160 km/day is 3.3 sigma above this object's recent baseline (0.079 km/day avg) (0.01 km residual, 0.16 km/day over 0.00 day(s) between TLEs, 3.3 sigma)
-- **SL-16 R/B**: residual 0.291 km/day is 3.4 sigma above this object's recent baseline (0.151 km/day avg) (0.01 km residual, 0.29 km/day over 0.00 day(s) between TLEs, 3.4 sigma)
-- **XMM-NEWTON**: within this object's normal drift pattern | element change: semi-major axis -0.66 km, inclination -0.0141 deg (5.65 km residual, 2.84 km/day over 1.99 day(s) between TLEs, -0.6 sigma)
-- **TIMED**: residual 0.374 km/day is 4.2 sigma above this object's recent baseline (0.148 km/day avg) (0.43 km residual, 0.37 km/day over 1.14 day(s) between TLEs, 4.2 sigma)
-- **ENVISAT**: residual 0.180 km/day is 4.9 sigma above this object's recent baseline (0.064 km/day avg) (0.03 km residual, 0.18 km/day over 0.18 day(s) between TLEs, 4.9 sigma)
-- **SORCE**: residual 1.081 km/day is 7.3 sigma above this object's recent baseline (0.275 km/day avg) (0.36 km residual, 1.08 km/day over 0.33 day(s) between TLEs, 7.3 sigma)
-- **SHIYAN-1 (SY-1)**: residual 1.531 km/day is 14.3 sigma above this object's recent baseline (0.213 km/day avg) (1.69 km residual, 1.53 km/day over 1.11 day(s) between TLEs, 14.3 sigma)
-- **RESURS-DK 1**: residual 0.418 km/day is 3.8 sigma above this object's recent baseline (0.186 km/day avg) (0.50 km residual, 0.42 km/day over 1.19 day(s) between TLEs, 3.8 sigma)
-- **HINODE (SOLAR-B)**: residual 0.414 km/day is 7.5 sigma above this object's recent baseline (0.087 km/day avg) (0.08 km residual, 0.41 km/day over 0.20 day(s) between TLEs, 7.5 sigma)
-- **CZ-4B R/B**: residual 1.357 km/day is 3.6 sigma above this object's recent baseline (0.372 km/day avg) (0.98 km residual, 1.36 km/day over 0.72 day(s) between TLEs, 3.6 sigma)
-- **GEOEYE 1**: residual 0.160 km/day is 3.0 sigma above this object's recent baseline (0.072 km/day avg) (0.03 km residual, 0.16 km/day over 0.20 day(s) between TLEs, 3.0 sigma)
-- **WORLDVIEW-2 (WV-2)**: residual 0.114 km/day is 11.8 sigma above this object's recent baseline (0.051 km/day avg) (0.02 km residual, 0.11 km/day over 0.14 day(s) between TLEs, 11.8 sigma)
-- **STRAND-1**: residual 0.145 km/day is 3.5 sigma above this object's recent baseline (0.084 km/day avg) (0.01 km residual, 0.14 km/day over 0.00 day(s) between TLEs, 3.5 sigma)
-- **FUNCUBE-1 (AO-73)**: building baseline (3/4 samples) | element change: semi-major axis -0.34 km (188.82 km residual, 13.98 km/day over 13.50 day(s) between TLEs)
-- **ALOS-2**: residual 2.911 km/day is 4.7 sigma above this object's recent baseline (0.911 km/day avg) (0.59 km residual, 2.91 km/day over 0.20 day(s) between TLEs, 4.7 sigma)
-- **MMS 1**: within this object's normal drift pattern | element change: semi-major axis +51.08 km, eccentricity +0.00025 (18.59 km residual, 111.53 km/day over 0.17 day(s) between TLEs, 1.2 sigma)
-- **MMS 2**: within this object's normal drift pattern | element change: semi-major axis +42.98 km, eccentricity +0.00025 (19.80 km residual, 118.82 km/day over 0.17 day(s) between TLEs, 1.3 sigma)
-- **MMS 3**: within this object's normal drift pattern | element change: semi-major axis +51.47 km, eccentricity +0.00025 (18.74 km residual, 112.43 km/day over 0.17 day(s) between TLEs, 1.2 sigma)
-- **MMS 4**: within this object's normal drift pattern | element change: semi-major axis +51.42 km, eccentricity +0.00025 (18.67 km residual, 112.00 km/day over 0.17 day(s) between TLEs, 1.0 sigma)
-- **ASTRO-H (HITOMI)**: residual 0.878 km/day is 5.0 sigma above this object's recent baseline (0.218 km/day avg) (0.58 km residual, 0.88 km/day over 0.66 day(s) between TLEs, 5.0 sigma)
-- **ZIYUAN 3-02 (ZY 3-02)**: residual 5.886 km/day is 8.9 sigma above this object's recent baseline (0.514 km/day avg) (0.77 km residual, 5.89 km/day over 0.13 day(s) between TLEs, 8.9 sigma)
-- **INSAT-3DR**: residual 1.493 km/day is 6.7 sigma above this object's recent baseline (0.542 km/day avg) (0.21 km residual, 1.49 km/day over 0.14 day(s) between TLEs, 6.7 sigma)
-- **SKYSAT-C2**: residual 1.231 km/day is 8.4 sigma above this object's recent baseline (0.223 km/day avg) (1.27 km residual, 1.23 km/day over 1.04 day(s) between TLEs, 8.4 sigma)
-- **CYGFM02**: residual 6.292 km/day is 7.3 sigma above this object's recent baseline (1.146 km/day avg) | element change: semi-major axis -0.45 km (4.35 km residual, 6.29 km/day over 0.69 day(s) between TLEs, 7.3 sigma)
-- **LEMUR-2-PETERG**: residual 1.678 km/day is 3.3 sigma above this object's recent baseline (0.456 km/day avg) (0.33 km residual, 1.68 km/day over 0.19 day(s) between TLEs, 3.3 sigma)
-- **LEMUR-2-ZACHARY**: within this object's normal drift pattern | element change: semi-major axis -0.76 km (9.75 km residual, 8.53 km/day over 1.14 day(s) between TLEs, 0.0 sigma)
-- **SKYSAT-C11**: residual 5.466 km/day is 12.1 sigma above this object's recent baseline (0.782 km/day avg) | element change: semi-major axis -0.37 km (9.75 km residual, 5.47 km/day over 1.78 day(s) between TLEs, 12.1 sigma)
-- **SKYSAT-C6**: residual 1.452 km/day is 4.6 sigma above this object's recent baseline (0.392 km/day avg) (2.18 km residual, 1.45 km/day over 1.50 day(s) between TLEs, 4.6 sigma)
-- **ZHANGHENG 1-01 (CSES-1)**: residual 2.064 km/day is 9.7 sigma above this object's recent baseline (0.286 km/day avg) (0.41 km residual, 2.06 km/day over 0.20 day(s) between TLEs, 9.7 sigma)
-- **ICESAT-2**: residual 1.435 km/day is 4.6 sigma above this object's recent baseline (0.340 km/day avg) (0.19 km residual, 1.44 km/day over 0.13 day(s) between TLEs, 4.6 sigma)
-- **SALSAT**: residual 0.738 km/day is 3.8 sigma above this object's recent baseline (0.256 km/day avg) (1.16 km residual, 0.74 km/day over 1.57 day(s) between TLEs, 3.8 sigma)
-- **CSS (TIANHE)**: residual 1.011 km/day is 4.6 sigma above this object's recent baseline (0.439 km/day avg) (0.45 km residual, 1.01 km/day over 0.45 day(s) between TLEs, 4.6 sigma)
-- **GOES 18**: within this object's normal drift pattern | element change: inclination -0.0118 deg (5.55 km residual, 9.29 km/day over 0.60 day(s) between TLEs, 2.4 sigma)
-- **CZ-2C R/B**: residual 5.619 km/day is 5.1 sigma above this object's recent baseline (1.099 km/day avg) (3.90 km residual, 5.62 km/day over 0.69 day(s) between TLEs, 5.1 sigma)
-- **LEMUR-2-DEVERILL-M-T**: residual 2.551 km/day is 4.6 sigma above this object's recent baseline (0.660 km/day avg) (2.47 km residual, 2.55 km/day over 0.97 day(s) between TLEs, 4.6 sigma)
-- **GAOFEN-12 04**: residual 0.536 km/day is 22.4 sigma above this object's recent baseline (0.087 km/day avg) (0.07 km residual, 0.54 km/day over 0.14 day(s) between TLEs, 22.4 sigma)
-- **FLOCK 4Q-4**: residual 3.194 km/day is 5.8 sigma above this object's recent baseline (0.639 km/day avg) (3.08 km residual, 3.19 km/day over 0.96 day(s) between TLEs, 5.8 sigma)
-- **LEMUR-2-JOHNNYTRUONG**: residual 7.915 km/day is 8.5 sigma above this object's recent baseline (1.035 km/day avg) | element change: semi-major axis -0.67 km (13.52 km residual, 7.92 km/day over 1.71 day(s) between TLEs, 8.5 sigma)
-- **LEGION 1**: residual 1.276 km/day is 4.1 sigma above this object's recent baseline (0.279 km/day avg) (0.25 km residual, 1.28 km/day over 0.20 day(s) between TLEs, 4.1 sigma)
-- **LEGION 4**: residual 0.972 km/day is 3.3 sigma above this object's recent baseline (0.409 km/day avg) (0.45 km residual, 0.97 km/day over 0.46 day(s) between TLEs, 3.3 sigma)
-- **FLOCK 4BE-7**: residual 2.518 km/day is 3.6 sigma above this object's recent baseline (0.674 km/day avg) (1.95 km residual, 2.52 km/day over 0.78 day(s) between TLEs, 3.6 sigma)
-- **FLOCK 4BE-36**: residual 5.714 km/day is 7.0 sigma above this object's recent baseline (0.869 km/day avg) (5.87 km residual, 5.71 km/day over 1.03 day(s) between TLEs, 7.0 sigma)
-- **FLOCK 4BE-23**: residual 1.115 km/day is 5.4 sigma above this object's recent baseline (0.254 km/day avg) (2.82 km residual, 1.12 km/day over 2.53 day(s) between TLEs, 5.4 sigma)
-- **FLOCK 4BE-22**: residual 4.406 km/day is 3.9 sigma above this object's recent baseline (0.949 km/day avg) | element change: semi-major axis -0.45 km (7.97 km residual, 4.41 km/day over 1.81 day(s) between TLEs, 3.9 sigma)
-- **FLOCK 4BE-34**: residual 2.197 km/day is 4.0 sigma above this object's recent baseline (0.863 km/day avg) (1.70 km residual, 2.20 km/day over 0.77 day(s) between TLEs, 4.0 sigma)
-- **TANAGER-1**: within this object's normal drift pattern | element change: inclination -0.0055 deg (25.70 km residual, 15.25 km/day over 1.69 day(s) between TLEs, -0.4 sigma)
-- **SPACEMOBILE-001**: within this object's normal drift pattern | element change: inclination -0.0052 deg (0.12 km residual, 0.25 km/day over 0.46 day(s) between TLEs, -1.1 sigma)
-- **FLOCK 4G-7**: residual 1.486 km/day is 3.2 sigma above this object's recent baseline (0.454 km/day avg) (1.46 km residual, 1.49 km/day over 0.98 day(s) between TLEs, 3.2 sigma)
-- **FLOCK 4G-12**: residual 1.283 km/day is 9.5 sigma above this object's recent baseline (0.307 km/day avg) (0.84 km residual, 1.28 km/day over 0.65 day(s) between TLEs, 9.5 sigma)
-- **FLOCK 4G-28**: residual 0.695 km/day is 3.1 sigma above this object's recent baseline (0.262 km/day avg) (0.23 km residual, 0.70 km/day over 0.33 day(s) between TLEs, 3.1 sigma)
-- **FLOCK 4G-24**: residual 1.592 km/day is 11.9 sigma above this object's recent baseline (0.257 km/day avg) (2.70 km residual, 1.59 km/day over 1.70 day(s) between TLEs, 11.9 sigma)
-- **FLOCK 4G-29**: residual 9.902 km/day is 11.8 sigma above this object's recent baseline (0.791 km/day avg) | element change: semi-major axis -0.37 km (16.71 km residual, 9.90 km/day over 1.69 day(s) between TLEs, 11.8 sigma)
-- **FLOCK 4G-23**: residual 4.306 km/day is 4.0 sigma above this object's recent baseline (1.098 km/day avg) (3.06 km residual, 4.31 km/day over 0.71 day(s) between TLEs, 4.0 sigma)
-- **FLOCK 4G-31**: residual 1.182 km/day is 5.4 sigma above this object's recent baseline (0.281 km/day avg) (1.93 km residual, 1.18 km/day over 1.63 day(s) between TLEs, 5.4 sigma)
-- **FLOCK 4G-4**: residual 1.850 km/day is 10.4 sigma above this object's recent baseline (0.189 km/day avg) (4.09 km residual, 1.85 km/day over 2.21 day(s) between TLEs, 10.4 sigma)
-- **FLOCK 4G-6**: residual 1.418 km/day is 6.4 sigma above this object's recent baseline (0.251 km/day avg) (2.41 km residual, 1.42 km/day over 1.70 day(s) between TLEs, 6.4 sigma)
-- **FLOCK 4G-1**: residual 1.795 km/day is 4.4 sigma above this object's recent baseline (0.386 km/day avg) (0.12 km residual, 1.79 km/day over 0.07 day(s) between TLEs, 4.4 sigma)
-- **LEMUR-2-MYNAMEISJEFF**: residual 1.452 km/day is 4.2 sigma above this object's recent baseline (0.341 km/day avg) (0.58 km residual, 1.45 km/day over 0.40 day(s) between TLEs, 4.2 sigma)
-- **LEMUR-2-DELOITTE-1**: residual 1.521 km/day is 3.6 sigma above this object's recent baseline (0.509 km/day avg) (2.54 km residual, 1.52 km/day over 1.67 day(s) between TLEs, 3.6 sigma)
-- **LEMUR-2-KRISH**: residual 0.910 km/day is 3.0 sigma above this object's recent baseline (0.335 km/day avg) (0.73 km residual, 0.91 km/day over 0.80 day(s) between TLEs, 3.0 sigma)
-- **LEMUR-2-KARENDARRELL**: residual 0.846 km/day is 3.8 sigma above this object's recent baseline (0.299 km/day avg) (0.17 km residual, 0.85 km/day over 0.20 day(s) between TLEs, 3.8 sigma)
-- **CO3D 4**: residual 6.436 km/day is 13.8 sigma above this object's recent baseline (0.542 km/day avg) (4.24 km residual, 6.44 km/day over 0.66 day(s) between TLEs, 13.8 sigma)
-- **LEMUR-2-LUCILLE-ROSE**: residual 0.617 km/day is 3.7 sigma above this object's recent baseline (0.244 km/day avg) (0.33 km residual, 0.62 km/day over 0.53 day(s) between TLEs, 3.7 sigma)
-- **PELICAN-5**: within this object's normal drift pattern | element change: inclination -0.0069 deg (2.48 km residual, 2.12 km/day over 1.17 day(s) between TLEs, 0.1 sigma)
-- **FLOCK 4H-7**: residual 0.977 km/day is 6.4 sigma above this object's recent baseline (0.209 km/day avg) (1.67 km residual, 0.98 km/day over 1.71 day(s) between TLEs, 6.4 sigma)
-- **FLOCK 4H-10**: residual 0.859 km/day is 4.2 sigma above this object's recent baseline (0.204 km/day avg) (1.47 km residual, 0.86 km/day over 1.71 day(s) between TLEs, 4.2 sigma)
-- **FLOCK 4H-22**: residual 1.316 km/day is 3.1 sigma above this object's recent baseline (0.386 km/day avg) (0.95 km residual, 1.32 km/day over 0.72 day(s) between TLEs, 3.1 sigma)
-- **FLOCK 4H-25**: residual 1.352 km/day is 6.4 sigma above this object's recent baseline (0.282 km/day avg) (0.71 km residual, 1.35 km/day over 0.53 day(s) between TLEs, 6.4 sigma)
-- **LEMUR-2-TEODOR**: residual 2.013 km/day is 3.1 sigma above this object's recent baseline (0.521 km/day avg) (1.46 km residual, 2.01 km/day over 0.72 day(s) between TLEs, 3.1 sigma)
-- **DUPLEX**: within this object's normal drift pattern | element change: semi-major axis -0.58 km (4.46 km residual, 4.42 km/day over 1.01 day(s) between TLEs, 0.8 sigma)
-- **KNACKSAT-2**: within this object's normal drift pattern | element change: semi-major axis -0.98 km (6.02 km residual, 6.40 km/day over 0.94 day(s) between TLEs, 1.8 sigma)
-- **STARLINK-1008**: residual 74.669 km/day is 3.4 sigma above this object's recent baseline (24.989 km/day avg) (75.85 km residual, 74.67 km/day over 1.02 day(s) between TLEs, 3.4 sigma)
-- **STARLINK-1012**: residual 3.077 km/day is 3.2 sigma above this object's recent baseline (0.871 km/day avg) (2.54 km residual, 3.08 km/day over 0.83 day(s) between TLEs, 3.2 sigma)
+- **SL-3 R/B**: within this object's normal drift pattern | element change: semi-major axis -1.45 km (1.37 km residual, 11.16 km/day over 0.12 day(s) between TLEs, -0.2 sigma)
+- **SL-3 R/B**: residual 2.727 km/day is 4.8 sigma above this object's recent baseline (0.544 km/day avg) (0.36 km residual, 2.73 km/day over 0.13 day(s) between TLEs, 4.8 sigma)
+- **SL-3 R/B**: residual 4.900 km/day is 12.4 sigma above this object's recent baseline (0.377 km/day avg) (0.32 km residual, 4.90 km/day over 0.07 day(s) between TLEs, 12.4 sigma)
+- **SL-3 R/B**: residual 3.424 km/day is 3.6 sigma above this object's recent baseline (0.643 km/day avg) (0.45 km residual, 3.42 km/day over 0.13 day(s) between TLEs, 3.6 sigma)
+- **UOSAT 2 (UO-11)**: residual 1.667 km/day is 9.3 sigma above this object's recent baseline (0.275 km/day avg) (0.11 km residual, 1.67 km/day over 0.07 day(s) between TLEs, 9.3 sigma)
+- **SL-8 R/B**: residual 0.556 km/day is 19.9 sigma above this object's recent baseline (0.099 km/day avg) (0.04 km residual, 0.56 km/day over 0.07 day(s) between TLEs, 19.9 sigma)
+- **COSMOS 1743**: within this object's normal drift pattern | element change: semi-major axis -1.03 km (1.67 km residual, 2.42 km/day over 0.69 day(s) between TLEs, -0.2 sigma)
+- **AJISAI (EGS)**: residual 0.145 km/day is 3.7 sigma above this object's recent baseline (0.053 km/day avg) (0.01 km residual, 0.15 km/day over 0.09 day(s) between TLEs, 3.7 sigma)
+- **SL-14 R/B**: residual 0.511 km/day is 48.5 sigma above this object's recent baseline (0.070 km/day avg) (0.03 km residual, 0.51 km/day over 0.07 day(s) between TLEs, 48.5 sigma)
+- **LUSAT (LO-19)**: residual 0.149 km/day is 3.0 sigma above this object's recent baseline (0.067 km/day avg) (0.01 km residual, 0.15 km/day over 0.00 day(s) between TLEs, 3.0 sigma)
+- **SL-6 R/B(2)**: residual 1.315 km/day is 4.1 sigma above this object's recent baseline (0.365 km/day avg) (0.35 km residual, 1.32 km/day over 0.27 day(s) between TLEs, 4.1 sigma)
+- **ARIANE 40 R/B**: residual 0.155 km/day is 3.3 sigma above this object's recent baseline (0.081 km/day avg) (0.01 km residual, 0.16 km/day over 0.00 day(s) between TLEs, 3.3 sigma)
+- **USA 81**: residual 0.178 km/day is 3.3 sigma above this object's recent baseline (0.106 km/day avg) (0.01 km residual, 0.18 km/day over 0.00 day(s) between TLEs, 3.3 sigma)
+- **COSMOS 2228**: residual 1.510 km/day is 7.6 sigma above this object's recent baseline (0.276 km/day avg) (0.20 km residual, 1.51 km/day over 0.13 day(s) between TLEs, 7.6 sigma)
+- **CZ-4B R/B**: residual 0.172 km/day is 3.5 sigma above this object's recent baseline (0.083 km/day avg) (0.01 km residual, 0.17 km/day over 0.00 day(s) between TLEs, 3.5 sigma)
+- **OKEAN-O**: residual 0.221 km/day is 3.1 sigma above this object's recent baseline (0.097 km/day avg) (0.09 km residual, 0.22 km/day over 0.41 day(s) between TLEs, 3.1 sigma)
+- **TITAN 4B R/B**: residual 4.208 km/day is 6.9 sigma above this object's recent baseline (0.504 km/day avg) (0.28 km residual, 4.21 km/day over 0.07 day(s) between TLEs, 6.9 sigma)
+- **MAROC-TUBSAT**: residual 0.176 km/day is 3.6 sigma above this object's recent baseline (0.087 km/day avg) (0.01 km residual, 0.18 km/day over 0.00 day(s) between TLEs, 3.6 sigma)
+- **AQUA**: residual 1.193 km/day is 13.4 sigma above this object's recent baseline (0.100 km/day avg) (0.07 km residual, 1.19 km/day over 0.06 day(s) between TLEs, 13.4 sigma)
+- **CZ-4B R/B**: residual 0.154 km/day is 4.7 sigma above this object's recent baseline (0.069 km/day avg) (0.01 km residual, 0.15 km/day over 0.00 day(s) between TLEs, 4.7 sigma)
+- **MIDORI II (ADEOS-II)**: residual 0.358 km/day is 9.4 sigma above this object's recent baseline (0.075 km/day avg) (0.01 km residual, 0.36 km/day over 0.00 day(s) between TLEs, 9.4 sigma)
+- **AURA**: residual 1.302 km/day is 7.9 sigma above this object's recent baseline (0.168 km/day avg) (0.09 km residual, 1.30 km/day over 0.07 day(s) between TLEs, 7.9 sigma)
+- **CZ-4B R/B**: residual 1.314 km/day is 4.0 sigma above this object's recent baseline (0.304 km/day avg) (0.34 km residual, 1.31 km/day over 0.26 day(s) between TLEs, 4.0 sigma)
+- **SINAH 1**: residual 0.487 km/day is 7.2 sigma above this object's recent baseline (0.097 km/day avg) (0.03 km residual, 0.49 km/day over 0.07 day(s) between TLEs, 7.2 sigma)
+- **RESURS-DK 1**: residual 0.843 km/day is 7.8 sigma above this object's recent baseline (0.194 km/day avg) (0.22 km residual, 0.84 km/day over 0.26 day(s) between TLEs, 7.8 sigma)
+- **COSMO-SKYMED 2**: residual 0.344 km/day is 14.9 sigma above this object's recent baseline (0.086 km/day avg) (0.05 km residual, 0.34 km/day over 0.14 day(s) between TLEs, 14.9 sigma)
+- **FGRST (GLAST)**: residual 4.622 km/day is 43.5 sigma above this object's recent baseline (0.324 km/day avg) (0.30 km residual, 4.62 km/day over 0.07 day(s) between TLEs, 43.5 sigma)
+- **COSMO-SKYMED 3**: residual 2.401 km/day is 4.1 sigma above this object's recent baseline (0.984 km/day avg) (0.16 km residual, 2.40 km/day over 0.07 day(s) between TLEs, 4.1 sigma)
+- **KKS-1 (KISEKI)**: residual 2.351 km/day is 8.1 sigma above this object's recent baseline (0.187 km/day avg) (0.16 km residual, 2.35 km/day over 0.07 day(s) between TLEs, 8.1 sigma)
+- **DMSP 5D-3 F18 (USA 210)**: residual 0.234 km/day is 18.7 sigma above this object's recent baseline (0.052 km/day avg) (0.08 km residual, 0.23 km/day over 0.35 day(s) between TLEs, 18.7 sigma)
+- **CRYOSAT 2**: residual 0.403 km/day is 13.6 sigma above this object's recent baseline (0.117 km/day avg) (0.03 km residual, 0.40 km/day over 0.07 day(s) between TLEs, 13.6 sigma)
+- **CZ-2C R/B**: residual 0.995 km/day is 11.2 sigma above this object's recent baseline (0.121 km/day avg) (0.15 km residual, 1.00 km/day over 0.15 day(s) between TLEs, 11.2 sigma)
+- **ARIRANG-3 (KOMPSAT-3)**: residual 0.301 km/day is 6.9 sigma above this object's recent baseline (0.077 km/day avg) (0.04 km residual, 0.30 km/day over 0.14 day(s) between TLEs, 6.9 sigma)
+- **H-2A R/B**: residual 1.310 km/day is 10.3 sigma above this object's recent baseline (0.259 km/day avg) (0.35 km residual, 1.31 km/day over 0.27 day(s) between TLEs, 10.3 sigma)
+- **LANDSAT 8**: residual 0.467 km/day is 7.0 sigma above this object's recent baseline (0.094 km/day avg) (0.06 km residual, 0.47 km/day over 0.14 day(s) between TLEs, 7.0 sigma)
+- **INSAT-3D**: residual 1.765 km/day is 4.1 sigma above this object's recent baseline (0.505 km/day avg) (0.24 km residual, 1.76 km/day over 0.13 day(s) between TLEs, 4.1 sigma)
+- **SHIJIAN-16 (SJ-16)**: residual 3.682 km/day is 3.7 sigma above this object's recent baseline (1.185 km/day avg) (1.23 km residual, 3.68 km/day over 0.34 day(s) between TLEs, 3.7 sigma)
+- **SKYSAT-A**: residual 1.140 km/day is 6.7 sigma above this object's recent baseline (0.253 km/day avg) (0.75 km residual, 1.14 km/day over 0.66 day(s) between TLEs, 6.7 sigma)
+- **SWARM B**: residual 4.523 km/day is 3.0 sigma above this object's recent baseline (0.724 km/day avg) (0.30 km residual, 4.52 km/day over 0.07 day(s) between TLEs, 3.0 sigma)
+- **SENTINEL-1A**: residual 2.071 km/day is 3.4 sigma above this object's recent baseline (0.628 km/day avg) (0.14 km residual, 2.07 km/day over 0.07 day(s) between TLEs, 3.4 sigma)
+- **SKYSAT-B**: residual 0.341 km/day is 5.5 sigma above this object's recent baseline (0.125 km/day avg) (0.16 km residual, 0.34 km/day over 0.47 day(s) between TLEs, 5.5 sigma)
+- **WORLDVIEW-3 (WV-3)**: residual 0.452 km/day is 5.2 sigma above this object's recent baseline (0.111 km/day avg) (0.15 km residual, 0.45 km/day over 0.34 day(s) between TLEs, 5.2 sigma)
+- **ASNARO**: residual 114.691 km/day is 155.3 sigma above this object's recent baseline (1.332 km/day avg) | element change: semi-major axis +0.78 km (166.17 km residual, 114.69 km/day over 1.45 day(s) between TLEs, 155.3 sigma)
+- **SMAP**: residual 0.325 km/day is 7.0 sigma above this object's recent baseline (0.081 km/day avg) (0.04 km residual, 0.33 km/day over 0.14 day(s) between TLEs, 7.0 sigma)
+- **MMS 1**: within this object's normal drift pattern | element change: semi-major axis +132.84 km, inclination +0.0172 deg, eccentricity +0.00040 (14.31 km residual, 42.93 km/day over 0.33 day(s) between TLEs, -0.0 sigma)
+- **MMS 2**: within this object's normal drift pattern | element change: semi-major axis +140.77 km, inclination +0.0171 deg, eccentricity +0.00040 (13.72 km residual, 41.16 km/day over 0.33 day(s) between TLEs, -0.0 sigma)
+- **MMS 3**: within this object's normal drift pattern | element change: semi-major axis +132.87 km, inclination +0.0170 deg, eccentricity +0.00039 (12.88 km residual, 38.65 km/day over 0.33 day(s) between TLEs, -0.1 sigma)
+- **MMS 4**: within this object's normal drift pattern | element change: semi-major axis +132.87 km, inclination +0.0169 deg, eccentricity +0.00039 (12.99 km residual, 38.97 km/day over 0.33 day(s) between TLEs, -0.1 sigma)
+- **KOMPSAT-3A**: residual 4.376 km/day is 10.9 sigma above this object's recent baseline (0.560 km/day avg) (0.28 km residual, 4.38 km/day over 0.06 day(s) between TLEs, 10.9 sigma)
+- **GAOFEN-9 01**: residual 0.734 km/day is 3.3 sigma above this object's recent baseline (0.188 km/day avg) (0.10 km residual, 0.73 km/day over 0.13 day(s) between TLEs, 3.3 sigma)
+- **YAOGAN-28**: residual 1.059 km/day is 3.4 sigma above this object's recent baseline (0.334 km/day avg) (0.14 km residual, 1.06 km/day over 0.13 day(s) between TLEs, 3.4 sigma)
+- **LAPAN-A3**: residual 4.163 km/day is 9.4 sigma above this object's recent baseline (0.483 km/day avg) (0.27 km residual, 4.16 km/day over 0.07 day(s) between TLEs, 9.4 sigma)
+- **SKYSAT-C3**: residual 5.704 km/day is 23.7 sigma above this object's recent baseline (0.331 km/day avg) (11.34 km residual, 5.70 km/day over 1.99 day(s) between TLEs, 23.7 sigma)
+- **SCATSAT 1**: residual 0.489 km/day is 8.6 sigma above this object's recent baseline (0.102 km/day avg) (0.36 km residual, 0.49 km/day over 0.74 day(s) between TLEs, 8.6 sigma)
+- **GOKTURK 1A**: residual 2.087 km/day is 3.6 sigma above this object's recent baseline (0.587 km/day avg) (0.29 km residual, 2.09 km/day over 0.14 day(s) between TLEs, 3.6 sigma)
+- **CYGFM04**: residual 4.590 km/day is 5.4 sigma above this object's recent baseline (0.935 km/day avg) (0.29 km residual, 4.59 km/day over 0.06 day(s) between TLEs, 5.4 sigma)
+- **CYGFM08**: residual 2.257 km/day is 3.1 sigma above this object's recent baseline (0.804 km/day avg) (0.14 km residual, 2.26 km/day over 0.06 day(s) between TLEs, 3.1 sigma)
+- **SKYSAT-C8**: residual 1.216 km/day is 3.1 sigma above this object's recent baseline (0.386 km/day avg) (1.82 km residual, 1.22 km/day over 1.49 day(s) between TLEs, 3.1 sigma)
+- **SKYSAT-C7**: residual 1.594 km/day is 4.6 sigma above this object's recent baseline (0.449 km/day avg) (0.41 km residual, 1.59 km/day over 0.26 day(s) between TLEs, 4.6 sigma)
+- **GOES 17**: residual 1.456 km/day is 9.1 sigma above this object's recent baseline (0.525 km/day avg) (0.12 km residual, 1.46 km/day over 0.08 day(s) between TLEs, 9.1 sigma)
+- **GAOFEN-1 03**: residual 0.595 km/day is 4.1 sigma above this object's recent baseline (0.145 km/day avg) (0.08 km residual, 0.60 km/day over 0.14 day(s) between TLEs, 4.1 sigma)
+- **GAOFEN-5 01**: residual 0.354 km/day is 6.3 sigma above this object's recent baseline (0.100 km/day avg) (0.01 km residual, 0.35 km/day over 0.00 day(s) between TLEs, 6.3 sigma)
+- **METOP-C**: residual 0.240 km/day is 6.3 sigma above this object's recent baseline (0.061 km/day avg) (0.02 km residual, 0.24 km/day over 0.07 day(s) between TLEs, 6.3 sigma)
+- **HYSIS**: residual 23.134 km/day is 34.8 sigma above this object's recent baseline (0.971 km/day avg) (20.35 km residual, 23.13 km/day over 0.88 day(s) between TLEs, 34.8 sigma)
+- **GAOFEN-12 01**: residual 0.472 km/day is 7.8 sigma above this object's recent baseline (0.092 km/day avg) (0.03 km residual, 0.47 km/day over 0.07 day(s) between TLEs, 7.8 sigma)
+- **SALSAT**: residual 0.998 km/day is 3.6 sigma above this object's recent baseline (0.307 km/day avg) (0.33 km residual, 1.00 km/day over 0.33 day(s) between TLEs, 3.6 sigma)
+- **SWOT**: residual 0.330 km/day is 4.5 sigma above this object's recent baseline (0.103 km/day avg) (0.05 km residual, 0.33 km/day over 0.14 day(s) between TLEs, 4.5 sigma)
+- **METEOR-M2 3**: residual 0.401 km/day is 16.3 sigma above this object's recent baseline (0.060 km/day avg) (0.03 km residual, 0.40 km/day over 0.07 day(s) between TLEs, 16.3 sigma)
+- **FLOCK 4Q-16**: residual 2.480 km/day is 6.4 sigma above this object's recent baseline (0.388 km/day avg) (2.39 km residual, 2.48 km/day over 0.96 day(s) between TLEs, 6.4 sigma)
+- **LEMUR-2-MJR092620**: residual 2.076 km/day is 4.6 sigma above this object's recent baseline (0.587 km/day avg) (2.01 km residual, 2.08 km/day over 0.97 day(s) between TLEs, 4.6 sigma)
+- **LEMUR-2-JOHNNYTRUONG**: within this object's normal drift pattern | element change: semi-major axis -0.40 km (6.13 km residual, 8.07 km/day over 0.76 day(s) between TLEs, 2.9 sigma)
+- **ALOS-4 (DAICHI-4)**: residual 2.721 km/day is 20.2 sigma above this object's recent baseline (0.155 km/day avg) (0.18 km residual, 2.72 km/day over 0.07 day(s) between TLEs, 20.2 sigma)
+- **LEGION 3**: residual 3.000 km/day is 13.4 sigma above this object's recent baseline (0.466 km/day avg) (0.40 km residual, 3.00 km/day over 0.13 day(s) between TLEs, 13.4 sigma)
+- **FLOCK 4BE-23**: residual 1.446 km/day is 3.7 sigma above this object's recent baseline (0.326 km/day avg) (1.03 km residual, 1.45 km/day over 0.71 day(s) between TLEs, 3.7 sigma)
+- **FLOCK 4BE-6**: residual 1.592 km/day is 12.4 sigma above this object's recent baseline (0.374 km/day avg) (0.82 km residual, 1.59 km/day over 0.52 day(s) between TLEs, 12.4 sigma)
+- **FLOCK 4BE-1**: residual 3.811 km/day is 3.9 sigma above this object's recent baseline (0.838 km/day avg) (3.19 km residual, 3.81 km/day over 0.84 day(s) between TLEs, 3.9 sigma)
+- **FLOCK 4BE-28**: residual 2.209 km/day is 3.8 sigma above this object's recent baseline (0.615 km/day avg) (2.27 km residual, 2.21 km/day over 1.03 day(s) between TLEs, 3.8 sigma)
+- **LEMUR-2-AHMED-ASRAR**: residual 1.585 km/day is 4.3 sigma above this object's recent baseline (0.348 km/day avg) (1.15 km residual, 1.58 km/day over 0.73 day(s) between TLEs, 4.3 sigma)
+- **LEMUR-2-SIERRINI**: residual 1.552 km/day is 3.9 sigma above this object's recent baseline (0.420 km/day avg) (0.10 km residual, 1.55 km/day over 0.07 day(s) between TLEs, 3.9 sigma)
+- **SENTINEL-2C**: residual 0.179 km/day is 4.6 sigma above this object's recent baseline (0.067 km/day avg) (0.01 km residual, 0.18 km/day over 0.00 day(s) between TLEs, 4.6 sigma)
+- **FLOCK 4G-9**: residual 0.791 km/day is 3.3 sigma above this object's recent baseline (0.299 km/day avg) (0.52 km residual, 0.79 km/day over 0.65 day(s) between TLEs, 3.3 sigma)
+- **FLOCK 4G-12**: residual 2.322 km/day is 6.2 sigma above this object's recent baseline (0.393 km/day avg) (0.15 km residual, 2.32 km/day over 0.07 day(s) between TLEs, 6.2 sigma)
+- **PELICAN-2**: residual 11.092 km/day is 3.8 sigma above this object's recent baseline (3.173 km/day avg) (0.72 km residual, 11.09 km/day over 0.07 day(s) between TLEs, 3.8 sigma)
+- **FLOCK 4G-28**: residual 1.452 km/day is 6.1 sigma above this object's recent baseline (0.309 km/day avg) (1.04 km residual, 1.45 km/day over 0.72 day(s) between TLEs, 6.1 sigma)
+- **FLOCK 4G-25**: residual 1.428 km/day is 3.2 sigma above this object's recent baseline (0.382 km/day avg) (1.40 km residual, 1.43 km/day over 0.98 day(s) between TLEs, 3.2 sigma)
+- **FLOCK 4G-23**: residual 10.433 km/day is 7.2 sigma above this object's recent baseline (1.430 km/day avg) | element change: semi-major axis -0.43 km (10.77 km residual, 10.43 km/day over 1.03 day(s) between TLEs, 7.2 sigma)
+- **LEMUR-2-ALISIA**: residual 1.001 km/day is 3.1 sigma above this object's recent baseline (0.342 km/day avg) (0.13 km residual, 1.00 km/day over 0.13 day(s) between TLEs, 3.1 sigma)
+- **LEMUR-2-ROUNDTRIPPER**: residual 2.329 km/day is 3.7 sigma above this object's recent baseline (0.562 km/day avg) (1.70 km residual, 2.33 km/day over 0.73 day(s) between TLEs, 3.7 sigma)
+- **LEMUR-2-MYNAMEISJEFF**: residual 2.465 km/day is 4.8 sigma above this object's recent baseline (0.428 km/day avg) (0.65 km residual, 2.47 km/day over 0.27 day(s) between TLEs, 4.8 sigma)
+- **LEMUR-2-LIA-MARTIN**: residual 6.728 km/day is 26.8 sigma above this object's recent baseline (0.477 km/day avg) (0.45 km residual, 6.73 km/day over 0.07 day(s) between TLEs, 26.8 sigma)
+- **LEMUR-2-EMERSONROSE**: residual 6.093 km/day is 37.6 sigma above this object's recent baseline (0.202 km/day avg) (0.41 km residual, 6.09 km/day over 0.07 day(s) between TLEs, 37.6 sigma)
+- **LEMUR-2-THERMORAPTOR**: residual 5.879 km/day is 9.8 sigma above this object's recent baseline (0.444 km/day avg) (0.39 km residual, 5.88 km/day over 0.07 day(s) between TLEs, 9.8 sigma)
+- **LEMUR-2-SEJONG-2**: residual 2.595 km/day is 3.2 sigma above this object's recent baseline (0.778 km/day avg) (0.35 km residual, 2.60 km/day over 0.13 day(s) between TLEs, 3.2 sigma)
+- **MTG-S1**: residual 4.172 km/day is 4.4 sigma above this object's recent baseline (1.672 km/day avg) (0.30 km residual, 4.17 km/day over 0.07 day(s) between TLEs, 4.4 sigma)
+- **SZ-21 MODULE**: within this object's normal drift pattern | element change: semi-major axis -1.92 km (7.34 km residual, 11.89 km/day over 0.62 day(s) between TLEs, 0.1 sigma)
+- **FLOCK 4H-13**: residual 3.994 km/day is 3.8 sigma above this object's recent baseline (0.542 km/day avg) (0.26 km residual, 3.99 km/day over 0.07 day(s) between TLEs, 3.8 sigma)
+- **FLOCK 4H-31**: residual 1.485 km/day is 5.9 sigma above this object's recent baseline (0.328 km/day avg) (0.98 km residual, 1.49 km/day over 0.66 day(s) between TLEs, 5.9 sigma)
+- **FLOCK 4H-32**: residual 1.419 km/day is 5.5 sigma above this object's recent baseline (0.311 km/day avg) (1.03 km residual, 1.42 km/day over 0.72 day(s) between TLEs, 5.5 sigma)
+- **FLOCK 4H-34**: residual 1.416 km/day is 3.1 sigma above this object's recent baseline (0.475 km/day avg) (1.02 km residual, 1.42 km/day over 0.72 day(s) between TLEs, 3.1 sigma)
+- **FLOCK 4H-35**: residual 2.199 km/day is 12.4 sigma above this object's recent baseline (0.249 km/day avg) (1.59 km residual, 2.20 km/day over 0.72 day(s) between TLEs, 12.4 sigma)
+- **LEMUR-2-WOBLER**: residual 0.786 km/day is 5.1 sigma above this object's recent baseline (0.234 km/day avg) (0.63 km residual, 0.79 km/day over 0.81 day(s) between TLEs, 5.1 sigma)
+- **LEMUR-2-GRAM-E-SUE**: residual 0.619 km/day is 4.2 sigma above this object's recent baseline (0.257 km/day avg) (0.50 km residual, 0.62 km/day over 0.81 day(s) between TLEs, 4.2 sigma)
+- **KNACKSAT-2**: residual 14.509 km/day is 4.9 sigma above this object's recent baseline (3.142 km/day avg) | element change: semi-major axis -1.45 km (14.55 km residual, 14.51 km/day over 1.00 day(s) between TLEs, 4.9 sigma)
+- **CAS500-2**: residual 1.041 km/day is 3.3 sigma above this object's recent baseline (0.342 km/day avg) (0.75 km residual, 1.04 km/day over 0.72 day(s) between TLEs, 3.3 sigma)
+- **PELICAN-9**: within this object's normal drift pattern | element change: inclination -0.0072 deg (3.36 km residual, 7.40 km/day over 0.45 day(s) between TLEs, -0.2 sigma)
 
 ## Data freshness (how old is the TLE behind each number)
-- **ATLAS CENTAUR 2**: TLE is 1.2 day(s) old
-- **THOR AGENA D R/B**: TLE is 1.0 day(s) old
+- **ATLAS CENTAUR 2**: TLE is 0.4 day(s) old
+- **THOR AGENA D R/B**: TLE is 0.3 day(s) old
+- **SL-3 R/B**: TLE is 0.7 day(s) old
+- **SL-8 R/B**: TLE is 1.2 day(s) old
+- **SL-8 R/B**: TLE is 0.5 day(s) old
+- **OAO 2**: TLE is 0.5 day(s) old
+- **ISIS 1**: TLE is 0.6 day(s) old
+- **SERT 2**: TLE is 1.1 day(s) old
 - **SL-3 R/B**: TLE is 0.4 day(s) old
-- **SL-8 R/B**: TLE is 0.9 day(s) old
-- **SL-8 R/B**: TLE is 0.8 day(s) old
-- **OAO 2**: TLE is 0.8 day(s) old
-- **ISIS 1**: TLE is 0.3 day(s) old
-- **SERT 2**: TLE is 0.8 day(s) old
-- **SL-3 R/B**: TLE is 0.2 day(s) old
-- **ASTEX 1**: TLE is 0.3 day(s) old
-- **SL-8 R/B**: TLE is 1.4 day(s) old
-- **OAO 3 (COPERNICUS)**: TLE is 0.8 day(s) old
-- **ATLAS CENTAUR R/B**: TLE is 0.9 day(s) old
-- **OSCAR 7 (AO-7)**: TLE is 0.4 day(s) old
-- **SL-8 R/B**: TLE is 1.4 day(s) old
-- **SL-3 R/B**: TLE is 0.2 day(s) old
-- **SEASAT 1**: TLE is 0.4 day(s) old
-- **SL-14 R/B**: TLE is 0.9 day(s) old
-- **SL-8 R/B**: TLE is 0.8 day(s) old
-- **SL-14 R/B**: TLE is 0.3 day(s) old
-- **SL-8 R/B**: TLE is 0.3 day(s) old
-- **SL-3 R/B**: TLE is 0.2 day(s) old
-- **SL-3 R/B**: TLE is 0.2 day(s) old
-- **SL-3 R/B**: TLE is 0.2 day(s) old
+- **ASTEX 1**: TLE is 0.6 day(s) old
+- **SL-8 R/B**: TLE is 1.7 day(s) old
+- **OAO 3 (COPERNICUS)**: TLE is 0.5 day(s) old
+- **ATLAS CENTAUR R/B**: TLE is 0.4 day(s) old
+- **OSCAR 7 (AO-7)**: TLE is 0.3 day(s) old
+- **SL-8 R/B**: TLE is 0.6 day(s) old
 - **SL-3 R/B**: TLE is 0.5 day(s) old
-- **SL-3 R/B**: TLE is 0.2 day(s) old
-- **SL-14 R/B**: TLE is 1.0 day(s) old
+- **SEASAT 1**: TLE is 0.7 day(s) old
+- **SL-14 R/B**: TLE is 0.7 day(s) old
+- **SL-8 R/B**: TLE is 0.5 day(s) old
+- **SL-14 R/B**: TLE is 0.6 day(s) old
+- **SL-8 R/B**: TLE is 0.4 day(s) old
 - **SL-3 R/B**: TLE is 0.4 day(s) old
-- **PHASE 3B (AO-10)**: TLE is 0.7 day(s) old
-- **SL-3 R/B**: TLE is 0.2 day(s) old
-- **COSMOS 1536**: TLE is 0.4 day(s) old
-- **UOSAT 2 (UO-11)**: TLE is 0.2 day(s) old
+- **SL-3 R/B**: TLE is 0.4 day(s) old
+- **SL-3 R/B**: TLE is 0.4 day(s) old
+- **SL-3 R/B**: TLE is 0.4 day(s) old
+- **SL-3 R/B**: TLE is 0.4 day(s) old
 - **SL-14 R/B**: TLE is 0.5 day(s) old
-- **SL-8 R/B**: TLE is 0.2 day(s) old
-- **SL-12 R/B(2)**: TLE is 0.3 day(s) old
-- **SL-14 R/B**: TLE is 0.6 day(s) old
-- **SL-16 R/B**: TLE is 0.2 day(s) old
-- **SL-14 R/B**: TLE is 0.9 day(s) old
-- **COSMOS 1743**: TLE is 0.7 day(s) old
-- **SL-14 R/B**: TLE is 0.9 day(s) old
-- **SL-14 R/B**: TLE is 0.3 day(s) old
-- **AJISAI (EGS)**: TLE is 0.2 day(s) old
-- **SL-14 R/B**: TLE is 0.3 day(s) old
-- **COSMOS 1833**: TLE is 0.2 day(s) old
-- **SL-16 R/B**: TLE is 0.3 day(s) old
-- **SL-14 R/B**: TLE is 0.9 day(s) old
-- **COSMOS 1844**: TLE is 0.7 day(s) old
-- **SL-14 R/B**: TLE is 0.2 day(s) old
-- **COSMOS 1867**: TLE is 0.3 day(s) old
-- **SL-14 R/B**: TLE is 1.1 day(s) old
-- **COSMOS 1933**: TLE is 0.2 day(s) old
-- **SL-3 R/B**: TLE is 0.2 day(s) old
-- **SL-16 R/B**: TLE is 0.9 day(s) old
-- **COSMOS 1953**: TLE is 0.3 day(s) old
-- **SL-8 R/B**: TLE is 0.8 day(s) old
-- **COSMOS 1975**: TLE is 0.4 day(s) old
-- **SL-14 R/B**: TLE is 0.6 day(s) old
-- **SL-16 R/B**: TLE is 0.2 day(s) old
-- **INTERCOSMOS 24**: TLE is 0.9 day(s) old
-- **SL-14 R/B**: TLE is 0.2 day(s) old
-- **DELTA 1 R/B**: TLE is 0.4 day(s) old
-- **LUSAT (LO-19)**: TLE is 0.3 day(s) old
-- **ARIANE 40 R/B**: TLE is 0.8 day(s) old
-- **COSMOS 2058**: TLE is 1.0 day(s) old
+- **SL-3 R/B**: TLE is 0.7 day(s) old
+- **PHASE 3B (AO-10)**: TLE is 1.0 day(s) old
+- **SL-3 R/B**: TLE is 0.4 day(s) old
+- **COSMOS 1536**: TLE is 0.8 day(s) old
+- **UOSAT 2 (UO-11)**: TLE is 0.5 day(s) old
+- **SL-14 R/B**: TLE is 0.8 day(s) old
+- **SL-8 R/B**: TLE is 0.4 day(s) old
+- **SL-12 R/B(2)**: TLE is 0.4 day(s) old
 - **SL-14 R/B**: TLE is 0.4 day(s) old
-- **SL-14 R/B**: TLE is 1.1 day(s) old
-- **HST**: TLE is 0.4 day(s) old
-- **SL-16 R/B**: TLE is 0.3 day(s) old
-- **COSMOS 2084**: TLE is 0.2 day(s) old
-- **SL-6 R/B(2)**: TLE is 0.4 day(s) old
-- **SL-8 R/B**: TLE is 0.1 day(s) old
-- **SL-8 R/B**: TLE is 0.7 day(s) old
-- **OKEAN-3**: TLE is 0.8 day(s) old
-- **COSMOS 2151**: TLE is 0.2 day(s) old
+- **SL-16 R/B**: TLE is 0.5 day(s) old
+- **SL-14 R/B**: TLE is 0.4 day(s) old
+- **COSMOS 1743**: TLE is 0.4 day(s) old
+- **SL-14 R/B**: TLE is 1.2 day(s) old
+- **SL-14 R/B**: TLE is 0.6 day(s) old
+- **AJISAI (EGS)**: TLE is 0.4 day(s) old
+- **SL-14 R/B**: TLE is 0.7 day(s) old
+- **COSMOS 1833**: TLE is 0.5 day(s) old
+- **SL-16 R/B**: TLE is 0.6 day(s) old
+- **SL-14 R/B**: TLE is 0.6 day(s) old
+- **COSMOS 1844**: TLE is 1.0 day(s) old
 - **SL-14 R/B**: TLE is 0.5 day(s) old
-- **ERS-1**: TLE is 0.3 day(s) old
-- **ARIANE 40 R/B**: TLE is 0.3 day(s) old
-- **INTERCOSMOS 25**: TLE is 0.7 day(s) old
-- **SL-8 R/B**: TLE is 0.2 day(s) old
-- **SL-8 R/B**: TLE is 0.8 day(s) old
-- **USA 81**: TLE is 0.2 day(s) old
-- **COSMOS 2219**: TLE is 0.7 day(s) old
-- **SL-16 R/B**: TLE is 0.8 day(s) old
-- **COSMOS 2221**: TLE is 0.4 day(s) old
-- **SL-16 R/B**: TLE is 0.7 day(s) old
-- **COSMOS 2228**: TLE is 0.2 day(s) old
-- **SCD 1**: TLE is 0.7 day(s) old
-- **SL-16 R/B**: TLE is 0.7 day(s) old
-- **COSMOS 2242**: TLE is 1.0 day(s) old
-- **SL-16 R/B**: TLE is 0.6 day(s) old
-- **EYESAT A (AO-27)**: TLE is 0.2 day(s) old
-- **ITAMSAT (IO-26)**: TLE is 0.2 day(s) old
-- **ARIANE 40 R/B**: TLE is 0.3 day(s) old
-- **COSMOS 2278**: TLE is 0.8 day(s) old
+- **COSMOS 1867**: TLE is 0.6 day(s) old
+- **SL-14 R/B**: TLE is 0.4 day(s) old
+- **COSMOS 1933**: TLE is 0.5 day(s) old
+- **SL-3 R/B**: TLE is 0.4 day(s) old
+- **SL-16 R/B**: TLE is 1.2 day(s) old
+- **COSMOS 1953**: TLE is 0.6 day(s) old
+- **SL-8 R/B**: TLE is 0.4 day(s) old
+- **COSMOS 1975**: TLE is 0.4 day(s) old
+- **SL-14 R/B**: TLE is 0.9 day(s) old
+- **SL-16 R/B**: TLE is 0.5 day(s) old
+- **INTERCOSMOS 24**: TLE is 0.5 day(s) old
+- **SL-14 R/B**: TLE is 0.5 day(s) old
+- **DELTA 1 R/B**: TLE is 0.5 day(s) old
+- **LUSAT (LO-19)**: TLE is 0.6 day(s) old
+- **ARIANE 40 R/B**: TLE is 0.5 day(s) old
+- **COSMOS 2058**: TLE is 0.4 day(s) old
+- **SL-14 R/B**: TLE is 0.7 day(s) old
+- **SL-14 R/B**: TLE is 0.4 day(s) old
+- **HST**: TLE is 0.8 day(s) old
 - **SL-16 R/B**: TLE is 0.4 day(s) old
-- **SL-16 R/B**: TLE is 1.3 day(s) old
-- **SL-16 R/B**: TLE is 0.8 day(s) old
-- **RADIO ROSTO (RS15)**: TLE is 0.2 day(s) old
-- **ARIANE 40+ R/B**: TLE is 0.9 day(s) old
+- **COSMOS 2084**: TLE is 0.5 day(s) old
+- **SL-6 R/B(2)**: TLE is 0.4 day(s) old
+- **SL-8 R/B**: TLE is 0.5 day(s) old
+- **SL-8 R/B**: TLE is 1.0 day(s) old
+- **OKEAN-3**: TLE is 0.5 day(s) old
+- **COSMOS 2151**: TLE is 0.4 day(s) old
+- **SL-14 R/B**: TLE is 0.8 day(s) old
+- **ERS-1**: TLE is 0.4 day(s) old
+- **ARIANE 40 R/B**: TLE is 0.6 day(s) old
+- **INTERCOSMOS 25**: TLE is 1.0 day(s) old
+- **SL-8 R/B**: TLE is 0.5 day(s) old
+- **SL-8 R/B**: TLE is 0.4 day(s) old
+- **USA 81**: TLE is 0.5 day(s) old
+- **COSMOS 2219**: TLE is 1.1 day(s) old
+- **SL-16 R/B**: TLE is 0.4 day(s) old
+- **COSMOS 2221**: TLE is 0.7 day(s) old
+- **SL-16 R/B**: TLE is 0.4 day(s) old
+- **COSMOS 2228**: TLE is 0.4 day(s) old
+- **SCD 1**: TLE is 0.4 day(s) old
+- **SL-16 R/B**: TLE is 0.5 day(s) old
+- **COSMOS 2242**: TLE is 1.3 day(s) old
 - **SL-16 R/B**: TLE is 0.9 day(s) old
-- **POLAR**: TLE is 1.1 day(s) old
-- **JAS-2 (FO-29)**: TLE is 0.4 day(s) old
-- **SL-16 R/B**: TLE is 0.8 day(s) old
-- **ORBVIEW 2 (SEASTAR)**: TLE is 1.4 day(s) old
-- **TECHSAT 1B (GO-32)**: TLE is 0.9 day(s) old
-- **SL-16 R/B**: TLE is 0.7 day(s) old
-- **SL-16 R/B**: TLE is 0.6 day(s) old
-- **SCD 2**: TLE is 0.7 day(s) old
-- **ISS (ZARYA)**: TLE is 0.6 day(s) old
-- **SWAS**: TLE is 0.6 day(s) old
-- **CZ-4B R/B**: TLE is 0.3 day(s) old
-- **DLR-TUBSAT**: TLE is 1.4 day(s) old
-- **OKEAN-O**: TLE is 0.6 day(s) old
-- **SL-16 R/B**: TLE is 0.7 day(s) old
-- **CXO**: TLE epoch is 0.4 day(s) ahead of fetch time (catalog/clock-skew artifact, not stale data)
-- **DELTA 2 R/B**: TLE is 1.3 day(s) old
-- **HELIOS 1B**: TLE is 1.2 day(s) old
-- **XMM-NEWTON**: TLE epoch is 1.5 day(s) ahead of fetch time (catalog/clock-skew artifact, not stale data)
-- **TERRA**: TLE is 0.4 day(s) old
-- **SL-16 R/B**: TLE is 0.3 day(s) old
-- **NAVSTAR 48 (USA 151)**: TLE is 1.4 day(s) old
-- **TITAN 4B R/B**: TLE is 0.2 day(s) old
-- **PCSAT (NO-44)**: TLE is 0.6 day(s) old
-- **TIMED**: TLE is 0.4 day(s) old
-- **MAROC-TUBSAT**: TLE is 0.3 day(s) old
-- **ENVISAT**: TLE is 0.5 day(s) old
-- **IDEFIX & ARIANE 42P R/B**: TLE is 1.1 day(s) old
-- **AQUA**: TLE is 0.2 day(s) old
-- **CZ-4B R/B**: TLE is 0.2 day(s) old
-- **MIDORI II (ADEOS-II)**: TLE is 0.2 day(s) old
-- **H-2A R/B**: TLE is 0.8 day(s) old
-- **SAUDISAT 1C (SO-50)**: TLE is 1.2 day(s) old
-- **CORIOLIS**: TLE is 0.3 day(s) old
-- **SORCE**: TLE is 0.3 day(s) old
-- **MOST**: TLE is 0.4 day(s) old
-- **CUTE-1 (CO-55)**: TLE is 0.5 day(s) old
-- **CUBESAT XI-IV (CO-57)**: TLE is 0.9 day(s) old
-- **SCISAT 1**: TLE is 1.7 day(s) old
-- **MOZHAETS 4 (RS22)**: TLE is 0.1 day(s) old
-- **DMSP 5D-3 F16 (USA 172)**: TLE is 0.4 day(s) old
-- **CZ-4B R/B**: TLE is 1.3 day(s) old
-- **SHIYAN-1 (SY-1)**: TLE is 0.6 day(s) old
+- **EYESAT A (AO-27)**: TLE is 0.5 day(s) old
+- **ITAMSAT (IO-26)**: TLE is 0.5 day(s) old
+- **ARIANE 40 R/B**: TLE is 0.6 day(s) old
+- **COSMOS 2278**: TLE is 0.4 day(s) old
 - **SL-16 R/B**: TLE is 0.4 day(s) old
-- **AURA**: TLE is 0.2 day(s) old
+- **SL-16 R/B**: TLE is 0.6 day(s) old
+- **SL-16 R/B**: TLE is 0.4 day(s) old
+- **RADIO ROSTO (RS15)**: TLE is 0.5 day(s) old
+- **ARIANE 40+ R/B**: TLE is 0.5 day(s) old
+- **SL-16 R/B**: TLE is 0.5 day(s) old
+- **POLAR**: TLE is 1.4 day(s) old
+- **JAS-2 (FO-29)**: TLE is 0.4 day(s) old
+- **SL-16 R/B**: TLE is 0.4 day(s) old
+- **ORBVIEW 2 (SEASTAR)**: TLE is 1.7 day(s) old
+- **TECHSAT 1B (GO-32)**: TLE is 0.7 day(s) old
+- **SL-16 R/B**: TLE is 1.0 day(s) old
+- **SL-16 R/B**: TLE is 0.4 day(s) old
+- **SCD 2**: TLE is 0.4 day(s) old
+- **ISS (ZARYA)**: TLE is 0.5 day(s) old
+- **SWAS**: TLE is 0.4 day(s) old
 - **CZ-4B R/B**: TLE is 0.6 day(s) old
-- **CZ-2C R/B**: TLE is 0.9 day(s) old
-- **ARIANE 5 R/B**: TLE is 0.9 day(s) old
-- **IRS-P5 (CARTOSAT-1)**: TLE is 0.4 day(s) old
-- **SINAH 1**: TLE is 0.2 day(s) old
-- **CUBESAT XI-V**: TLE is 3.5 day(s) old
-- **METEOSAT-9 (MSG-2)**: TLE is 0.5 day(s) old
-- **ALOS (DAICHI)**: TLE is 1.7 day(s) old
-- **H-2A R/B**: TLE is 0.4 day(s) old
-- **RESURS-DK 1**: TLE is 0.3 day(s) old
-- **ARIRANG-2 (KOMPSAT-2)**: TLE is 0.2 day(s) old
-- **HINODE (SOLAR-B)**: TLE is 1.4 day(s) old
-- **SHIJIAN-6 02A (SJ-6 02A)**: TLE is 0.2 day(s) old
-- **SHIJIAN-6 02B (SJ-6 02B)**: TLE is 0.2 day(s) old
-- **CZ-4B R/B**: TLE is 0.3 day(s) old
-- **DMSP 5D-3 F17 (USA 191)**: TLE is 0.2 day(s) old
-- **LAPAN-TUBSAT**: TLE is 0.2 day(s) old
-- **HAIYANG-1B**: TLE is 0.2 day(s) old
-- **CZ-2C R/B**: TLE is 0.8 day(s) old
-- **COSMO-SKYMED 1**: TLE is 0.2 day(s) old
-- **TERRASAR-X**: TLE is 1.7 day(s) old
-- **COSMOS 2428**: TLE is 1.2 day(s) old
-- **SL-16 R/B**: TLE is 0.8 day(s) old
-- **WORLDVIEW-1 (WV-1)**: TLE is 0.2 day(s) old
-- **COSMOS 2433 [GLONASS-M]**: TLE is 0.5 day(s) old
+- **DLR-TUBSAT**: TLE is 1.7 day(s) old
+- **OKEAN-O**: TLE is 0.5 day(s) old
+- **SL-16 R/B**: TLE is 0.6 day(s) old
+- **CXO**: TLE epoch is 0.1 day(s) ahead of fetch time (catalog/clock-skew artifact, not stale data)
+- **DELTA 2 R/B**: TLE is 0.6 day(s) old
+- **HELIOS 1B**: TLE is 0.5 day(s) old
+- **XMM-NEWTON**: TLE epoch is 1.2 day(s) ahead of fetch time (catalog/clock-skew artifact, not stale data)
+- **TERRA**: TLE is 0.4 day(s) old
+- **SL-16 R/B**: TLE is 0.6 day(s) old
+- **NAVSTAR 48 (USA 151)**: TLE is 0.7 day(s) old
+- **TITAN 4B R/B**: TLE is 0.5 day(s) old
+- **PCSAT (NO-44)**: TLE is 0.9 day(s) old
+- **TIMED**: TLE is 0.7 day(s) old
+- **MAROC-TUBSAT**: TLE is 0.6 day(s) old
+- **ENVISAT**: TLE is 0.3 day(s) old
+- **IDEFIX & ARIANE 42P R/B**: TLE is 0.4 day(s) old
+- **AQUA**: TLE is 0.4 day(s) old
+- **CZ-4B R/B**: TLE is 0.5 day(s) old
+- **MIDORI II (ADEOS-II)**: TLE is 0.5 day(s) old
+- **H-2A R/B**: TLE is 1.1 day(s) old
+- **SAUDISAT 1C (SO-50)**: TLE is 1.5 day(s) old
+- **CORIOLIS**: TLE is 0.4 day(s) old
+- **SORCE**: TLE is 0.6 day(s) old
+- **MOST**: TLE is 0.7 day(s) old
+- **CUTE-1 (CO-55)**: TLE is 0.4 day(s) old
+- **CUBESAT XI-IV (CO-57)**: TLE is 0.4 day(s) old
+- **SCISAT 1**: TLE is 2.0 day(s) old
+- **MOZHAETS 4 (RS22)**: TLE is 0.4 day(s) old
+- **DMSP 5D-3 F16 (USA 172)**: TLE is 0.4 day(s) old
+- **CZ-4B R/B**: TLE is 1.7 day(s) old
+- **SHIYAN-1 (SY-1)**: TLE is 0.4 day(s) old
+- **SL-16 R/B**: TLE is 0.7 day(s) old
+- **AURA**: TLE is 0.5 day(s) old
+- **CZ-4B R/B**: TLE is 0.6 day(s) old
+- **CZ-2C R/B**: TLE is 0.5 day(s) old
+- **ARIANE 5 R/B**: TLE is 1.2 day(s) old
+- **IRS-P5 (CARTOSAT-1)**: TLE is 0.7 day(s) old
+- **SINAH 1**: TLE is 0.4 day(s) old
+- **CUBESAT XI-V**: TLE is 3.8 day(s) old
+- **METEOSAT-9 (MSG-2)**: TLE is 0.4 day(s) old
+- **ALOS (DAICHI)**: TLE is 2.0 day(s) old
+- **H-2A R/B**: TLE is 0.7 day(s) old
+- **RESURS-DK 1**: TLE is 0.4 day(s) old
+- **ARIRANG-2 (KOMPSAT-2)**: TLE is 0.4 day(s) old
+- **HINODE (SOLAR-B)**: TLE is 0.4 day(s) old
+- **SHIJIAN-6 02A (SJ-6 02A)**: TLE is 0.4 day(s) old
+- **SHIJIAN-6 02B (SJ-6 02B)**: TLE is 0.3 day(s) old
+- **CZ-4B R/B**: TLE is 0.6 day(s) old
+- **DMSP 5D-3 F17 (USA 191)**: TLE is 0.4 day(s) old
+- **LAPAN-TUBSAT**: TLE is 0.4 day(s) old
+- **HAIYANG-1B**: TLE is 0.5 day(s) old
+- **CZ-2C R/B**: TLE is 0.4 day(s) old
+- **COSMO-SKYMED 1**: TLE is 0.4 day(s) old
+- **TERRASAR-X**: TLE is 2.0 day(s) old
+- **COSMOS 2428**: TLE is 1.5 day(s) old
+- **SL-16 R/B**: TLE is 0.4 day(s) old
+- **WORLDVIEW-1 (WV-1)**: TLE is 0.4 day(s) old
+- **COSMOS 2433 [GLONASS-M]**: TLE is 0.8 day(s) old
 - **YAOGAN-3**: TLE is 0.4 day(s) old
-- **COSMO-SKYMED 2**: TLE is 0.2 day(s) old
-- **RADARSAT-2**: TLE is 0.2 day(s) old
-- **CARTOSAT-2A**: TLE is 0.2 day(s) old
-- **CUTE-1.7+APD II (CO-65)**: TLE is 0.2 day(s) old
+- **COSMO-SKYMED 2**: TLE is 0.4 day(s) old
+- **RADARSAT-2**: TLE is 0.4 day(s) old
+- **CARTOSAT-2A**: TLE is 0.3 day(s) old
+- **CUTE-1.7+APD II (CO-65)**: TLE is 0.4 day(s) old
 - **SEEDS II (CO-66)**: TLE is 0.4 day(s) old
-- **YUBILEINY (RS30)**: TLE is 0.2 day(s) old
-- **FENGYUN 3A**: TLE is 0.8 day(s) old
-- **FGRST (GLAST)**: TLE is 0.2 day(s) old
+- **YUBILEINY (RS30)**: TLE is 0.4 day(s) old
+- **FENGYUN 3A**: TLE is 1.1 day(s) old
+- **FGRST (GLAST)**: TLE is 0.4 day(s) old
 - **HUANJING 1A (HJ-1A)**: TLE is 0.4 day(s) old
 - **HUANJING 1B (HJ-1B)**: TLE is 0.4 day(s) old
-- **GEOEYE 1**: TLE is 0.5 day(s) old
-- **THEOS**: TLE is 0.2 day(s) old
-- **COSMO-SKYMED 3**: TLE is 0.2 day(s) old
-- **YAOGAN-4**: TLE is 0.8 day(s) old
-- **GOSAT (IBUKI)**: TLE is 0.8 day(s) old
-- **KKS-1 (KISEKI)**: TLE is 0.2 day(s) old
-- **KORONAS-FOTON**: TLE is 0.4 day(s) old
-- **NOAA 19**: TLE is 0.5 day(s) old
+- **GEOEYE 1**: TLE is 0.4 day(s) old
+- **THEOS**: TLE is 0.3 day(s) old
+- **COSMO-SKYMED 3**: TLE is 0.4 day(s) old
+- **YAOGAN-4**: TLE is 0.4 day(s) old
+- **GOSAT (IBUKI)**: TLE is 1.1 day(s) old
+- **KKS-1 (KISEKI)**: TLE is 0.4 day(s) old
+- **KORONAS-FOTON**: TLE is 0.5 day(s) old
+- **NOAA 19**: TLE is 0.4 day(s) old
 - **EWS-G3 (GOES 14)**: TLE is 0.4 day(s) old
-- **DEIMOS-1**: TLE is 0.5 day(s) old
-- **DUBAISAT-1**: TLE is 1.2 day(s) old
+- **DEIMOS-1**: TLE is 0.4 day(s) old
+- **DUBAISAT-1**: TLE is 1.5 day(s) old
 - **OCEANSAT-2**: TLE is 0.4 day(s) old
-- **SWISSCUBE**: TLE is 0.9 day(s) old
-- **BEESAT-1**: TLE is 1.8 day(s) old
-- **ITUPSAT1**: TLE is 1.2 day(s) old
-- **WORLDVIEW-2 (WV-2)**: TLE is 0.5 day(s) old
+- **SWISSCUBE**: TLE is 0.4 day(s) old
+- **BEESAT-1**: TLE is 2.1 day(s) old
+- **ITUPSAT1**: TLE is 1.5 day(s) old
+- **WORLDVIEW-2 (WV-2)**: TLE is 0.4 day(s) old
 - **DMSP 5D-3 F18 (USA 210)**: TLE is 0.4 day(s) old
-- **SMOS**: TLE is 1.4 day(s) old
-- **POISK**: TLE is 0.6 day(s) old
-- **YAOGAN-7**: TLE is 0.9 day(s) old
-- **COSMOS 2456 [GLONASS-M]**: TLE is 0.9 day(s) old
+- **SMOS**: TLE is 1.7 day(s) old
+- **POISK**: TLE is 0.5 day(s) old
+- **YAOGAN-7**: TLE is 1.2 day(s) old
+- **COSMOS 2456 [GLONASS-M]**: TLE is 0.4 day(s) old
 - **XIWANG-1 (HOPE-1)**: TLE is 0.4 day(s) old
-- **SDO**: TLE is 1.0 day(s) old
-- **EWS-G2 (GOES 15)**: TLE is 0.2 day(s) old
-- **CRYOSAT 2**: TLE is 0.2 day(s) old
-- **NAVSTAR 65 (USA 213)**: TLE is 0.2 day(s) old
-- **TANDEM-X**: TLE is 1.7 day(s) old
-- **CARTOSAT-2B**: TLE is 0.2 day(s) old
-- **BEIDOU-2 IGSO-1**: TLE is 0.5 day(s) old
-- **YAOGAN-10**: TLE is 0.1 day(s) old
-- **FENGYUN 3B**: TLE is 0.1 day(s) old
-- **COSMO-SKYMED 4**: TLE is 0.2 day(s) old
-- **O/OREOS (USA 219)**: TLE is 1.9 day(s) old
-- **RESOURCESAT-2**: TLE is 0.5 day(s) old
-- **X-SAT**: TLE is 0.5 day(s) old
-- **CZ-2C R/B**: TLE is 0.2 day(s) old
-- **HAIYANG-2A**: TLE is 6.7 day(s) old
-- **RASAT**: TLE is 0.2 day(s) old
-- **JUGNU**: TLE is 1.4 day(s) old
-- **SRMSAT**: TLE is 0.7 day(s) old
-- **GSAT0101 (GALILEO-PFM)**: TLE is 0.9 day(s) old
-- **PLEIADES 1A**: TLE is 0.2 day(s) old
-- **ZIYUAN 1-02C (ZY 1-02C)**: TLE is 0.2 day(s) old
-- **GCOM-W1 (SHIZUKU)**: TLE is 1.3 day(s) old
-- **ARIRANG-3 (KOMPSAT-3)**: TLE is 0.2 day(s) old
+- **SDO**: TLE is 0.4 day(s) old
+- **EWS-G2 (GOES 15)**: TLE is 0.4 day(s) old
+- **CRYOSAT 2**: TLE is 0.4 day(s) old
+- **NAVSTAR 65 (USA 213)**: TLE is 0.5 day(s) old
+- **TANDEM-X**: TLE is 2.0 day(s) old
+- **CARTOSAT-2B**: TLE is 0.4 day(s) old
+- **BEIDOU-2 IGSO-1**: TLE is 0.8 day(s) old
+- **YAOGAN-10**: TLE is 0.4 day(s) old
+- **FENGYUN 3B**: TLE is 0.4 day(s) old
+- **COSMO-SKYMED 4**: TLE is 0.4 day(s) old
+- **O/OREOS (USA 219)**: TLE is 0.4 day(s) old
+- **RESOURCESAT-2**: TLE is 0.4 day(s) old
+- **X-SAT**: TLE is 0.4 day(s) old
+- **CZ-2C R/B**: TLE is 0.4 day(s) old
+- **HAIYANG-2A**: TLE is 7.0 day(s) old
+- **RASAT**: TLE is 0.4 day(s) old
+- **JUGNU**: TLE is 0.7 day(s) old
+- **SRMSAT**: TLE is 0.4 day(s) old
+- **GSAT0101 (GALILEO-PFM)**: TLE is 1.2 day(s) old
+- **PLEIADES 1A**: TLE is 0.4 day(s) old
+- **ZIYUAN 1-02C (ZY 1-02C)**: TLE is 0.3 day(s) old
+- **GCOM-W1 (SHIZUKU)**: TLE is 0.4 day(s) old
+- **ARIRANG-3 (KOMPSAT-3)**: TLE is 0.4 day(s) old
 - **H-2A R/B**: TLE is 0.4 day(s) old
-- **NUSTAR**: TLE is 0.1 day(s) old
-- **METEOSAT-10 (MSG-3)**: TLE is 0.4 day(s) old
-- **EXACTVIEW-1 (ADS-1B)**: TLE is 0.8 day(s) old
-- **SPOT 6**: TLE is 0.5 day(s) old
-- **METOP-B**: TLE is 0.5 day(s) old
-- **PLEIADES 1B**: TLE is 0.2 day(s) old
-- **GOKTURK 2**: TLE is 0.2 day(s) old
-- **LANDSAT 8**: TLE is 0.2 day(s) old
-- **SARAL**: TLE is 0.5 day(s) old
-- **NEOSSAT**: TLE is 0.9 day(s) old
-- **STRAND-1**: TLE is 0.6 day(s) old
-- **BRITE-AUSTRIA**: TLE is 1.9 day(s) old
+- **NUSTAR**: TLE is 0.3 day(s) old
+- **METEOSAT-10 (MSG-3)**: TLE is 0.7 day(s) old
+- **EXACTVIEW-1 (ADS-1B)**: TLE is 1.1 day(s) old
+- **SPOT 6**: TLE is 0.4 day(s) old
+- **METOP-B**: TLE is 0.4 day(s) old
+- **PLEIADES 1B**: TLE is 0.3 day(s) old
+- **GOKTURK 2**: TLE is 0.4 day(s) old
+- **LANDSAT 8**: TLE is 0.4 day(s) old
+- **SARAL**: TLE is 0.4 day(s) old
+- **NEOSSAT**: TLE is 1.2 day(s) old
+- **STRAND-1**: TLE is 0.9 day(s) old
+- **BRITE-AUSTRIA**: TLE is 0.8 day(s) old
 - **GAOFEN-1**: TLE is 0.4 day(s) old
 - **VNREDSAT 1**: TLE is 0.4 day(s) old
-- **IRIS**: TLE is 1.5 day(s) old
-- **INSAT-3D**: TLE is 0.3 day(s) old
-- **ARIRANG-5 (KOMPSAT-5)**: TLE is 0.2 day(s) old
-- **HISAKI (SPRINT-A)**: TLE is 0.2 day(s) old
-- **FENGYUN 3C**: TLE is 4.0 day(s) old
-- **CASSIOPE**: TLE is 0.2 day(s) old
+- **IRIS**: TLE is 1.8 day(s) old
+- **INSAT-3D**: TLE is 0.4 day(s) old
+- **ARIRANG-5 (KOMPSAT-5)**: TLE is 0.4 day(s) old
+- **HISAKI (SPRINT-A)**: TLE is 0.4 day(s) old
+- **FENGYUN 3C**: TLE is 4.3 day(s) old
+- **CASSIOPE**: TLE is 0.4 day(s) old
 - **SHIJIAN-16 (SJ-16)**: TLE is 0.4 day(s) old
-- **ZACUBE-1 (TSHEPISOSAT)**: TLE is 0.5 day(s) old
-- **SKYSAT-A**: TLE is 1.0 day(s) old
+- **ZACUBE-1 (TSHEPISOSAT)**: TLE is 0.8 day(s) old
+- **SKYSAT-A**: TLE is 0.6 day(s) old
 - **DUBAISAT-2**: TLE is 0.4 day(s) old
-- **STSAT-3**: TLE is 0.5 day(s) old
-- **GOMX-1**: TLE is 0.2 day(s) old
-- **CUBEBUG-2 (LO-74)**: TLE is 0.3 day(s) old
-- **FUNCUBE-1 (AO-73)**: TLE is 0.5 day(s) old
-- **SWARM B**: TLE is 0.2 day(s) old
-- **SWARM A**: TLE is 0.2 day(s) old
-- **SWARM C**: TLE is 0.2 day(s) old
-- **GPM-CORE**: TLE is 0.2 day(s) old
-- **SENTINEL-1A**: TLE is 0.1 day(s) old
-- **SL-4 R/B**: TLE is 0.9 day(s) old
+- **STSAT-3**: TLE is 0.4 day(s) old
+- **GOMX-1**: TLE is 0.4 day(s) old
+- **CUBEBUG-2 (LO-74)**: TLE is 0.4 day(s) old
+- **FUNCUBE-1 (AO-73)**: TLE is 0.8 day(s) old
+- **SWARM B**: TLE is 0.4 day(s) old
+- **SWARM A**: TLE is 0.4 day(s) old
+- **SWARM C**: TLE is 0.4 day(s) old
+- **GPM-CORE**: TLE is 0.4 day(s) old
+- **SENTINEL-1A**: TLE is 0.4 day(s) old
+- **SL-4 R/B**: TLE is 0.7 day(s) old
 - **KAZEOSAT 1**: TLE is 0.4 day(s) old
 - **ALOS-2**: TLE is 0.4 day(s) old
-- **KAZEOSAT 2**: TLE is 0.2 day(s) old
-- **HODOYOSHI-4**: TLE is 0.2 day(s) old
-- **DEIMOS-2**: TLE is 0.2 day(s) old
-- **HODOYOSHI-3**: TLE is 1.6 day(s) old
-- **BRITE-CA1 (TORONTO)**: TLE is 0.2 day(s) old
-- **LEMUR-1**: TLE is 0.7 day(s) old
-- **SPOT 7**: TLE is 0.2 day(s) old
+- **KAZEOSAT 2**: TLE is 0.4 day(s) old
+- **HODOYOSHI-4**: TLE is 0.4 day(s) old
+- **DEIMOS-2**: TLE is 0.4 day(s) old
+- **HODOYOSHI-3**: TLE is 1.9 day(s) old
+- **BRITE-CA1 (TORONTO)**: TLE is 0.5 day(s) old
+- **LEMUR-1**: TLE is 1.0 day(s) old
+- **SPOT 7**: TLE is 0.3 day(s) old
 - **OCO 2**: TLE is 0.4 day(s) old
-- **METEOR-M 2**: TLE is 0.5 day(s) old
-- **SKYSAT-B**: TLE is 0.6 day(s) old
-- **NAVSTAR 71 (USA 256)**: TLE is 0.9 day(s) old
-- **WORLDVIEW-3 (WV-3)**: TLE is 0.5 day(s) old
-- **GAOFEN-2**: TLE is 0.2 day(s) old
-- **BRITE-PL2 (HEWELIUSZ)**: TLE is 1.1 day(s) old
-- **GSAT0201 (GALILEO 5)**: TLE is 1.2 day(s) old
-- **YAOGAN-21**: TLE is 0.2 day(s) old
-- **HIMAWARI-8**: TLE is 0.7 day(s) old
-- **YAOGAN-22**: TLE is 0.2 day(s) old
-- **ASNARO**: TLE is 1.6 day(s) old
-- **YAOGAN-24**: TLE is 0.2 day(s) old
-- **CBERS 4**: TLE is 0.2 day(s) old
-- **YAOGAN-26**: TLE is 0.2 day(s) old
-- **FENGYUN 2G**: TLE is 2.5 day(s) old
-- **SMAP**: TLE is 0.2 day(s) old
-- **MMS 1**: TLE is 0.4 day(s) old
-- **MMS 2**: TLE is 0.4 day(s) old
-- **MMS 3**: TLE is 0.4 day(s) old
-- **MMS 4**: TLE is 0.4 day(s) old
-- **KOMPSAT-3A**: TLE is 0.2 day(s) old
-- **SENTINEL-2A**: TLE is 0.4 day(s) old
-- **GAOFEN-8**: TLE is 0.4 day(s) old
+- **METEOR-M 2**: TLE is 0.3 day(s) old
+- **SKYSAT-B**: TLE is 0.5 day(s) old
+- **NAVSTAR 71 (USA 256)**: TLE is 1.2 day(s) old
+- **WORLDVIEW-3 (WV-3)**: TLE is 0.4 day(s) old
+- **GAOFEN-2**: TLE is 0.4 day(s) old
+- **BRITE-PL2 (HEWELIUSZ)**: TLE is 1.4 day(s) old
+- **GSAT0201 (GALILEO 5)**: TLE is 1.5 day(s) old
+- **YAOGAN-21**: TLE is 0.3 day(s) old
+- **HIMAWARI-8**: TLE is 1.1 day(s) old
+- **YAOGAN-22**: TLE is 0.5 day(s) old
+- **ASNARO**: TLE is 0.4 day(s) old
+- **YAOGAN-24**: TLE is 0.4 day(s) old
+- **CBERS 4**: TLE is 0.4 day(s) old
+- **YAOGAN-26**: TLE is 0.4 day(s) old
+- **FENGYUN 2G**: TLE is 2.9 day(s) old
+- **SMAP**: TLE is 0.4 day(s) old
+- **MMS 1**: TLE is 0.3 day(s) old
+- **MMS 2**: TLE is 0.3 day(s) old
+- **MMS 3**: TLE is 0.3 day(s) old
+- **MMS 4**: TLE is 0.3 day(s) old
+- **KOMPSAT-3A**: TLE is 0.4 day(s) old
+- **SENTINEL-2A**: TLE is 0.3 day(s) old
+- **GAOFEN-8**: TLE is 0.3 day(s) old
 - **CARBONITE 1 (CBNT-1)**: TLE is 0.4 day(s) old
-- **METEOSAT-11 (MSG-4)**: TLE is 0.3 day(s) old
-- **YAOGAN-27**: TLE is 9.3 day(s) old -- STALE, treat any numbers above with extra caution
-- **GAOFEN-9 01**: TLE is 0.2 day(s) old
-- **ASTROSAT**: TLE is 1.9 day(s) old
-- **YAOGAN-28**: TLE is 0.1 day(s) old
-- **YAOGAN-29**: TLE is 0.2 day(s) old
-- **ELEKTRO-L 2**: TLE is 0.4 day(s) old
-- **KENT RIDGE 1**: TLE is 0.2 day(s) old
-- **DAMPE**: TLE is 0.1 day(s) old
-- **GAOFEN-4**: TLE is 0.2 day(s) old
+- **METEOSAT-11 (MSG-4)**: TLE is 0.5 day(s) old
+- **YAOGAN-27**: TLE is 9.6 day(s) old -- STALE, treat any numbers above with extra caution
+- **GAOFEN-9 01**: TLE is 0.3 day(s) old
+- **ASTROSAT**: TLE is 2.2 day(s) old
+- **YAOGAN-28**: TLE is 0.3 day(s) old
+- **YAOGAN-29**: TLE is 0.4 day(s) old
+- **ELEKTRO-L 2**: TLE is 0.7 day(s) old
+- **KENT RIDGE 1**: TLE is 0.5 day(s) old
+- **DAMPE**: TLE is 0.4 day(s) old
+- **GAOFEN-4**: TLE is 0.4 day(s) old
 - **JASON-3**: TLE is 0.4 day(s) old
-- **SENTINEL-3A**: TLE is 0.2 day(s) old
-- **ASTRO-H (HITOMI)**: TLE is 0.2 day(s) old
-- **ZIYUAN 3-02 (ZY 3-02)**: TLE is 0.4 day(s) old
-- **CARTOSAT-2C**: TLE is 1.5 day(s) old
-- **SKYSAT-C1**: TLE is 0.3 day(s) old
-- **LAPAN-A3**: TLE is 0.1 day(s) old
-- **GAOFEN-3**: TLE is 0.1 day(s) old
+- **SENTINEL-3A**: TLE is 0.4 day(s) old
+- **ASTRO-H (HITOMI)**: TLE is 0.5 day(s) old
+- **ZIYUAN 3-02 (ZY 3-02)**: TLE is 0.3 day(s) old
+- **CARTOSAT-2C**: TLE is 0.3 day(s) old
+- **SKYSAT-C1**: TLE is 0.7 day(s) old
+- **LAPAN-A3**: TLE is 0.4 day(s) old
+- **GAOFEN-3**: TLE is 0.4 day(s) old
 - **INSAT-3DR**: TLE is 0.4 day(s) old
 - **SKYSAT-C4**: TLE is 0.4 day(s) old
-- **SKYSAT-C5**: TLE is 1.6 day(s) old
-- **SKYSAT-C2**: TLE is 0.5 day(s) old
-- **SKYSAT-C3**: TLE is 2.0 day(s) old
-- **PISAT**: TLE is 0.6 day(s) old
+- **SKYSAT-C5**: TLE is 1.9 day(s) old
+- **SKYSAT-C2**: TLE is 0.7 day(s) old
+- **SKYSAT-C3**: TLE is 0.3 day(s) old
+- **PISAT**: TLE is 0.9 day(s) old
 - **ALSAT-1B**: TLE is 0.4 day(s) old
-- **PATHFINDER 1**: TLE is 2.1 day(s) old
-- **SCATSAT 1**: TLE is 0.9 day(s) old
-- **HIMAWARI-9**: TLE is 0.3 day(s) old
-- **GOES 16**: TLE is 0.1 day(s) old
-- **GOKTURK 1A**: TLE is 0.2 day(s) old
-- **RESOURCESAT-2A**: TLE is 0.2 day(s) old
-- **FENGYUN 4A**: TLE is 0.5 day(s) old
-- **CYGFM05**: TLE is 0.7 day(s) old
-- **CYGFM04**: TLE is 0.2 day(s) old
-- **CYGFM02**: TLE is 0.2 day(s) old
-- **CYGFM01**: TLE is 0.7 day(s) old
-- **CYGFM08**: TLE is 0.2 day(s) old
-- **CYGFM07**: TLE is 0.2 day(s) old
-- **CYGFM03**: TLE is 0.2 day(s) old
-- **IRIDIUM 106**: TLE is 0.3 day(s) old
+- **PATHFINDER 1**: TLE is 0.4 day(s) old
+- **SCATSAT 1**: TLE is 0.5 day(s) old
+- **HIMAWARI-9**: TLE is 0.6 day(s) old
+- **GOES 16**: TLE is 0.4 day(s) old
+- **GOKTURK 1A**: TLE is 0.4 day(s) old
+- **RESOURCESAT-2A**: TLE is 0.4 day(s) old
+- **FENGYUN 4A**: TLE is 0.8 day(s) old
+- **CYGFM05**: TLE is 0.4 day(s) old
+- **CYGFM04**: TLE is 0.4 day(s) old
+- **CYGFM02**: TLE is 0.3 day(s) old
+- **CYGFM01**: TLE is 0.4 day(s) old
+- **CYGFM08**: TLE is 0.5 day(s) old
+- **CYGFM07**: TLE is 0.4 day(s) old
+- **CYGFM03**: TLE is 0.4 day(s) old
+- **IRIDIUM 106**: TLE is 0.6 day(s) old
 - **IRIDIUM 103**: TLE is 0.4 day(s) old
-- **CARTOSAT-2D**: TLE is 0.5 day(s) old
-- **SENTINEL-2B**: TLE is 0.4 day(s) old
+- **CARTOSAT-2D**: TLE is 0.4 day(s) old
+- **SENTINEL-2B**: TLE is 0.3 day(s) old
 - **HXMT (HUIYAN)**: TLE is 0.4 day(s) old
 - **CARTOSAT-2E**: TLE is 0.4 day(s) old
-- **FLYING LAPTOP**: TLE is 0.2 day(s) old
-- **LEMUR-2-GREENBERG**: TLE is 1.4 day(s) old
-- **LEMUR-2-ANDIS**: TLE is 1.6 day(s) old
-- **LEMUR-2-MONSON**: TLE is 0.6 day(s) old
-- **LEMUR-2-FURIAUS**: TLE is 1.4 day(s) old
-- **LEMUR-2-PETERG**: TLE is 1.4 day(s) old
-- **LEMUR-2-DEMBITZ**: TLE is 0.4 day(s) old
-- **LEMUR-2-ZACHARY**: TLE is 0.4 day(s) old
-- **FORMOSAT-5**: TLE is 0.2 day(s) old
-- **SENTINEL-5P**: TLE is 1.1 day(s) old
-- **SKYSAT-C11**: TLE is 0.7 day(s) old
-- **SKYSAT-C10**: TLE is 1.3 day(s) old
+- **FLYING LAPTOP**: TLE is 0.4 day(s) old
+- **LEMUR-2-GREENBERG**: TLE is 1.7 day(s) old
+- **LEMUR-2-ANDIS**: TLE is 1.9 day(s) old
+- **LEMUR-2-MONSON**: TLE is 0.9 day(s) old
+- **LEMUR-2-FURIAUS**: TLE is 0.4 day(s) old
+- **LEMUR-2-PETERG**: TLE is 0.4 day(s) old
+- **LEMUR-2-DEMBITZ**: TLE is 0.7 day(s) old
+- **LEMUR-2-ZACHARY**: TLE is 0.7 day(s) old
+- **FORMOSAT-5**: TLE is 0.4 day(s) old
+- **SENTINEL-5P**: TLE is 1.4 day(s) old
+- **SKYSAT-C11**: TLE is 1.0 day(s) old
+- **SKYSAT-C10**: TLE is 0.5 day(s) old
 - **SKYSAT-C9**: TLE is 0.5 day(s) old
-- **SKYSAT-C8**: TLE is 1.7 day(s) old
+- **SKYSAT-C8**: TLE is 0.5 day(s) old
 - **SKYSAT-C7**: TLE is 0.5 day(s) old
-- **SKYSAT-C6**: TLE is 0.7 day(s) old
-- **BEIDOU-3 M1**: TLE is 0.6 day(s) old
+- **SKYSAT-C6**: TLE is 0.5 day(s) old
+- **BEIDOU-3 M1**: TLE is 0.9 day(s) old
 - **FENGYUN 3D**: TLE is 0.4 day(s) old
-- **NOAA 20 (JPSS-1)**: TLE is 0.5 day(s) old
-- **CARTOSAT-2F**: TLE is 0.2 day(s) old
+- **NOAA 20 (JPSS-1)**: TLE is 0.4 day(s) old
+- **CARTOSAT-2F**: TLE is 0.4 day(s) old
 - **ZHANGHENG 1-01 (CSES-1)**: TLE is 0.4 day(s) old
-- **GOES 17**: TLE is 0.1 day(s) old
-- **GAOFEN-1 02**: TLE is 0.2 day(s) old
-- **GAOFEN-1 03**: TLE is 0.2 day(s) old
-- **GAOFEN-1 04**: TLE is 0.2 day(s) old
-- **SENTINEL-3B**: TLE is 0.2 day(s) old
-- **GAOFEN-5 01**: TLE is 0.2 day(s) old
-- **GAOFEN-6**: TLE is 0.4 day(s) old
+- **GOES 17**: TLE is 0.4 day(s) old
+- **GAOFEN-1 02**: TLE is 0.3 day(s) old
+- **GAOFEN-1 03**: TLE is 0.4 day(s) old
+- **GAOFEN-1 04**: TLE is 0.4 day(s) old
+- **SENTINEL-3B**: TLE is 0.5 day(s) old
+- **GAOFEN-5 01**: TLE is 0.5 day(s) old
+- **GAOFEN-6**: TLE is 0.3 day(s) old
 - **FENGYUN 2H**: TLE is 0.5 day(s) old
-- **GAOFEN-11 01**: TLE is 0.2 day(s) old
-- **ICESAT-2**: TLE is 0.5 day(s) old
-- **SAOCOM 1A**: TLE is 0.4 day(s) old
-- **H-2A R/B**: TLE is 0.4 day(s) old
-- **METOP-C**: TLE is 0.2 day(s) old
-- **HYSIS**: TLE is 0.9 day(s) old
-- **KAZSTSAT**: TLE is 0.4 day(s) old
-- **SKYSAT-C12**: TLE is 0.5 day(s) old
-- **GEO-KOMPSAT-2A**: TLE is 1.0 day(s) old
-- **SAUDISAT 5A**: TLE is 0.2 day(s) old
-- **SAUDISAT 5B**: TLE is 0.2 day(s) old
-- **ONEWEB-0012**: TLE is 0.4 day(s) old
-- **METEOR-M2 2**: TLE is 0.1 day(s) old
-- **GAOFEN-10R**: TLE is 0.2 day(s) old
-- **STARLINK-1008**: TLE is 0.5 day(s) old
-- **STARLINK-1012**: TLE is 0.4 day(s) old
-- **CARTOSAT-3**: TLE is 0.2 day(s) old
-- **GAOFEN-12 01**: TLE is 0.1 day(s) old
-- **CSG-1**: TLE is 0.2 day(s) old
-- **ONEWEB-0013**: TLE is 1.3 day(s) old
-- **SAOCOM 1B**: TLE is 0.2 day(s) old
+- **GAOFEN-11 01**: TLE is 0.4 day(s) old
+- **ICESAT-2**: TLE is 0.4 day(s) old
+- **SAOCOM 1A**: TLE is 0.3 day(s) old
+- **H-2A R/B**: TLE is 0.5 day(s) old
+- **METOP-C**: TLE is 0.4 day(s) old
+- **HYSIS**: TLE is 0.4 day(s) old
+- **KAZSTSAT**: TLE is 0.7 day(s) old
+- **SKYSAT-C12**: TLE is 0.8 day(s) old
+- **GEO-KOMPSAT-2A**: TLE is 1.3 day(s) old
+- **SAUDISAT 5A**: TLE is 0.3 day(s) old
+- **SAUDISAT 5B**: TLE is 0.3 day(s) old
+- **ONEWEB-0012**: TLE is 0.7 day(s) old
+- **METEOR-M2 2**: TLE is 0.4 day(s) old
+- **GAOFEN-10R**: TLE is 0.4 day(s) old
+- **STARLINK-1008**: TLE is 0.4 day(s) old
+- **STARLINK-1012**: TLE is 0.5 day(s) old
+- **CARTOSAT-3**: TLE is 0.4 day(s) old
+- **GAOFEN-12 01**: TLE is 0.4 day(s) old
+- **CSG-1**: TLE is 0.4 day(s) old
+- **ONEWEB-0013**: TLE is 0.7 day(s) old
+- **SAOCOM 1B**: TLE is 0.4 day(s) old
 - **NEMO-HD**: TLE is 0.4 day(s) old
 - **SALSAT**: TLE is 0.4 day(s) old
-- **SENTINEL-6A**: TLE is 0.7 day(s) old
-- **ARKTIKA-M 1**: TLE is 0.5 day(s) old
-- **CAS500-1**: TLE is 0.2 day(s) old
-- **GAOFEN-12 02**: TLE is 0.2 day(s) old
-- **PLEIADES NEO 3**: TLE is 0.2 day(s) old
-- **LEMUR-2-AMANDA-SVANTE**: TLE is 0.2 day(s) old
-- **CSS (TIANHE)**: TLE is 0.2 day(s) old
-- **COSMOS 2550**: TLE is 0.9 day(s) old
+- **SENTINEL-6A**: TLE is 0.5 day(s) old
+- **ARKTIKA-M 1**: TLE is 0.8 day(s) old
+- **CAS500-1**: TLE is 0.4 day(s) old
+- **GAOFEN-12 02**: TLE is 0.4 day(s) old
+- **PLEIADES NEO 3**: TLE is 0.4 day(s) old
+- **LEMUR-2-AMANDA-SVANTE**: TLE is 0.4 day(s) old
+- **CSS (TIANHE)**: TLE is 0.5 day(s) old
+- **COSMOS 2550**: TLE is 1.2 day(s) old
 - **FENGYUN 3E**: TLE is 0.4 day(s) old
-- **ISS (NAUKA)**: TLE is 0.6 day(s) old
-- **PLEIADES NEO 4**: TLE is 0.2 day(s) old
-- **LANDSAT 9**: TLE is 0.7 day(s) old
-- **IXPE**: TLE is 0.2 day(s) old
-- **CSG-2**: TLE is 0.2 day(s) old
+- **ISS (NAUKA)**: TLE is 0.5 day(s) old
+- **PLEIADES NEO 4**: TLE is 0.3 day(s) old
+- **LANDSAT 9**: TLE is 0.5 day(s) old
+- **IXPE**: TLE is 0.3 day(s) old
+- **CSG-2**: TLE is 0.4 day(s) old
 - **GOES 18**: TLE is 0.4 day(s) old
-- **CZ-2C R/B**: TLE is 0.3 day(s) old
-- **GAOFEN-12 03**: TLE is 0.5 day(s) old
+- **CZ-2C R/B**: TLE is 0.6 day(s) old
+- **GAOFEN-12 03**: TLE is 0.4 day(s) old
 - **CSS (WENTIAN)**: TLE is 0.5 day(s) old
-- **GSLV R/B**: TLE is 0.9 day(s) old
-- **CSS (MENGTIAN)**: TLE is 0.2 day(s) old
-- **NOAA 21 (JPSS-2)**: TLE is 0.2 day(s) old
-- **METEOSAT-12 (MTG-I1)**: TLE is 0.2 day(s) old
-- **SWOT**: TLE is 0.2 day(s) old
-- **TIANMU-1 03**: TLE is 0.2 day(s) old
-- **TIANMU-1 04**: TLE is 0.2 day(s) old
-- **TIANMU-1 05**: TLE is 0.2 day(s) old
-- **TIANMU-1 06**: TLE is 0.2 day(s) old
-- **FENGYUN 3G**: TLE is 0.2 day(s) old
-- **LEMUR-2-EMBRIONOVIS**: TLE is 0.2 day(s) old
-- **METEOR-M2 3**: TLE is 0.2 day(s) old
-- **LEMUR-2-DEVERILL-M-T**: TLE is 0.9 day(s) old
-- **TIANMU-1 07**: TLE is 0.2 day(s) old
-- **TIANMU-1 08**: TLE is 0.2 day(s) old
-- **TIANMU-1 09**: TLE is 0.2 day(s) old
-- **TIANMU-1 10**: TLE is 0.2 day(s) old
+- **GSLV R/B**: TLE is 0.5 day(s) old
+- **CSS (MENGTIAN)**: TLE is 0.5 day(s) old
+- **NOAA 21 (JPSS-2)**: TLE is 0.4 day(s) old
+- **METEOSAT-12 (MTG-I1)**: TLE is 0.5 day(s) old
+- **SWOT**: TLE is 0.4 day(s) old
+- **TIANMU-1 03**: TLE is 0.4 day(s) old
+- **TIANMU-1 04**: TLE is 0.4 day(s) old
+- **TIANMU-1 05**: TLE is 0.4 day(s) old
+- **TIANMU-1 06**: TLE is 0.4 day(s) old
+- **FENGYUN 3G**: TLE is 0.4 day(s) old
+- **LEMUR-2-EMBRIONOVIS**: TLE is 0.5 day(s) old
+- **METEOR-M2 3**: TLE is 0.4 day(s) old
+- **LEMUR-2-DEVERILL-M-T**: TLE is 0.5 day(s) old
+- **TIANMU-1 07**: TLE is 0.4 day(s) old
+- **TIANMU-1 08**: TLE is 0.3 day(s) old
+- **TIANMU-1 09**: TLE is 0.4 day(s) old
+- **TIANMU-1 10**: TLE is 0.4 day(s) old
 - **FENGYUN 3F**: TLE is 0.4 day(s) old
 - **GAOFEN-12 04**: TLE is 0.4 day(s) old
 - **XRISM**: TLE is 0.7 day(s) old
-- **LEMUR-2-BASS**: TLE is 0.7 day(s) old
-- **FLOCK 4Q-16**: TLE is 1.1 day(s) old
-- **PELICAN-1**: TLE is 1.1 day(s) old
-- **FLOCK 4Q-4**: TLE is 0.2 day(s) old
-- **LEMUR-2-JK0903EM1407**: TLE is 0.3 day(s) old
-- **LEMUR-2-MJR092620**: TLE is 1.1 day(s) old
-- **ARKTIKA-M 2**: TLE is 0.7 day(s) old
-- **TIANMU-1 11**: TLE is 0.5 day(s) old
+- **LEMUR-2-BASS**: TLE is 1.0 day(s) old
+- **FLOCK 4Q-16**: TLE is 0.5 day(s) old
+- **PELICAN-1**: TLE is 1.4 day(s) old
+- **FLOCK 4Q-4**: TLE is 0.4 day(s) old
+- **LEMUR-2-JK0903EM1407**: TLE is 0.4 day(s) old
+- **LEMUR-2-MJR092620**: TLE is 0.5 day(s) old
+- **ARKTIKA-M 2**: TLE is 1.0 day(s) old
+- **TIANMU-1 11**: TLE is 0.4 day(s) old
 - **TIANMU-1 12**: TLE is 0.4 day(s) old
-- **TIANMU-1 13**: TLE is 0.4 day(s) old
-- **TIANMU-1 14**: TLE is 0.4 day(s) old
-- **TIANMU-1 19**: TLE is 0.2 day(s) old
-- **TIANMU-1 20**: TLE is 0.2 day(s) old
-- **TIANMU-1 21**: TLE is 0.2 day(s) old
-- **TIANMU-1 22**: TLE is 0.2 day(s) old
-- **TIANMU-1 15**: TLE is 0.2 day(s) old
-- **TIANMU-1 16**: TLE is 0.2 day(s) old
-- **TIANMU-1 17**: TLE is 0.1 day(s) old
-- **TIANMU-1 18**: TLE is 0.2 day(s) old
-- **LEMUR-2-NIMBUS2000**: TLE is 0.3 day(s) old
-- **LEMUR-2-VALHALLA**: TLE is 0.3 day(s) old
-- **LEMUR-2-CAEL**: TLE is 0.3 day(s) old
-- **INSAT-3DS**: TLE is 0.2 day(s) old
-- **METEOR-M2 4**: TLE is 2.2 day(s) old
-- **PARS 1**: TLE is 0.2 day(s) old
-- **LEMUR-2-JOHNNYTRUONG**: TLE is 0.9 day(s) old
-- **RESURS-P 4**: TLE is 0.2 day(s) old
-- **WSF-M**: TLE is 1.3 day(s) old
-- **ACS3**: TLE is 0.3 day(s) old
+- **TIANMU-1 13**: TLE is 0.3 day(s) old
+- **TIANMU-1 14**: TLE is 0.3 day(s) old
+- **TIANMU-1 19**: TLE is 0.4 day(s) old
+- **TIANMU-1 20**: TLE is 0.4 day(s) old
+- **TIANMU-1 21**: TLE is 0.4 day(s) old
+- **TIANMU-1 22**: TLE is 0.4 day(s) old
+- **TIANMU-1 15**: TLE is 0.4 day(s) old
+- **TIANMU-1 16**: TLE is 0.4 day(s) old
+- **TIANMU-1 17**: TLE is 0.4 day(s) old
+- **TIANMU-1 18**: TLE is 0.4 day(s) old
+- **LEMUR-2-NIMBUS2000**: TLE is 0.6 day(s) old
+- **LEMUR-2-VALHALLA**: TLE is 0.6 day(s) old
+- **LEMUR-2-CAEL**: TLE is 0.6 day(s) old
+- **INSAT-3DS**: TLE is 0.4 day(s) old
+- **METEOR-M2 4**: TLE is 2.5 day(s) old
+- **PARS 1**: TLE is 0.4 day(s) old
+- **LEMUR-2-JOHNNYTRUONG**: TLE is 0.5 day(s) old
+- **RESURS-P 4**: TLE is 0.4 day(s) old
+- **WSF-M**: TLE is 0.4 day(s) old
+- **ACS3**: TLE is 0.6 day(s) old
 - **LEGION 1**: TLE is 0.4 day(s) old
 - **LEGION 2**: TLE is 0.5 day(s) old
 - **GOES 19**: TLE is 0.5 day(s) old
-- **ALOS-4 (DAICHI-4)**: TLE is 0.1 day(s) old
-- **LEGION 3**: TLE is 0.2 day(s) old
-- **LEGION 4**: TLE is 0.2 day(s) old
-- **LEMUR-2-TOMATOKECHUP**: TLE is 0.9 day(s) old
-- **FLOCK 4BE-18**: TLE is 1.4 day(s) old
-- **FLOCK 4BE-7**: TLE is 0.9 day(s) old
-- **FLOCK 4BE-36**: TLE is 0.8 day(s) old
-- **FLOCK 4BE-25**: TLE is 1.4 day(s) old
-- **FLOCK 4BE-23**: TLE is 0.9 day(s) old
-- **FLOCK 4BE-17**: TLE is 0.4 day(s) old
-- **FLOCK 4BE-22**: TLE is 0.8 day(s) old
+- **ALOS-4 (DAICHI-4)**: TLE is 0.4 day(s) old
+- **LEGION 3**: TLE is 0.4 day(s) old
+- **LEGION 4**: TLE is 0.5 day(s) old
+- **LEMUR-2-TOMATOKECHUP**: TLE is 1.2 day(s) old
+- **FLOCK 4BE-18**: TLE is 1.7 day(s) old
+- **FLOCK 4BE-7**: TLE is 1.2 day(s) old
+- **FLOCK 4BE-36**: TLE is 1.2 day(s) old
+- **FLOCK 4BE-25**: TLE is 0.6 day(s) old
+- **FLOCK 4BE-23**: TLE is 0.5 day(s) old
+- **FLOCK 4BE-17**: TLE is 0.6 day(s) old
+- **FLOCK 4BE-22**: TLE is 1.2 day(s) old
 - **FLOCK 4BE-34**: TLE is 0.4 day(s) old
-- **FLOCK 4BE-32**: TLE is 0.7 day(s) old
-- **FLOCK 4BE-11**: TLE is 0.7 day(s) old
-- **FLOCK 4BE-24**: TLE is 0.7 day(s) old
-- **TANAGER-1**: TLE is 1.1 day(s) old
-- **FLOCK 4BE-13**: TLE is 0.9 day(s) old
-- **FLOCK 4BE-27**: TLE is 0.7 day(s) old
+- **FLOCK 4BE-32**: TLE is 1.0 day(s) old
+- **FLOCK 4BE-11**: TLE is 1.0 day(s) old
+- **FLOCK 4BE-24**: TLE is 1.0 day(s) old
+- **TANAGER-1**: TLE is 1.5 day(s) old
+- **FLOCK 4BE-13**: TLE is 1.2 day(s) old
+- **FLOCK 4BE-27**: TLE is 1.0 day(s) old
 - **FLOCK 4BE-9**: TLE is 0.4 day(s) old
-- **FLOCK 4BE-6**: TLE is 0.9 day(s) old
-- **FLOCK 4BE-14**: TLE is 1.4 day(s) old
-- **FLOCK 4BE-1**: TLE is 1.1 day(s) old
-- **FLOCK 4BE-28**: TLE is 1.4 day(s) old
-- **LEMUR-2-STELLA**: TLE is 0.7 day(s) old
-- **LEMUR-2-MARHISYAM**: TLE is 0.9 day(s) old
-- **FLOCK 4BE-5**: TLE is 0.4 day(s) old
-- **FLOCK 4BE-3**: TLE is 0.4 day(s) old
-- **FLOCK 4BE-19**: TLE is 0.4 day(s) old
-- **LEMUR-2-AHMED-ASRAR**: TLE is 0.9 day(s) old
-- **LEMUR-2-LLOYD**: TLE is 0.2 day(s) old
-- **LEMUR-2-SQUIRRELCOMM**: TLE is 0.6 day(s) old
-- **LEMUR-2-SIERRINI**: TLE is 0.2 day(s) old
-- **SENTINEL-2C**: TLE is 0.2 day(s) old
-- **SPACEMOBILE-003**: TLE is 0.8 day(s) old
-- **SPACEMOBILE-005**: TLE is 2.2 day(s) old
-- **SPACEMOBILE-001**: TLE is 0.2 day(s) old
-- **SPACEMOBILE-002**: TLE is 0.9 day(s) old
-- **SPACEMOBILE-004**: TLE is 0.9 day(s) old
-- **IONOSFERA-M 1**: TLE is 0.2 day(s) old
-- **IONOSFERA-M 2**: TLE is 0.2 day(s) old
-- **FLOCK 4G-8**: TLE is 0.6 day(s) old
-- **FLOCK 4G-9**: TLE is 0.8 day(s) old
-- **FLOCK 4G-7**: TLE is 0.2 day(s) old
-- **FLOCK 4G-12**: TLE is 0.2 day(s) old
-- **FLOCK 4G-11**: TLE is 0.4 day(s) old
-- **PELICAN-2**: TLE is 0.2 day(s) old
-- **FLOCK 4G-26**: TLE is 0.6 day(s) old
-- **FLOCK 4G-28**: TLE is 0.9 day(s) old
-- **FLOCK 4G-24**: TLE is 0.2 day(s) old
-- **FLOCK 4G-3**: TLE is 0.6 day(s) old
-- **FLOCK 4G-27**: TLE is 0.2 day(s) old
-- **FLOCK 4G-29**: TLE is 0.2 day(s) old
-- **FLOCK 4G-22**: TLE is 0.2 day(s) old
-- **FLOCK 4G-25**: TLE is 1.1 day(s) old
-- **FLOCK 4G-23**: TLE is 1.2 day(s) old
-- **FLOCK 4G-21**: TLE is 0.2 day(s) old
-- **FLOCK 4G-31**: TLE is 0.2 day(s) old
-- **FLOCK 4G-4**: TLE is 0.2 day(s) old
-- **FLOCK 4G-6**: TLE is 0.2 day(s) old
-- **FLOCK 4G-2**: TLE is 0.2 day(s) old
-- **FLOCK 4G-5**: TLE is 0.9 day(s) old
-- **FLOCK 4G-1**: TLE is 0.5 day(s) old
-- **FLOCK 4G-14**: TLE is 0.2 day(s) old
-- **FLOCK 4G-10**: TLE is 0.4 day(s) old
-- **FLOCK 4G-36**: TLE is 0.2 day(s) old
-- **FLOCK 4G-15**: TLE is 0.2 day(s) old
-- **FLOCK 4G-30**: TLE is 0.6 day(s) old
-- **FLOCK 4G-18**: TLE is 0.2 day(s) old
-- **FLOCK 4G-17**: TLE is 0.5 day(s) old
-- **FLOCK 4G-33**: TLE is 0.7 day(s) old
-- **LEMUR-2-WILSON**: TLE is 1.2 day(s) old
+- **FLOCK 4BE-6**: TLE is 0.7 day(s) old
+- **FLOCK 4BE-14**: TLE is 1.7 day(s) old
+- **FLOCK 4BE-1**: TLE is 0.6 day(s) old
+- **FLOCK 4BE-28**: TLE is 0.6 day(s) old
+- **LEMUR-2-STELLA**: TLE is 0.5 day(s) old
+- **LEMUR-2-MARHISYAM**: TLE is 1.2 day(s) old
+- **FLOCK 4BE-5**: TLE is 0.7 day(s) old
+- **FLOCK 4BE-3**: TLE is 0.5 day(s) old
+- **FLOCK 4BE-19**: TLE is 0.7 day(s) old
+- **LEMUR-2-AHMED-ASRAR**: TLE is 0.4 day(s) old
+- **LEMUR-2-LLOYD**: TLE is 0.5 day(s) old
+- **LEMUR-2-SQUIRRELCOMM**: TLE is 0.9 day(s) old
+- **LEMUR-2-SIERRINI**: TLE is 0.4 day(s) old
+- **SENTINEL-2C**: TLE is 0.5 day(s) old
+- **SPACEMOBILE-003**: TLE is 1.2 day(s) old
+- **SPACEMOBILE-005**: TLE is 0.5 day(s) old
+- **SPACEMOBILE-001**: TLE is 0.5 day(s) old
+- **SPACEMOBILE-002**: TLE is 1.2 day(s) old
+- **SPACEMOBILE-004**: TLE is 1.2 day(s) old
+- **IONOSFERA-M 1**: TLE is 0.4 day(s) old
+- **IONOSFERA-M 2**: TLE is 0.4 day(s) old
+- **FLOCK 4G-8**: TLE is 0.5 day(s) old
+- **FLOCK 4G-9**: TLE is 0.5 day(s) old
+- **FLOCK 4G-7**: TLE is 0.5 day(s) old
+- **FLOCK 4G-12**: TLE is 0.4 day(s) old
+- **FLOCK 4G-11**: TLE is 0.5 day(s) old
+- **PELICAN-2**: TLE is 0.4 day(s) old
+- **FLOCK 4G-26**: TLE is 0.5 day(s) old
+- **FLOCK 4G-28**: TLE is 0.5 day(s) old
+- **FLOCK 4G-24**: TLE is 0.5 day(s) old
+- **FLOCK 4G-3**: TLE is 0.9 day(s) old
+- **FLOCK 4G-27**: TLE is 0.5 day(s) old
+- **FLOCK 4G-29**: TLE is 0.5 day(s) old
+- **FLOCK 4G-22**: TLE is 0.5 day(s) old
+- **FLOCK 4G-25**: TLE is 0.5 day(s) old
+- **FLOCK 4G-23**: TLE is 0.4 day(s) old
+- **FLOCK 4G-21**: TLE is 0.5 day(s) old
+- **FLOCK 4G-31**: TLE is 0.5 day(s) old
+- **FLOCK 4G-4**: TLE is 0.5 day(s) old
+- **FLOCK 4G-6**: TLE is 0.5 day(s) old
+- **FLOCK 4G-2**: TLE is 0.5 day(s) old
+- **FLOCK 4G-5**: TLE is 1.2 day(s) old
+- **FLOCK 4G-1**: TLE is 0.8 day(s) old
+- **FLOCK 4G-14**: TLE is 0.5 day(s) old
+- **FLOCK 4G-10**: TLE is 0.5 day(s) old
+- **FLOCK 4G-36**: TLE is 0.5 day(s) old
+- **FLOCK 4G-15**: TLE is 0.5 day(s) old
+- **FLOCK 4G-30**: TLE is 0.4 day(s) old
+- **FLOCK 4G-18**: TLE is 0.5 day(s) old
+- **FLOCK 4G-17**: TLE is 0.9 day(s) old
+- **FLOCK 4G-33**: TLE is 0.5 day(s) old
+- **LEMUR-2-WILSON**: TLE is 0.5 day(s) old
 - **LEMUR-2-STAR-FOX**: TLE is 0.5 day(s) old
-- **LEMUR-2-ARIANNA**: TLE is 0.4 day(s) old
-- **LEMUR-2-ALISIA**: TLE is 0.4 day(s) old
-- **LEMUR-2-ROUNDTRIPPER**: TLE is 0.9 day(s) old
+- **LEMUR-2-ARIANNA**: TLE is 0.5 day(s) old
+- **LEMUR-2-ALISIA**: TLE is 0.6 day(s) old
+- **LEMUR-2-ROUNDTRIPPER**: TLE is 0.4 day(s) old
 - **LEMUR-2-MYNAMEISJEFF**: TLE is 0.5 day(s) old
-- **PRSC-EO1**: TLE is 1.1 day(s) old
-- **LEMUR-2-LEIA-PHILIP**: TLE is 0.2 day(s) old
-- **LEMUR-2-LIA-MARTIN**: TLE is 0.2 day(s) old
-- **LEMUR-2-DELOITTE-1**: TLE is 0.2 day(s) old
-- **LEMUR-2-EMERSONROSE**: TLE is 0.2 day(s) old
-- **LEMUR-2-MARACHE-FRAN**: TLE is 0.2 day(s) old
-- **LEMUR-2-THEFALCONER**: TLE is 0.2 day(s) old
-- **LEMUR-2-UNTITLED-SC**: TLE is 0.1 day(s) old
-- **LEMUR-2-ESPERANZA**: TLE is 0.2 day(s) old
-- **LEMUR-2-KREMPEL-BRO2**: TLE is 0.5 day(s) old
-- **LEMUR-2-THERMORAPTOR**: TLE is 0.2 day(s) old
-- **LEMUR-2-NEUROSPICY**: TLE is 1.0 day(s) old
-- **LEMUR-2-TILLINFINITY**: TLE is 0.2 day(s) old
-- **LEMUR-2-KREMPEL-BRO1**: TLE is 0.2 day(s) old
-- **LEMUR-2-LANGER2SPACE**: TLE is 0.2 day(s) old
-- **LEMUR-2-BALTO**: TLE is 0.2 day(s) old
-- **BIOMASS**: TLE is 1.4 day(s) old
-- **LEMUR-2-KRISH**: TLE is 0.8 day(s) old
-- **LEMUR-2-HUBBLE-4**: TLE is 0.8 day(s) old
-- **LEMUR-2-SEJONG-2**: TLE is 0.2 day(s) old
-- **GOSAT-GW (IBUKI GW)**: TLE is 0.2 day(s) old
-- **MTG-S1**: TLE is 0.2 day(s) old
-- **LEMUR-2-HUBBLE-5**: TLE is 0.2 day(s) old
-- **LEMUR-2-KARENDARRELL**: TLE is 1.1 day(s) old
+- **PRSC-EO1**: TLE is 1.4 day(s) old
+- **LEMUR-2-LEIA-PHILIP**: TLE is 0.5 day(s) old
+- **LEMUR-2-LIA-MARTIN**: TLE is 0.5 day(s) old
+- **LEMUR-2-DELOITTE-1**: TLE is 0.5 day(s) old
+- **LEMUR-2-EMERSONROSE**: TLE is 0.5 day(s) old
+- **LEMUR-2-MARACHE-FRAN**: TLE is 0.5 day(s) old
+- **LEMUR-2-THEFALCONER**: TLE is 0.5 day(s) old
+- **LEMUR-2-UNTITLED-SC**: TLE is 0.5 day(s) old
+- **LEMUR-2-ESPERANZA**: TLE is 0.5 day(s) old
+- **LEMUR-2-KREMPEL-BRO2**: TLE is 0.8 day(s) old
+- **LEMUR-2-THERMORAPTOR**: TLE is 0.4 day(s) old
+- **LEMUR-2-NEUROSPICY**: TLE is 1.3 day(s) old
+- **LEMUR-2-TILLINFINITY**: TLE is 0.5 day(s) old
+- **LEMUR-2-KREMPEL-BRO1**: TLE is 0.5 day(s) old
+- **LEMUR-2-LANGER2SPACE**: TLE is 0.5 day(s) old
+- **LEMUR-2-BALTO**: TLE is 0.5 day(s) old
+- **BIOMASS**: TLE is 0.7 day(s) old
+- **LEMUR-2-KRISH**: TLE is 1.1 day(s) old
+- **LEMUR-2-HUBBLE-4**: TLE is 1.1 day(s) old
+- **LEMUR-2-SEJONG-2**: TLE is 0.4 day(s) old
+- **GOSAT-GW (IBUKI GW)**: TLE is 0.4 day(s) old
+- **MTG-S1**: TLE is 0.5 day(s) old
+- **LEMUR-2-HUBBLE-5**: TLE is 0.6 day(s) old
+- **LEMUR-2-KARENDARRELL**: TLE is 0.4 day(s) old
 - **IONOSFERA-M 3**: TLE is 0.4 day(s) old
-- **IONOSFERA-M 4**: TLE is 0.5 day(s) old
-- **MICROCARB**: TLE is 1.4 day(s) old
-- **CO3D 3**: TLE is 0.2 day(s) old
-- **CO3D 4**: TLE is 0.2 day(s) old
+- **IONOSFERA-M 4**: TLE is 0.4 day(s) old
+- **MICROCARB**: TLE is 1.7 day(s) old
+- **CO3D 3**: TLE is 0.5 day(s) old
+- **CO3D 4**: TLE is 0.4 day(s) old
 - **CO3D 2**: TLE is 0.4 day(s) old
-- **CO3D 1**: TLE is 0.2 day(s) old
-- **PRSC-S1**: TLE is 0.2 day(s) old
-- **METOP-SGA1**: TLE is 0.7 day(s) old
-- **PELICAN-3**: TLE is 1.6 day(s) old
-- **PELICAN-4**: TLE is 0.9 day(s) old
-- **LEMUR-2-LUCILLE-ROSE**: TLE is 1.3 day(s) old
-- **FENGYUN 3H**: TLE is 1.1 day(s) old
-- **CZ-8A R/B**: TLE is 0.8 day(s) old
-- **LEMUR-2-AFFIE-WAUWIE**: TLE is 0.9 day(s) old
-- **SENTINEL-6B**: TLE is 0.7 day(s) old
-- **SZ-21 MODULE**: TLE is 0.8 day(s) old
-- **CAS500-3**: TLE is 0.9 day(s) old
-- **PELICAN-5**: TLE is 0.7 day(s) old
-- **OTTER SDM**: TLE is 0.2 day(s) old
-- **LEMUR-2-STAS-GORBUK**: TLE is 0.4 day(s) old
-- **PELICAN-6**: TLE is 0.2 day(s) old
-- **FLOCK 4H-1**: TLE is 0.2 day(s) old
-- **FLOCK 4H-2**: TLE is 0.2 day(s) old
-- **FLOCK 4H-3**: TLE is 0.7 day(s) old
-- **FLOCK 4H-4**: TLE is 0.2 day(s) old
-- **FLOCK 4H-5**: TLE is 0.2 day(s) old
-- **FLOCK 4H-6**: TLE is 0.2 day(s) old
-- **FLOCK 4H-7**: TLE is 0.2 day(s) old
-- **FLOCK 4H-8**: TLE is 0.2 day(s) old
-- **FLOCK 4H-9**: TLE is 0.2 day(s) old
-- **FLOCK 4H-10**: TLE is 0.2 day(s) old
-- **FLOCK 4H-12**: TLE is 0.2 day(s) old
-- **FLOCK 4H-13**: TLE is 0.2 day(s) old
-- **FLOCK 4H-14**: TLE is 0.2 day(s) old
-- **FLOCK 4H-15**: TLE is 0.2 day(s) old
-- **FLOCK 4H-16**: TLE is 0.2 day(s) old
-- **FLOCK 4H-18**: TLE is 0.2 day(s) old
-- **FLOCK 4H-19**: TLE is 0.2 day(s) old
-- **FLOCK 4H-20**: TLE is 0.2 day(s) old
-- **FLOCK 4H-21**: TLE is 0.2 day(s) old
-- **FLOCK 4H-22**: TLE is 0.2 day(s) old
-- **FLOCK 4H-23**: TLE is 0.9 day(s) old
-- **FLOCK 4H-24**: TLE is 0.2 day(s) old
-- **FLOCK 4H-25**: TLE is 0.4 day(s) old
-- **FLOCK 4H-26**: TLE is 0.2 day(s) old
-- **FLOCK 4H-27**: TLE is 1.2 day(s) old
-- **FLOCK 4H-29**: TLE is 0.9 day(s) old
-- **FLOCK 4H-30**: TLE is 1.2 day(s) old
-- **FLOCK 4H-31**: TLE is 0.9 day(s) old
-- **FLOCK 4H-32**: TLE is 0.9 day(s) old
-- **FLOCK 4H-33**: TLE is 0.7 day(s) old
-- **FLOCK 4H-34**: TLE is 0.9 day(s) old
-- **FLOCK 4H-35**: TLE is 0.9 day(s) old
-- **FLOCK 4H-36**: TLE is 0.9 day(s) old
-- **LEMUR-2-TEODOR**: TLE is 0.2 day(s) old
-- **LEMUR-2-LAILA**: TLE is 0.2 day(s) old
-- **LEMUR-2-CELIJO-SB-PK**: TLE is 0.2 day(s) old
-- **LEMUR-2-FINNIAN**: TLE is 0.2 day(s) old
-- **LEMUR-2-STARLIGHT**: TLE is 0.2 day(s) old
-- **LEMUR-2-TARTIFLETTE**: TLE is 0.2 day(s) old
-- **LEMUR-2-VUKASIN**: TLE is 0.2 day(s) old
-- **LEMUR-2-HOTSPUR-TOM**: TLE is 0.2 day(s) old
-- **LEMUR-2-MYRA**: TLE is 0.2 day(s) old
-- **DUPLEX**: TLE is 0.2 day(s) old
-- **SPACEMOBILE-006**: TLE is 0.8 day(s) old
-- **CSG-3**: TLE is 0.9 day(s) old
-- **LEMUR-2 FIKRETDENGIZ**: TLE is 0.9 day(s) old
-- **DCUBED-1 (ARAQYS-D1)**: TLE is 0.9 day(s) old
-- **LEMUR-2-MARIO-SOUSA**: TLE is 0.9 day(s) old
-- **LEMUR-2-SONNENBLUME**: TLE is 1.0 day(s) old
-- **LEMUR-2-WOBLER**: TLE is 0.9 day(s) old
-- **LEMUR-2-GRAM-E-SUE**: TLE is 0.9 day(s) old
-- **LEMUR-2-KATIE**: TLE is 0.9 day(s) old
-- **LEMUR-2-HCS-BAZUS**: TLE is 0.6 day(s) old
-- **KNACKSAT-2**: TLE is 1.2 day(s) old
-- **PRSC-E03**: TLE is 0.8 day(s) old
-- **PROGRESS-MS 34**: TLE is 0.6 day(s) old
-- **CAS500-2**: TLE is 0.9 day(s) old
-- **EDDA-1**: TLE is 2.9 day(s) old
-- **PELICAN-8**: TLE is 0.9 day(s) old
-- **PELICAN-9**: TLE is 0.7 day(s) old
+- **CO3D 1**: TLE is 0.5 day(s) old
+- **PRSC-S1**: TLE is 0.4 day(s) old
+- **METOP-SGA1**: TLE is 1.0 day(s) old
+- **PELICAN-3**: TLE is 1.9 day(s) old
+- **PELICAN-4**: TLE is 1.2 day(s) old
+- **LEMUR-2-LUCILLE-ROSE**: TLE is 0.6 day(s) old
+- **FENGYUN 3H**: TLE is 0.5 day(s) old
+- **CZ-8A R/B**: TLE is 0.4 day(s) old
+- **LEMUR-2-AFFIE-WAUWIE**: TLE is 1.2 day(s) old
+- **SENTINEL-6B**: TLE is 0.4 day(s) old
+- **SZ-21 MODULE**: TLE is 0.5 day(s) old
+- **CAS500-3**: TLE is 0.4 day(s) old
+- **PELICAN-5**: TLE is 0.5 day(s) old
+- **OTTER SDM**: TLE is 0.5 day(s) old
+- **LEMUR-2-STAS-GORBUK**: TLE is 0.5 day(s) old
+- **PELICAN-6**: TLE is 0.5 day(s) old
+- **FLOCK 4H-1**: TLE is 0.5 day(s) old
+- **FLOCK 4H-2**: TLE is 0.5 day(s) old
+- **FLOCK 4H-3**: TLE is 1.0 day(s) old
+- **FLOCK 4H-4**: TLE is 0.5 day(s) old
+- **FLOCK 4H-5**: TLE is 0.5 day(s) old
+- **FLOCK 4H-6**: TLE is 0.5 day(s) old
+- **FLOCK 4H-7**: TLE is 0.5 day(s) old
+- **FLOCK 4H-8**: TLE is 0.5 day(s) old
+- **FLOCK 4H-9**: TLE is 0.5 day(s) old
+- **FLOCK 4H-10**: TLE is 0.5 day(s) old
+- **FLOCK 4H-12**: TLE is 0.5 day(s) old
+- **FLOCK 4H-13**: TLE is 0.5 day(s) old
+- **FLOCK 4H-14**: TLE is 0.5 day(s) old
+- **FLOCK 4H-15**: TLE is 0.5 day(s) old
+- **FLOCK 4H-16**: TLE is 0.5 day(s) old
+- **FLOCK 4H-18**: TLE is 0.5 day(s) old
+- **FLOCK 4H-19**: TLE is 0.5 day(s) old
+- **FLOCK 4H-20**: TLE is 0.5 day(s) old
+- **FLOCK 4H-21**: TLE is 0.5 day(s) old
+- **FLOCK 4H-22**: TLE is 0.5 day(s) old
+- **FLOCK 4H-23**: TLE is 1.2 day(s) old
+- **FLOCK 4H-24**: TLE is 0.5 day(s) old
+- **FLOCK 4H-25**: TLE is 0.7 day(s) old
+- **FLOCK 4H-26**: TLE is 0.5 day(s) old
+- **FLOCK 4H-27**: TLE is 0.5 day(s) old
+- **FLOCK 4H-29**: TLE is 0.5 day(s) old
+- **FLOCK 4H-30**: TLE is 0.5 day(s) old
+- **FLOCK 4H-31**: TLE is 0.5 day(s) old
+- **FLOCK 4H-32**: TLE is 0.5 day(s) old
+- **FLOCK 4H-33**: TLE is 0.5 day(s) old
+- **FLOCK 4H-34**: TLE is 0.5 day(s) old
+- **FLOCK 4H-35**: TLE is 0.5 day(s) old
+- **FLOCK 4H-36**: TLE is 0.6 day(s) old
+- **LEMUR-2-TEODOR**: TLE is 0.5 day(s) old
+- **LEMUR-2-LAILA**: TLE is 0.5 day(s) old
+- **LEMUR-2-CELIJO-SB-PK**: TLE is 0.5 day(s) old
+- **LEMUR-2-FINNIAN**: TLE is 0.5 day(s) old
+- **LEMUR-2-STARLIGHT**: TLE is 0.5 day(s) old
+- **LEMUR-2-TARTIFLETTE**: TLE is 0.5 day(s) old
+- **LEMUR-2-VUKASIN**: TLE is 0.5 day(s) old
+- **LEMUR-2-HOTSPUR-TOM**: TLE is 0.5 day(s) old
+- **LEMUR-2-MYRA**: TLE is 0.5 day(s) old
+- **DUPLEX**: TLE is 0.5 day(s) old
+- **SPACEMOBILE-006**: TLE is 0.5 day(s) old
+- **CSG-3**: TLE is 0.4 day(s) old
+- **LEMUR-2 FIKRETDENGIZ**: TLE is 1.2 day(s) old
+- **DCUBED-1 (ARAQYS-D1)**: TLE is 1.2 day(s) old
+- **LEMUR-2-MARIO-SOUSA**: TLE is 1.3 day(s) old
+- **LEMUR-2-SONNENBLUME**: TLE is 1.3 day(s) old
+- **LEMUR-2-WOBLER**: TLE is 0.4 day(s) old
+- **LEMUR-2-GRAM-E-SUE**: TLE is 0.4 day(s) old
+- **LEMUR-2-KATIE**: TLE is 1.2 day(s) old
+- **LEMUR-2-HCS-BAZUS**: TLE is 0.4 day(s) old
+- **KNACKSAT-2**: TLE is 0.5 day(s) old
+- **PRSC-E03**: TLE is 0.4 day(s) old
+- **PROGRESS-MS 34**: TLE is 0.5 day(s) old
+- **CAS500-2**: TLE is 0.5 day(s) old
+- **EDDA-1**: TLE is 3.2 day(s) old
+- **PELICAN-8**: TLE is 0.5 day(s) old
+- **PELICAN-9**: TLE is 0.5 day(s) old
 - **TIANZHOU-10**: TLE is 0.5 day(s) old
-- **SMILE**: TLE is 2.3 day(s) old
-- **SPACEMOBILE-008**: TLE is 1.0 day(s) old
-- **SPACEMOBILE-009**: TLE is 1.0 day(s) old
-- **SPACEMOBILE-010**: TLE is 1.0 day(s) old
-- **PELICAN-11**: TLE is 2.4 day(s) old
+- **SMILE**: TLE is 2.6 day(s) old
+- **SPACEMOBILE-008**: TLE is 0.4 day(s) old
+- **SPACEMOBILE-009**: TLE is 1.3 day(s) old
+- **SPACEMOBILE-010**: TLE is 1.3 day(s) old
+- **PELICAN-11**: TLE is 2.7 day(s) old
 
 ## Conjunction risk (CelesTrak SOCRATES, filtered to your watchlist)
 No conjunctions involving your watchlist in the current 7-day SOCRATES run.
@@ -750,7 +770,7 @@ No conjunctions involving your watchlist in the current 7-day SOCRATES run.
 - **XMM-NEWTON**: not enough vetted observations yet to judge
 - **TERRA**: only 2/13 recent vetted observations were good (15%) -- worth checking against the TLE-residual signal -- DEGRADED
 - **NAVSTAR 48 (USA 151)**: not enough vetted observations yet to judge
-- **PCSAT (NO-44)**: only 0/5 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal -- DEGRADED
+- **PCSAT (NO-44)**: only 0/7 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal -- DEGRADED
 - **AQUA**: only 1/3 recent vetted observations were good (33%) -- worth checking against the TLE-residual signal -- DEGRADED
 - **NORAD 28485**: not enough vetted observations yet to judge
 - **HINODE (SOLAR-B)**: 12/14 recent vetted observations were good (86%)
@@ -759,8 +779,8 @@ No conjunctions involving your watchlist in the current 7-day SOCRATES run.
 - **FGRST (GLAST)**: not enough vetted observations yet to judge
 - **NOAA 19**: only 0/4 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal -- DEGRADED
 - **SWISSCUBE**: only 0/5 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal -- DEGRADED
-- **BEESAT-1**: 1/1 recent vetted observations were good (100%)
-- **DMSP 5D-3 F18 (USA 210)**: only 0/10 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal -- DEGRADED
+- **BEESAT-1**: 5/6 recent vetted observations were good (83%)
+- **DMSP 5D-3 F18 (USA 210)**: only 0/9 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal -- DEGRADED
 - **POISK**: not enough vetted observations yet to judge
 - **COSMOS 2456 [GLONASS-M]**: not enough vetted observations yet to judge
 - **SDO**: not enough vetted observations yet to judge
@@ -770,7 +790,7 @@ No conjunctions involving your watchlist in the current 7-day SOCRATES run.
 - **NORAD 37849**: only 0/25 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal -- DEGRADED
 - **PLEIADES 1A**: not enough vetted observations yet to judge
 - **NUSTAR**: not enough vetted observations yet to judge
-- **METOP-B**: only 0/4 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal -- DEGRADED
+- **METOP-B**: only 0/3 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal -- DEGRADED
 - **LANDSAT 8**: not enough vetted observations yet to judge
 - **NEOSSAT**: not enough vetted observations yet to judge
 - **GPM-CORE**: only 0/5 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal -- DEGRADED
@@ -782,13 +802,13 @@ No conjunctions involving your watchlist in the current 7-day SOCRATES run.
 - **IRIDIUM 106**: not enough vetted observations yet to judge
 - **IRIDIUM 103**: not enough vetted observations yet to judge
 - **BEIDOU-3 M1**: not enough vetted observations yet to judge
-- **NOAA 20 (JPSS-1)**: only 3/25 recent vetted observations were good (12%) -- worth checking against the TLE-residual signal -- DEGRADED
+- **NOAA 20 (JPSS-1)**: only 3/24 recent vetted observations were good (12%) -- worth checking against the TLE-residual signal -- DEGRADED
 - **ONEWEB-0012**: not enough vetted observations yet to judge
 - **STARLINK-1008**: not enough vetted observations yet to judge
 - **STARLINK-1012**: not enough vetted observations yet to judge
 - **ONEWEB-0013**: not enough vetted observations yet to judge
 - **NORAD 46052**: not enough vetted observations yet to judge
-- **CSS (TIANHE)**: only 0/10 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal -- DEGRADED
+- **CSS (TIANHE)**: only 0/8 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal -- DEGRADED
 - **ISS (NAUKA)**: only 2/8 recent vetted observations were good (25%) -- worth checking against the TLE-residual signal -- DEGRADED
 - **IXPE**: not enough vetted observations yet to judge
 - **GOES 18**: only 1/8 recent vetted observations were good (12%) -- worth checking against the TLE-residual signal -- DEGRADED
