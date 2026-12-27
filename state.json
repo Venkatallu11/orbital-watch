@@ -120276,11 +120276,11 @@
       "norad_id": 7530,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 5,
-      "unvetted_count": 20,
+      "bad_count": 4,
+      "unvetted_count": 21,
       "success_rate": 0.0,
       "is_degraded": true,
-      "reason": "only 0/5 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
+      "reason": "only 0/4 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
     },
     "24278": {
       "norad_id": 24278,
@@ -120386,21 +120386,21 @@
       "norad_id": 35932,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 2,
-      "unvetted_count": 23,
+      "bad_count": 1,
+      "unvetted_count": 24,
       "success_rate": 0.0,
       "is_degraded": false,
-      "reason": "0/2 recent vetted observations were good (0%)"
+      "reason": "0/1 recent vetted observations were good (0%)"
     },
     "35933": {
       "norad_id": 35933,
       "total_observations": 25,
-      "good_count": 1,
-      "bad_count": 2,
-      "unvetted_count": 22,
-      "success_rate": 0.3333333333333333,
-      "is_degraded": true,
-      "reason": "only 1/3 recent vetted observations were good (33%) -- worth checking against the TLE-residual signal"
+      "good_count": 5,
+      "bad_count": 0,
+      "unvetted_count": 20,
+      "success_rate": 1.0,
+      "is_degraded": false,
+      "reason": "5/5 recent vetted observations were good (100%)"
     },
     "36086": {
       "norad_id": 36086,
@@ -121328,10 +121328,10 @@
         "plasma wave measurements from interstellar space"
       ],
       "description": "Voyager 1's cameras were switched off in 1990 after its 'Pale Blue Dot' photo, and NASA has been shutting down its remaining science instruments one by one to conserve its dwindling power supply -- the cosmic ray subsystem was turned off in February 2026 and the low-energy charged particle instrument in April 2026. As of mid-2026, only the magnetometer and Plasma Wave Subsystem are still switched on.",
-      "epoch": "2026-Dec-26 23:14:00.0000",
-      "distance_from_earth_km": 25959827563.22327,
-      "distance_from_earth_au": 173.53072902543173,
-      "speed_km_s": 31.729239824020727
+      "epoch": "2026-Dec-27 03:31:00.0000",
+      "distance_from_earth_km": 25959968994.81285,
+      "distance_from_earth_au": 173.53167443721412,
+      "speed_km_s": 31.69002734572952
     },
     {
       "key": "voyager_2",
@@ -121349,10 +121349,10 @@
         "plasma wave measurements from interstellar space"
       ],
       "description": "Like its twin, Voyager 2's cameras were switched off in 1990. Its plasma science instrument was switched off in October 2024, and its cosmic ray subsystem is scheduled for shutdown in 2026, as NASA conserves its dwindling power supply. Its magnetometer and Plasma Wave Subsystem are still returning real data from interstellar space.",
-      "epoch": "2026-Dec-26 23:14:00.0000",
-      "distance_from_earth_km": 21778806234.06688,
-      "distance_from_earth_au": 145.5823276906232,
-      "speed_km_s": 36.79879613240509
+      "epoch": "2026-Dec-27 03:31:00.0000",
+      "distance_from_earth_km": 21779136404.16413,
+      "distance_from_earth_au": 145.58453474140347,
+      "speed_km_s": 36.77458356729429
     },
     {
       "key": "pioneer_10",
@@ -121364,10 +121364,10 @@
       "instruments": [],
       "data_products": [],
       "description": "Contact with Pioneer 10 was lost in January 2003 -- none of its instruments have reported data since. The distance/speed shown here is NASA/JPL's tracking-based estimate of where it physically is, not something the spacecraft itself is transmitting.",
-      "epoch": "2026-Dec-26 23:14:00.0000",
-      "distance_from_earth_km": 21178910241.51431,
-      "distance_from_earth_au": 141.57227066410584,
-      "speed_km_s": 34.52567749853284
+      "epoch": "2026-Dec-27 03:31:00.0000",
+      "distance_from_earth_km": 21179212281.37416,
+      "distance_from_earth_au": 141.57428967586344,
+      "speed_km_s": 34.55787055368221
     },
     {
       "key": "pioneer_11",
@@ -121379,10 +121379,10 @@
       "instruments": [],
       "data_products": [],
       "description": "Last contact with Pioneer 11 was in 1995 -- none of its instruments have reported data since. The distance/speed shown here is NASA/JPL's tracking-based estimate of where it physically is, not something the spacecraft itself is transmitting.",
-      "epoch": "2026-Dec-26 23:14:00.0000",
-      "distance_from_earth_km": 17869176271.56623,
-      "distance_from_earth_au": 119.44806559045651,
-      "speed_km_s": 35.09006837243794
+      "epoch": "2026-Dec-27 03:31:00.0000",
+      "distance_from_earth_km": 17869422645.26137,
+      "distance_from_earth_au": 119.44971249688632,
+      "speed_km_s": 35.06269059651514
     }
   ],
   "volcano_alerts": [
