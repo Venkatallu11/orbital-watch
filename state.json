@@ -128017,11 +128017,11 @@
       "norad_id": 33591,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 5,
-      "unvetted_count": 20,
+      "bad_count": 6,
+      "unvetted_count": 19,
       "success_rate": 0.0,
       "is_degraded": true,
-      "reason": "only 0/5 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
+      "reason": "only 0/6 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
     },
     "37849": {
       "norad_id": 37849,
@@ -128146,12 +128146,12 @@
     "29479": {
       "norad_id": 29479,
       "total_observations": 25,
-      "good_count": 9,
-      "bad_count": 1,
-      "unvetted_count": 15,
-      "success_rate": 0.9,
+      "good_count": 13,
+      "bad_count": 7,
+      "unvetted_count": 5,
+      "success_rate": 0.65,
       "is_degraded": false,
-      "reason": "9/10 recent vetted observations were good (90%)"
+      "reason": "13/20 recent vetted observations were good (65%)"
     },
     "32275": {
       "norad_id": 32275,
@@ -128187,21 +128187,21 @@
       "norad_id": 35932,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 6,
-      "unvetted_count": 19,
+      "bad_count": 7,
+      "unvetted_count": 18,
       "success_rate": 0.0,
       "is_degraded": true,
-      "reason": "only 0/6 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
+      "reason": "only 0/7 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
     },
     "35933": {
       "norad_id": 35933,
       "total_observations": 25,
-      "good_count": 5,
-      "bad_count": 2,
-      "unvetted_count": 18,
-      "success_rate": 0.7142857142857143,
+      "good_count": 3,
+      "bad_count": 1,
+      "unvetted_count": 21,
+      "success_rate": 0.75,
       "is_degraded": false,
-      "reason": "5/7 recent vetted observations were good (71%)"
+      "reason": "3/4 recent vetted observations were good (75%)"
     },
     "36086": {
       "norad_id": 36086,
@@ -128427,11 +128427,11 @@
       "norad_id": 48274,
       "total_observations": 25,
       "good_count": 0,
-      "bad_count": 5,
-      "unvetted_count": 20,
+      "bad_count": 8,
+      "unvetted_count": 17,
       "success_rate": 0.0,
       "is_degraded": true,
-      "reason": "only 0/5 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
+      "reason": "only 0/8 recent vetted observations were good (0%) -- worth checking against the TLE-residual signal"
     },
     "49044": {
       "norad_id": 49044,
@@ -129129,10 +129129,10 @@
         "plasma wave measurements from interstellar space"
       ],
       "description": "Voyager 1's cameras were switched off in 1990 after its 'Pale Blue Dot' photo, and NASA has been shutting down its remaining science instruments one by one to conserve its dwindling power supply -- the cosmic ray subsystem was turned off in February 2026 and the low-energy charged particle instrument in April 2026. As of mid-2026, only the magnetometer and Plasma Wave Subsystem are still switched on.",
-      "epoch": "2027-Jan-01 17:50:00.0000",
-      "distance_from_earth_km": 25963838824.25896,
-      "distance_from_earth_au": 173.55754264929496,
-      "speed_km_s": 30.448484217858795
+      "epoch": "2027-Jan-01 23:01:00.0000",
+      "distance_from_earth_km": 25963966449.53696,
+      "distance_from_earth_au": 173.55839577158474,
+      "speed_km_s": 30.400057385341672
     },
     {
       "key": "voyager_2",
@@ -129150,10 +129150,10 @@
         "plasma wave measurements from interstellar space"
       ],
       "description": "Like its twin, Voyager 2's cameras were switched off in 1990. Its plasma science instrument was switched off in October 2024, and its cosmic ray subsystem is scheduled for shutdown in 2026, as NASA conserves its dwindling power supply. Its magnetometer and Plasma Wave Subsystem are still returning real data from interstellar space.",
-      "epoch": "2027-Jan-01 17:50:00.0000",
-      "distance_from_earth_km": 21788933263.37812,
-      "distance_from_earth_au": 145.65002270034398,
-      "speed_km_s": 35.99137503486494
+      "epoch": "2027-Jan-01 23:01:00.0000",
+      "distance_from_earth_km": 21789289477.37561,
+      "distance_from_earth_au": 145.65240384384435,
+      "speed_km_s": 35.960119244087636
     },
     {
       "key": "pioneer_10",
@@ -129165,10 +129165,10 @@
       "instruments": [],
       "data_products": [],
       "description": "Contact with Pioneer 10 was lost in January 2003 -- none of its instruments have reported data since. The distance/speed shown here is NASA/JPL's tracking-based estimate of where it physically is, not something the spacecraft itself is transmitting.",
-      "epoch": "2027-Jan-01 17:50:00.0000",
-      "distance_from_earth_km": 21189394887.98378,
-      "distance_from_earth_au": 141.64235619687722,
-      "speed_km_s": 35.5455725031267
+      "epoch": "2027-Jan-01 23:01:00.0000",
+      "distance_from_earth_km": 21189815220.14585,
+      "distance_from_earth_au": 141.64516594383488,
+      "speed_km_s": 35.5826335372631
     },
     {
       "key": "pioneer_11",
@@ -129180,10 +129180,10 @@
       "instruments": [],
       "data_products": [],
       "description": "Last contact with Pioneer 11 was in 1995 -- none of its instruments have reported data since. The distance/speed shown here is NASA/JPL's tracking-based estimate of where it physically is, not something the spacecraft itself is transmitting.",
-      "epoch": "2027-Jan-01 17:50:00.0000",
-      "distance_from_earth_km": 17876445457.39503,
-      "distance_from_earth_au": 119.49665709643709,
-      "speed_km_s": 34.17777736193813
+      "epoch": "2027-Jan-01 23:01:00.0000",
+      "distance_from_earth_km": 17876688982.10876,
+      "distance_from_earth_au": 119.49828495860244,
+      "speed_km_s": 34.142491390628
     }
   ],
   "volcano_alerts": [
@@ -129192,16 +129192,16 @@
       "observatory": "Alaska Volcano Observatory",
       "alert_level": "WATCH",
       "color_code": "ORANGE",
-      "sent_utc": "2026-12-25 19:49:56",
-      "notice_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-AVO-2026-12-25T19:35:46+00:00"
+      "sent_utc": "2027-01-01 19:21:45",
+      "notice_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-AVO-2027-01-01T18:28:57+00:00"
     },
     {
       "volcano_name": "Kilauea",
       "observatory": "Hawaiian Volcano Observatory",
       "alert_level": "ADVISORY",
       "color_code": "YELLOW",
-      "sent_utc": "2026-12-31 17:57:44",
-      "notice_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-31T17:16:35+00:00"
+      "sent_utc": "2027-01-01 19:11:16",
+      "notice_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2027-01-01T18:04:33+00:00"
     },
     {
       "volcano_name": "Ahyi Seamount",
